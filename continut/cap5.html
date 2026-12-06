@@ -1,0 +1,72 @@
+  <section class="chap-head">
+    <div class="eyebrow">Capitolul 5 · Raționamentele inductive și analogia</div>
+    <h1>Cinci colegi au avut dureri de burtă după banchet. Ce au mâncat toți?</h1>
+    <p class="lead">Așa lucrează un medic sau un detectiv: compară cazurile și caută ce au în comun. Alege mai jos o situație și apasă pe coloana despre care crezi că e cauza.</p>
+    <div class="widget" id="w-mill">
+      <div class="chipbar" id="mill-btns" role="group" aria-label="Alege situația"></div>
+      <p id="mill-story"></p>
+      <div class="mill tbl-wrap"><table id="mill-tbl"></table></div>
+      <div class="expl" id="mill-out" hidden></div>
+    </div>
+  </section>
+
+  <article class="lesson" id="c5l1">
+    <div class="num">5.1</div>
+    <h2>Deducție și inducție</h2>
+    <p class="q">De ce o concluzie poate fi falsă chiar dacă toate premisele sunt adevărate?</p>
+    <div class="text">
+      <p>În raționamentele <b>deductive</b> (silogismul, inferențele imediate), dacă premisele sunt adevărate și forma e validă, concluzia e sigur adevărată. Concluzia nu spune nimic în plus față de premise.</p>
+      <p>În raționamentele <b>inductive</b> concluzia spune mai mult decât premisele: din cazurile observate trage o regulă pentru toate cazurile. De aceea concluzia e doar <b>probabilă</b>. Toate lebedele văzute de europeni timp de secole erau albe, până când au ajuns în Australia și au găsit lebede negre.</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Tip</th><th>Ce face</th><th>Concluzia</th></tr></thead>
+      <tbody>
+        <tr><td><b>Inducție completă</b></td><td>Verifică toate cazurile dintr-o mulțime mică și închisă.</td><td>sigură</td></tr>
+        <tr><td><b>Inducție incompletă</b></td><td>Verifică doar o parte din cazuri și generalizează.</td><td>probabilă</td></tr>
+        <tr><td><b>Prin simplă enumerare</b></td><td>Inducție incompletă care doar adună cazuri, fără să caute cauza.</td><td>slabă</td></tr>
+        <tr><td><b>Științifică</b></td><td>Inducție incompletă care caută legătura cauzală, cu metodele lui Mill.</td><td>mai puternică</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Generalizarea pripită: o concluzie despre toți, trasă din prea puține cazuri sau din cazuri alese pe sprânceană.</li>
+      <li>Să crezi că inducția completă e nesigură. Dacă ai verificat chiar toate cazurile, concluzia e sigură.</li>
+    </ul></div>
+    <div class="box"><h3>Cum apare la bac</h3><ul>
+      <li>Din capitolul ăsta s-au dat doar grile, aproape toate despre inducția completă și incompletă (28 de grile în 25 de variante).</li>
+      <li>Inducția <b>completă</b>: cercetezi toate cazurile unei mulțimi finite și de obicei mici; concluzia e sigură. Inducția <b>incompletă</b>: cercetezi doar o parte și generalizezi; concluzia e probabilă.</li>
+      <li>Grila îți dă de obicei un raționament („primii cinci elevi din catalog au media 10, deci toți au media 10”) și te întreabă ce tip e. Întrebarea de pus: s-au verificat chiar toate cazurile?</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c5l1"></div>
+  </article>
+
+  <article class="lesson" id="c5l2">
+    <div class="num">5.2</div>
+    <h2>Metodele lui Mill</h2>
+    <p class="q">Cum afli cauza unui fenomen comparând situații?</p>
+    <div class="text"><p>Filosoful englez John Stuart Mill a descris cinci metode prin care căutăm cauza unui fenomen. Toate pornesc de la o comparație între cazuri.</p></div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Metoda</th><th>Ideea</th><th>Exemplu</th></tr></thead>
+      <tbody>
+        <tr><td><b>Concordanței</b></td><td>Cazuri foarte diferite au o singură împrejurare comună. Ea e probabil cauza.</td><td>Colegii bolnavi au mâncat lucruri diferite, dar toți au mâncat aceeași prăjitură.</td></tr>
+        <tr><td><b>Diferenței</b></td><td>Două cazuri identice, cu o singură diferență. Ea e probabil cauza.</td><td>Două plante la fel, același pământ și aceeași apă. Doar una stă la lumină, doar ea crește.</td></tr>
+        <tr><td><b>Unită</b> (concordanță și diferență)</td><td>Folosești ambele: unde e împrejurarea apare efectul, unde lipsește nu apare.</td><td>Toți cei care au luat medicamentul s-au vindecat. Cei care nu l-au luat, nu.</td></tr>
+        <tr><td><b>Variațiilor concomitente</b></td><td>Când una crește sau scade, crește sau scade și cealaltă.</td><td>Cu cât apeși mai tare pedala, cu atât mașina merge mai repede.</td></tr>
+        <tr><td><b>Rămășițelor</b></td><td>Scazi din efect ce știi deja că are alte cauze. Ce rămâne are cauza care a rămas.</td><td>Camionul încărcat are 12 tone, marfa are 8. Restul de 4 tone e camionul.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="quiz" data-quiz="c5l2"></div>
+  </article>
+
+  <article class="lesson" id="c5l3">
+    <div class="num">5.3</div>
+    <h2>Analogia</h2>
+    <p class="q">Dacă Marte seamănă cu Pământul în multe privințe, are și viață?</p>
+    <div class="text">
+      <p><b>Analogia</b> trece de la asemănarea dintre două lucruri, în câteva privințe, la asemănarea lor într-o privință nouă. „A are însușirile x, y, z și w. B are x, y și z. Deci probabil B are și w.”</p>
+      <p>Concluzia e mereu probabilă. Analogia e mai puternică dacă asemănările sunt multe și importante, dacă au legătură cu însușirea concluziei și dacă nu există deosebiri importante tocmai acolo.</p>
+    </div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Analogia falsă: asemănări de suprafață, fără legătură cu concluzia. „Și eu, și Einstein am avut note slabe la mate, deci voi fi un mare fizician.”</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c5l3"></div>
+  </article>

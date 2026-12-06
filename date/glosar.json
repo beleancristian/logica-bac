@@ -1,0 +1,697 @@
+[
+ {
+  "t": "ad baculum",
+  "d": "Sofism prin care ameninți în loc să aduci argumente.",
+  "l": "c6l3"
+ },
+ {
+  "t": "ad hominem",
+  "d": "Sofism prin care ataci persoana, nu ce spune ea.",
+  "l": "c6l3"
+ },
+ {
+  "t": "ad ignorantiam",
+  "d": "Sofism prin care susții că ceva e adevărat pentru că nu s-a dovedit că e fals.",
+  "l": "c6l3"
+ },
+ {
+  "t": "ad misericordiam",
+  "d": "Sofism prin care ceri milă în loc să aduci motive.",
+  "l": "c6l3"
+ },
+ {
+  "t": "ad populum",
+  "d": "Sofism prin care susții că ceva e adevărat sau bun pentru că așa crede lumea.",
+  "l": "c6l3"
+ },
+ {
+  "t": "ad verecundiam",
+  "d": "Sofism prin care invoci o autoritate dintr-un alt domeniu în locul argumentelor.",
+  "l": "c6l3"
+ },
+ {
+  "t": "analogie",
+  "d": "Raționament care, din asemănarea a două lucruri în câteva privințe, trage concluzia că se aseamănă și într-una nouă; concluzia e probabilă.",
+  "l": "c5l3"
+ },
+ {
+  "t": "analogie falsă",
+  "d": "Analogie bazată pe asemănări de suprafață, fără legătură cu însușirea din concluzie.",
+  "l": "c5l3"
+ },
+ {
+  "t": "argument",
+  "d": "Grup de propoziții în care unele, premisele, sunt date ca temei pentru alta, concluzia.",
+  "l": "c6l1"
+ },
+ {
+  "t": "calitate",
+  "d": "Arată dacă propoziția spune că S este P (afirmativă) sau că S nu este P (negativă).",
+  "l": "c2l2"
+ },
+ {
+  "t": "cantitate",
+  "d": "Arată dacă propoziția vorbește despre toți S (universală) sau doar despre unii (particulară).",
+  "l": "c2l2"
+ },
+ {
+  "t": "cerc vicios",
+  "d": "Sofism în care concluzia se dovedește prin premise care, la rândul lor, se sprijină pe concluzie.",
+  "l": "c6l3"
+ },
+ {
+  "t": "clasificare",
+  "d": "Împărțirea obiectelor unei mulțimi în clase, după un criteriu; lucrează pe extensiune.",
+  "l": "c1l6"
+ },
+ {
+  "t": "concluzie",
+  "d": "Propoziția care rezultă din premise sau care e susținută de ele.",
+  "l": "c6l1"
+ },
+ {
+  "t": "contradicție (între propoziții)",
+  "d": "Raport între A-O și E-I: au mereu valori opuse, una adevărată și cealaltă falsă.",
+  "l": "c2l4"
+ },
+ {
+  "t": "contradicție (între termeni)",
+  "d": "Raport între doi termeni fără obiecte comune, care împreună acoperă tot genul, ca „vertebrat” și „nevertebrat”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "contrapoziție",
+  "d": "Inferență imediată obținută prin obversiune urmată de conversiune, care pune non-P pe locul subiectului.",
+  "l": "c3l4"
+ },
+ {
+  "t": "contrarietate (între propoziții)",
+  "d": "Raport între A și E: nu pot fi amândouă adevărate, dar pot fi amândouă false.",
+  "l": "c2l4"
+ },
+ {
+  "t": "contrarietate (între termeni)",
+  "d": "Raport între doi termeni fără obiecte comune, care nu acoperă tot genul, ca „alb” și „negru”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "conversă",
+  "d": "Propoziția obținută prin conversiune, cu subiectul și predicatul schimbate între ele.",
+  "l": "c3l2"
+ },
+ {
+  "t": "conversiune",
+  "d": "Inferență imediată în care subiectul și predicatul își schimbă locul, iar calitatea rămâne aceeași.",
+  "l": "c3l2"
+ },
+ {
+  "t": "conversiune prin accident",
+  "d": "Conversiune a lui A în I (SaP devine PiS), în care propoziția pierde universalitatea.",
+  "l": "c3l2"
+ },
+ {
+  "t": "conversiune simplă",
+  "d": "Conversiune care păstrează cantitatea: SeP devine PeS, SiP devine PiS.",
+  "l": "c3l2"
+ },
+ {
+  "t": "convertendă",
+  "d": "Premisa de la care pornește conversiunea.",
+  "l": "c3l2"
+ },
+ {
+  "t": "copulă",
+  "d": "Cuvântul care leagă subiectul de predicat: este, sunt, nu este, nu sunt.",
+  "l": "c2l1"
+ },
+ {
+  "t": "corectitudine",
+  "d": "Calitatea unui argument valid ale cărui premise sunt, în plus, adevărate.",
+  "l": "c6l1"
+ },
+ {
+  "t": "criteriul clasificării",
+  "d": "Însușirea (fundamentul) după care împărțim mulțimea în clase.",
+  "l": "c1l6"
+ },
+ {
+  "t": "cuantor",
+  "d": "Cuvântul care arată despre câți vorbim: toți, niciun sau unii.",
+  "l": "c2l1"
+ },
+ {
+  "t": "deducție",
+  "d": "Raționament în care, dacă premisele sunt adevărate și forma e validă, concluzia e sigur adevărată.",
+  "l": "c5l1"
+ },
+ {
+  "t": "definiție",
+  "d": "Operație logică prin care arătăm ce este un lucru, adică îi dăm intensiunea.",
+  "l": "c1l5"
+ },
+ {
+  "t": "definiție circulară",
+  "d": "Definiție în care definitul apare, direct sau ascuns, în definitor, ca „Fumătorul este persoana care fumează”.",
+  "l": "c1l5"
+ },
+ {
+  "t": "definiție neadecvată",
+  "d": "Definiție în care definitul și definitorul nu au aceeași extensiune: prea largă („Pătratul este un patrulater”) sau prea îngustă.",
+  "l": "c1l5"
+ },
+ {
+  "t": "definiție obscură",
+  "d": "Definiție neclară, formulată cu figuri de stil, ca „Arhitectura este muzică încremenită”.",
+  "l": "c1l5"
+ },
+ {
+  "t": "definit",
+  "d": "Termenul pe care îl explicăm printr-o definiție.",
+  "l": "c1l5"
+ },
+ {
+  "t": "definitor",
+  "d": "Partea definiției care explică definitul.",
+  "l": "c1l5"
+ },
+ {
+  "t": "demonstrație",
+  "d": "Raționament prin care stabilim că o propoziție e adevărată, pornind de la propoziții deja știute ca adevărate.",
+  "l": "c6l2"
+ },
+ {
+  "t": "demonstrație directă",
+  "d": "Demonstrație în care pleci de la fundament și ajungi la teză.",
+  "l": "c6l2"
+ },
+ {
+  "t": "demonstrație indirectă",
+  "d": "Demonstrație în care arăți că opusul tezei duce la o contradicție, deci teza e adevărată.",
+  "l": "c6l2"
+ },
+ {
+  "t": "diagramă Euler",
+  "d": "Desen în care fiecare termen e un cerc ce cuprinde obiectele lui, folosit pentru a arăta raportul dintre termeni.",
+  "l": "c1l4"
+ },
+ {
+  "t": "diagramă Venn",
+  "d": "Desen cu trei cercuri care se suprapun (S, P, M), pe care verifici dacă premisele duc la concluzie.",
+  "l": "c4l4"
+ },
+ {
+  "t": "diferență specifică",
+  "d": "Însușirea care deosebește specia definită de celelalte specii ale aceluiași gen.",
+  "l": "c1l5"
+ },
+ {
+  "t": "distribuirea termenilor",
+  "d": "Subiectul e distribuit în propozițiile universale (A, E), iar predicatul în cele negative (E, O).",
+  "l": "c2l3"
+ },
+ {
+  "t": "echivoc",
+  "d": "Sofism în care un cuvânt își schimbă sensul pe parcursul raționamentului.",
+  "l": "c6l3"
+ },
+ {
+  "t": "eroare formală",
+  "d": "Greșeală care ține de forma raționamentului, de exemplu un silogism care încalcă o regulă.",
+  "l": "c6l3"
+ },
+ {
+  "t": "eroare informală",
+  "d": "Greșeală care ține de conținut: premisele nu au legătură cu concluzia sau o susțin prea slab.",
+  "l": "c6l3"
+ },
+ {
+  "t": "eroarea celor patru termeni",
+  "d": "Greșeală în care un cuvânt are două sensuri în premise, deci silogismul are de fapt patru termeni.",
+  "l": "c4l1"
+ },
+ {
+  "t": "extensiune",
+  "d": "Sfera termenului, adică totalitatea obiectelor la care se aplică termenul.",
+  "l": "c1l2"
+ },
+ {
+  "t": "falsa dilemă",
+  "d": "Sofism prin care arăți doar două variante, deși sunt mai multe.",
+  "l": "c6l3"
+ },
+ {
+  "t": "figură",
+  "d": "Arată locul termenului mediu în premisele silogismului; există patru figuri.",
+  "l": "c4l2"
+ },
+ {
+  "t": "fundament",
+  "d": "Premisele demonstrației, adică propozițiile adevărate pe care se sprijină teza.",
+  "l": "c6l2"
+ },
+ {
+  "t": "gen",
+  "d": "Termenul cu extensiunea mai largă, care îi cuprinde pe alții numiți specii, cum e „elev” față de „licean”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "gen proxim",
+  "d": "Cel mai apropiat gen căruia îi aparține termenul definit.",
+  "l": "c1l5"
+ },
+ {
+  "t": "generalizare pripită",
+  "d": "Sofism prin care tragi o regulă despre toți din câteva cazuri sau din cazuri alese pe sprânceană.",
+  "l": "c6l3"
+ },
+ {
+  "t": "identitate (între termeni)",
+  "d": "Raport între doi termeni cu aceeași extensiune și intensiuni diferite, ca „Eminescu” și „autorul Luceafărului”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "ignoratio elenchi",
+  "d": "Sofism prin care demonstrezi altceva decât teza pusă în discuție.",
+  "l": "c6l3"
+ },
+ {
+  "t": "indicator",
+  "d": "Cuvânt care anunță rolul unei propoziții: „deci”, „așadar”, „rezultă că” anunță concluzia, iar „pentru că”, „deoarece”, „căci” anunță o premisă.",
+  "l": "c6l1"
+ },
+ {
+  "t": "inducție",
+  "d": "Raționament care pornește de la cazuri observate și trage o regulă generală, deci concluzia spune mai mult decât premisele.",
+  "l": "c5l1"
+ },
+ {
+  "t": "inducție completă",
+  "d": "Inducție în care verifici toate cazurile unei mulțimi finite, de obicei mici, deci concluzia e sigură.",
+  "l": "c5l1"
+ },
+ {
+  "t": "inducție incompletă",
+  "d": "Inducție în care verifici doar o parte din cazuri și generalizezi, deci concluzia e doar probabilă.",
+  "l": "c5l1"
+ },
+ {
+  "t": "inducție prin simplă enumerare",
+  "d": "Inducție incompletă care doar adună cazuri, fără să caute cauza fenomenului.",
+  "l": "c5l1"
+ },
+ {
+  "t": "inducție științifică",
+  "d": "Inducție incompletă care caută legătura cauzală dintre fenomene, cu ajutorul metodelor lui Mill.",
+  "l": "c5l1"
+ },
+ {
+  "t": "inferență imediată",
+  "d": "Raționament în care concluzia rezultă dintr-o singură premisă.",
+  "l": "c3l1"
+ },
+ {
+  "t": "inferență mediată",
+  "d": "Raționament în care concluzia rezultă din două sau mai multe premise, ca silogismul.",
+  "l": "c3l1"
+ },
+ {
+  "t": "intensiune",
+  "d": "Conținutul termenului, adică însușirile pe care le are orice obiect numit de termen.",
+  "l": "c1l2"
+ },
+ {
+  "t": "încrucișare",
+  "d": "Raport între doi termeni care au o parte din obiecte comune, ca „profesor” și „părinte”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "legea distribuirii termenilor",
+  "d": "Un termen nedistribuit în premisă nu poate fi distribuit în concluzie.",
+  "l": "c3l6"
+ },
+ {
+  "t": "logică",
+  "d": "Știința care studiază formele gândirii corecte, adică felul în care din premise adevărate ajungem la concluzii adevărate.",
+  "l": "c1l1"
+ },
+ {
+  "t": "metoda concordanței",
+  "d": "Cazuri diferite au o singură împrejurare comună, iar aceasta e probabil cauza.",
+  "l": "c5l2"
+ },
+ {
+  "t": "metoda diferenței",
+  "d": "Două cazuri identice, cu o singură deosebire: împrejurarea care diferă e probabil cauza.",
+  "l": "c5l2"
+ },
+ {
+  "t": "metoda rămășițelor",
+  "d": "Scazi din efect partea produsă de cauze deja cunoscute, iar restul se datorează cauzei rămase.",
+  "l": "c5l2"
+ },
+ {
+  "t": "metoda unită",
+  "d": "Folosește concordanța și diferența: unde apare împrejurarea apare efectul, unde lipsește nu apare.",
+  "l": "c5l2"
+ },
+ {
+  "t": "metoda variațiilor concomitente",
+  "d": "Când o împrejurare crește sau scade, crește sau scade și fenomenul, deci între ele există legătură cauzală.",
+  "l": "c5l2"
+ },
+ {
+  "t": "mod",
+  "d": "Succesiunea tipurilor de propoziții din majoră, minoră și concluzie, de exemplu AII.",
+  "l": "c4l2"
+ },
+ {
+  "t": "obversă",
+  "d": "Propoziția obținută prin obversiune, de exemplu din SaP rezultă SeP̄.",
+  "l": "c3l3"
+ },
+ {
+  "t": "obversiune",
+  "d": "Inferență imediată în care schimbi calitatea și înlocuiești predicatul cu contradictoriul lui, păstrând subiectul și cantitatea.",
+  "l": "c3l3"
+ },
+ {
+  "t": "omul de paie",
+  "d": "Sofism prin care deformezi poziția celuilalt ca s-o poți ataca mai ușor.",
+  "l": "c6l3"
+ },
+ {
+  "t": "operații compuse",
+  "d": "Inferențe obținute aplicând mai multe operații una după alta, citite de la coadă spre cap.",
+  "l": "c3l5"
+ },
+ {
+  "t": "panta alunecoasă",
+  "d": "Sofism prin care susții că un pas mic duce sigur la un dezastru, fără dovezi pentru lanțul de urmări.",
+  "l": "c6l3"
+ },
+ {
+  "t": "paralogism",
+  "d": "Greșeală de raționament făcută din neatenție sau din necunoaștere, fără intenția de a înșela.",
+  "l": "c6l3"
+ },
+ {
+  "t": "pătratul logic",
+  "d": "Schema care arată raporturile dintre cele patru propoziții A, E, I, O cu același subiect și același predicat.",
+  "l": "c2l4"
+ },
+ {
+  "t": "petitio principii",
+  "d": "Sofism în care concluzia e ascunsă în premise, deci e folosită ca temei pentru ea însăși.",
+  "l": "c6l3"
+ },
+ {
+  "t": "post hoc",
+  "d": "Sofism prin care consideri că ce s-a întâmplat după un fapt s-a întâmplat din cauza lui.",
+  "l": "c6l3"
+ },
+ {
+  "t": "predicat logic",
+  "d": "Ce spunem despre subiect, adică tot grupul de cuvinte de după copulă.",
+  "l": "c2l1"
+ },
+ {
+  "t": "premisă",
+  "d": "Propoziția dintr-un argument sau raționament care este dată ca temei pentru concluzie.",
+  "l": "c6l1"
+ },
+ {
+  "t": "premisă majoră",
+  "d": "Premisa silogismului care conține termenul major.",
+  "l": "c4l1"
+ },
+ {
+  "t": "premisă minoră",
+  "d": "Premisa silogismului care conține termenul minor.",
+  "l": "c4l1"
+ },
+ {
+  "t": "principiul identității",
+  "d": "Cere ca un termen să păstreze același sens pe tot parcursul raționamentului.",
+  "l": "c1l1"
+ },
+ {
+  "t": "principiul noncontradicției",
+  "d": "Cere să nu afirmi și să nu negi același lucru, în același timp și sub același raport.",
+  "l": "c1l1"
+ },
+ {
+  "t": "principiul rațiunii suficiente",
+  "d": "Cere ca orice afirmație acceptată ca adevărată să aibă un temei.",
+  "l": "c1l1"
+ },
+ {
+  "t": "principiul terțului exclus",
+  "d": "Dintre două propoziții contradictorii una e adevărată, iar o a treia variantă nu există.",
+  "l": "c1l1"
+ },
+ {
+  "t": "procedeu de demonstrare",
+  "d": "Raționamentul sau șirul de raționamente prin care se ajunge de la fundament la teză.",
+  "l": "c6l2"
+ },
+ {
+  "t": "propoziție categorică",
+  "d": "Propoziție care afirmă sau neagă, fără nicio condiție, că un lucru are o însușire.",
+  "l": "c2l1"
+ },
+ {
+  "t": "propoziție de tip A",
+  "d": "Propoziție universal afirmativă, de forma SaP: „Toți S sunt P”.",
+  "l": "c2l2"
+ },
+ {
+  "t": "propoziție de tip E",
+  "d": "Propoziție universal negativă, de forma SeP: „Niciun S nu este P”.",
+  "l": "c2l2"
+ },
+ {
+  "t": "propoziție de tip I",
+  "d": "Propoziție particular afirmativă, de forma SiP: „Unii S sunt P”.",
+  "l": "c2l2"
+ },
+ {
+  "t": "propoziție de tip O",
+  "d": "Propoziție particular negativă, de forma SoP: „Unii S nu sunt P”.",
+  "l": "c2l2"
+ },
+ {
+  "t": "reducere la absurd",
+  "d": "Demonstrație indirectă în care presupui contrariul tezei și ajungi la o contradicție.",
+  "l": "c6l2"
+ },
+ {
+  "t": "regula calității concluziei",
+  "d": "Dacă o premisă e negativă, concluzia e negativă; dacă ambele sunt afirmative, concluzia e afirmativă.",
+  "l": "c4l3"
+ },
+ {
+  "t": "regula cantității concluziei",
+  "d": "Dacă o premisă e particulară, concluzia e particulară.",
+  "l": "c4l3"
+ },
+ {
+  "t": "regula mediului distribuit",
+  "d": "Termenul mediu trebuie să fie distribuit în cel puțin o premisă.",
+  "l": "c4l3"
+ },
+ {
+  "t": "regula premiselor negative",
+  "d": "Din două premise negative nu rezultă nimic.",
+  "l": "c4l3"
+ },
+ {
+  "t": "regula premiselor particulare",
+  "d": "Din două premise particulare nu rezultă nimic.",
+  "l": "c4l3"
+ },
+ {
+  "t": "regula termenilor extinși",
+  "d": "Un termen nedistribuit în premisa lui nu poate fi distribuit în concluzie.",
+  "l": "c4l3"
+ },
+ {
+  "t": "regulile clasificării",
+  "d": "Un singur criteriu la fiecare pas, clasificare completă, clase care se exclud între ele și clase omogene.",
+  "l": "c1l6"
+ },
+ {
+  "t": "relație de definire",
+  "d": "Cuvintele care leagă definitul de definitor, de exemplu „este”, „înseamnă”, „se numește”.",
+  "l": "c1l5"
+ },
+ {
+  "t": "respingere",
+  "d": "Arătarea că o teză e falsă sau că demonstrația ei nu ține, prin atacarea tezei, a fundamentului sau a procedeului.",
+  "l": "c6l2"
+ },
+ {
+  "t": "silogism",
+  "d": "Inferență mediată cu două premise categorice și o concluzie, în care apar exact trei termeni.",
+  "l": "c4l1"
+ },
+ {
+  "t": "sofism",
+  "d": "Greșeală de raționament făcută cu intenție, ca să înșeli.",
+  "l": "c6l3"
+ },
+ {
+  "t": "specie",
+  "d": "Termenul cu extensiunea cuprinsă în extensiunea unui gen, cum e „licean” față de „elev”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "subalternare",
+  "d": "Raport între A-I și E-O: adevărul coboară de la universală la particulară, iar falsul urcă.",
+  "l": "c2l4"
+ },
+ {
+  "t": "subalternă",
+  "d": "Propoziția particulară (I sau O) dintr-un raport de subalternare.",
+  "l": "c2l4"
+ },
+ {
+  "t": "subcontrarietate",
+  "d": "Raport între I și O: nu pot fi amândouă false, dar pot fi amândouă adevărate.",
+  "l": "c2l4"
+ },
+ {
+  "t": "subiect logic",
+  "d": "Clasa despre care vorbim, adică tot grupul de cuvinte dintre cuantor și copulă.",
+  "l": "c2l1"
+ },
+ {
+  "t": "subordonare",
+  "d": "Raport în care extensiunea speciei e cuprinsă în extensiunea genului, ca „licean” și „elev”.",
+  "l": "c1l4"
+ },
+ {
+  "t": "supraalternă",
+  "d": "Propoziția universală (A sau E) dintr-un raport de subalternare.",
+  "l": "c2l4"
+ },
+ {
+  "t": "termen",
+  "d": "Noțiune exprimată prin unul sau mai multe cuvinte, care are intensiune și extensiune.",
+  "l": "c1l2"
+ },
+ {
+  "t": "termen absolut",
+  "d": "Termen care are sens de sine stătător, fără raportare la altceva, cum e „munte”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen abstract",
+  "d": "Termen care numește o însușire luată separat de obiecte, cum e „curaj”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen colectiv",
+  "d": "Termen care numește un grup luat ca întreg, cum e „bibliotecă”, nu fiecare membru în parte.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen concret",
+  "d": "Termen care numește obiecte, cum e „om curajos”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen distribuit",
+  "d": "Termen despre toate obiectele căruia vorbește propoziția.",
+  "l": "c2l3"
+ },
+ {
+  "t": "termen distributiv",
+  "d": "Termen despre care ce spui e valabil pentru fiecare obiect în parte, cum e „carte” sau „elevi”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen general",
+  "d": "Termen care se aplică mai multor obiecte, cum e „râu”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen major",
+  "d": "Predicatul concluziei silogismului, notat P.",
+  "l": "c4l1"
+ },
+ {
+  "t": "termen mediu",
+  "d": "Termenul care apare în ambele premise și lipsește din concluzie, notat M; el face legătura între premise.",
+  "l": "c4l1"
+ },
+ {
+  "t": "termen minor",
+  "d": "Subiectul concluziei silogismului, notat S.",
+  "l": "c4l1"
+ },
+ {
+  "t": "termen nedistribuit",
+  "d": "Termen despre care propoziția vorbește doar pentru o parte din obiectele lui.",
+  "l": "c2l3"
+ },
+ {
+  "t": "termen negat (non-P)",
+  "d": "Contradictoriul predicatului, folosit la obversiune și scris cu „non-” în față, legat prin cratimă.",
+  "l": "c3l3"
+ },
+ {
+  "t": "termen negativ",
+  "d": "Termen care spune ce însușire lipsește, cum e „necinstit”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen pozitiv",
+  "d": "Termen care spune ce însușire există, cum e „cinstit”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen precis",
+  "d": "Termen cu limite clare, la care știi exact ce obiecte intră în extensiune, cum e „număr par”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen relativ",
+  "d": "Termen care are sens doar în raport cu altceva, cum e „frate”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen singular",
+  "d": "Termen a cărui extensiune are un singur obiect, cum e „Dunărea”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen vag",
+  "d": "Termen cu limite neclare, la care nu știi exact unde se oprește extensiunea, cum e „om înalt”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "termen vid",
+  "d": "Termen care nu are niciun obiect în extensiune, cum e „centaur”.",
+  "l": "c1l3"
+ },
+ {
+  "t": "teză",
+  "d": "Propoziția care trebuie demonstrată.",
+  "l": "c6l2"
+ },
+ {
+  "t": "tu quoque",
+  "d": "Sofism prin care respingi o critică arătând că și cel care critică face la fel.",
+  "l": "c6l3"
+ },
+ {
+  "t": "unii",
+  "d": "În logică înseamnă „cel puțin unul”, deci nu exclude „toți”.",
+  "l": "c2l2"
+ },
+ {
+  "t": "validitate",
+  "d": "Calitatea unui argument a cărui concluzie rezultă din premise, indiferent dacă premisele sunt adevărate.",
+  "l": "c6l1"
+ }
+]

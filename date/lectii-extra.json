@@ -1,0 +1,449 @@
+{
+ "c1l1": {
+  "p": {
+   "q": "Cineva spune: „Am terminat tema și n-am început-o încă.” Ce principiu al gândirii corecte încalcă?",
+   "o": [
+    "Principiul identității",
+    "Principiul noncontradicției",
+    "Principiul rațiunii suficiente"
+   ],
+   "a": 1,
+   "e": "Propoziția afirmă și neagă același lucru, în același timp și sub același raport, deci încalcă principiul noncontradicției."
+  },
+  "r": {
+   "t": "Două versiuni ale aceleiași seri",
+   "x": "Un coleg spune „Am fost la antrenament”, iar altul spune „Nu ai fost la antrenament”. Ele se contrazic doar dacă vorbesc despre același antrenament și despre aceeași zi. Principiile logicii te învață să verifici întâi asta, apoi să cauți care dintre ei are dreptate."
+  }
+ },
+ "c1l2": {
+  "p": {
+   "q": "Adaugi o însușire unui termen: „patrulater” devine „patrulater cu un unghi drept”. Ce se întâmplă cu extensiunea?",
+   "o": [
+    "Crește",
+    "Scade",
+    "Rămâne la fel"
+   ],
+   "a": 1,
+   "e": "Intensiunea crește (are o însușire în plus), iar extensiunea scade, pentru că mai puține figuri au toate însușirile cerute."
+  },
+  "r": {
+   "t": "Filtrele de pe un site de cumpărături",
+   "x": "Cauți un telefon și bifezi pe rând „sub 1000 de lei”, „cu 128 GB”, „cu două camere”. Cu fiecare filtru, descrierea telefonului dorit se îmbogățește, iar lista de rezultate se scurtează. Asta e raportul dintre intensiune și extensiune: cu cât ceri mai multe însușiri, cu atât sunt mai puține obiecte care le au."
+  }
+ },
+ "c1l3": {
+  "p": {
+   "q": "Termenul „centaur” are extensiunea vidă. Ce înseamnă asta?",
+   "o": [
+    "Nu există obiecte la care se aplică",
+    "Nu are nicio însușire",
+    "Se aplică unui singur obiect"
+   ],
+   "a": 0,
+   "e": "Un termen vid nu are obiecte reale în extensiune. Intensiunea lui există totuși: cineva a spus ce însușiri ar avea un centaur."
+  },
+  "r": {
+   "t": "Anunțul care caută un om „tânăr”",
+   "x": "Un anunț de angajare cere „un om tânăr și serios”. Nimeni nu știe unde începe și unde se termină „tânăr”: la 25 de ani, la 35? E un termen vag, pe când „persoană majoră” e un termen precis."
+  }
+ },
+ "c1l4": {
+  "p": {
+   "q": "Termenii „profesor” și „părinte”: ce raport au între ei?",
+   "o": [
+    "Subordonare",
+    "Încrucișare",
+    "Contrarietate"
+   ],
+   "a": 1,
+   "e": "Unii profesori sunt părinți, unii nu, iar unii părinți nu sunt profesori. Extensiunile au o parte comună, deci se încrucișează."
+  },
+  "r": {
+   "t": "Cine cântă în cor și cine joacă fotbal",
+   "x": "La o școală, unii elevi cântă în cor, alții joacă fotbal, iar câțiva fac amândouă. Cele două grupuri se încrucișează. De aceea „Unii elevi din cor joacă fotbal” e adevărată, iar „Toți elevii din cor joacă fotbal” e falsă. Cu o diagramă simplă vezi imediat ce afirmații poți face."
+  }
+ },
+ "c1l5": {
+  "p": {
+   "q": "Care dintre aceste definiții încalcă regula necircularității?",
+   "o": [
+    "„Cercetătorul este persoana care face cercetări.”",
+    "„Arhitectura este muzică încremenită.”",
+    "„Pisica nu este câine.”"
+   ],
+   "a": 0,
+   "e": "Definitul („cercetător”) se regăsește în definitor („cercetări”), deci explicația se bazează pe ceea ce trebuia explicat. A doua e metaforică, a treia e negativă."
+  },
+  "r": {
+   "t": "Un răspuns la oral care nu explică nimic",
+   "x": "La oral, un elev spune „Un prieten este persoana care îți este prieten”. Cuvântul definit apare chiar în explicație, așa că după ce o auzi nu știi mai mult decât înainte."
+  }
+ },
+ "c1l6": {
+  "p": {
+   "q": "„Telefoanele se împart în cele cu ecran mare, cele ieftine și cele noi.” Ce nu e în regulă?",
+   "o": [
+    "Folosește mai multe criterii deodată",
+    "Nu e încălcată nicio regulă",
+    "Nu putem ști fără să vedem telefoanele"
+   ],
+   "a": 0,
+   "e": "Clasificarea amestecă trei criterii (mărimea ecranului, prețul, vechimea). Regula cere un singur criteriu la fiecare pas."
+  },
+  "r": {
+   "t": "Categoriile amestecate dintr-un magazin online",
+   "x": "Un magazin online își împarte încălțămintea în „sport”, „din piele” și „de damă”. Sunt trei criterii amestecate (scopul, materialul, cui se adresează), așa că un pantof de damă din piele poate sta în două categorii. Clientul caută în toate trei și tot nu e sigur că a găsit ce voia. Regulile clasificării arată de unde vine încurcătura."
+  }
+ },
+ "c2l1": {
+  "p": {
+   "q": "În „Unii elevi performanți sunt olimpici internaționali”, care e subiectul logic?",
+   "o": [
+    "elevi",
+    "elevi performanți",
+    "unii elevi performanți"
+   ],
+   "a": 1,
+   "e": "Subiectul logic e tot ce stă între cuantor și copulă. „Unii” e cuantorul, deci subiectul logic e „elevi performanți”."
+  },
+  "r": {
+   "t": "Un titlu de știre citit cu atenție",
+   "x": "Un titlu spune „Unele cafenele din centru nu au Wi-Fi gratuit”. Subiectul logic e „cafenele din centru”, iar cuantorul „unele” arată că titlul vorbește doar despre o parte dintre ele. Cine reține doar „cafenele” poate crede că e vorba despre toate cafenelele din oraș."
+  }
+ },
+ "c2l2": {
+  "p": {
+   "q": "„Nu toți elevii sunt sportivi.” Ce tip de propoziție categorică este?",
+   "o": [
+    "Universală negativă (E)",
+    "Particulară negativă (O)",
+    "Particulară afirmativă (I)"
+   ],
+   "a": 1,
+   "e": "Propoziția spune doar că măcar un elev nu e sportiv, deci e O. Dacă ar fi spus că niciun elev nu e sportiv, ar fi fost E."
+  },
+  "r": {
+   "t": "„Majoritatea copiilor îl iubesc”, într-o reclamă",
+   "x": "O reclamă la un suc spune că majoritatea copiilor îl iubesc. Logic, e o propoziție particulară afirmativă (I): vorbește despre unii copii, nu despre toți. Din ea nu poți deduce că „toți copiii îl iubesc”, iar despre ceilalți nu spune nimic."
+  }
+ },
+ "c2l3": {
+  "p": {
+   "q": "În „Unii elevi nu sunt olimpici”, despre câți olimpici spunem ceva?",
+   "o": [
+    "Despre toți olimpicii",
+    "Doar despre unii olimpici",
+    "Despre niciunul"
+   ],
+   "a": 0,
+   "e": "Acei elevi sunt scoși din întreaga clasă a olimpicilor: niciun olimpic nu e printre ei. Deci predicatul unei propoziții O e distribuit."
+  },
+  "r": {
+   "t": "Un afiș cu participanți la un concurs",
+   "x": "Pe un afiș scrie „Unii participanți nu sunt elevi de liceu”. Propoziția e de tip O, deci spune ceva despre toți elevii de liceu: acei participanți nu se află printre ei. Dacă ar fi scris „Unii participanți sunt elevi de liceu” (I), n-ai fi aflat nimic despre toți elevii de liceu. Distribuirea arată despre cine vorbește de fapt o propoziție."
+  }
+ },
+ "c2l4": {
+  "p": {
+   "q": "Dacă „Toți elevii sunt sportivi” e falsă, ce valoare are „Niciun elev nu este sportiv”?",
+   "o": [
+    "Adevărată",
+    "Falsă",
+    "Nu se poate ști"
+   ],
+   "a": 2,
+   "e": "Din A falsă rezultă doar că O e adevărată (măcar un elev nu e sportiv). E rămâne necunoscută: pot exista și elevi sportivi, și elevi nesportivi."
+  },
+  "r": {
+   "t": "„Toate produsele sunt reduse”, într-un magazin",
+   "x": "Un afiș anunță că toate produsele sunt reduse. Un client găsește unul la preț întreg, deci propoziția A e falsă și „Unele produse nu sunt reduse” (O) e adevărată. Nu rezultă însă că „Niciun produs nu e redus”: pe pătratul logic, din A falsă, valoarea lui E rămâne necunoscută. Magazinul poate avea multe produse reduse, iar afișul tot nu e corect."
+  }
+ },
+ "c2l5": {
+  "p": {
+   "q": "Care e contradictoria lui „Toate cărțile sunt romane”, în limbaj natural?",
+   "o": [
+    "Nicio carte nu este roman.",
+    "Unele cărți nu sunt romane.",
+    "Unele romane nu sunt cărți."
+   ],
+   "a": 1,
+   "e": "Contradictoria lui A e O (SaP devine SoP), cu aceiași termeni în aceeași ordine: „Unele cărți nu sunt romane.”"
+  },
+  "r": {
+   "t": "Cum contrazici un comentariu pe rețele",
+   "x": "Cineva scrie „Toate reclamele de pe internet mint”. Ca să-l contrazici, forma corectă e contradictoria: „Unele reclame de pe internet nu mint” (SoP). Nu trebuie să susții „Nicio reclamă nu minte”, care ar fi contrara și ar fi mult mai greu de apărat."
+  }
+ },
+ "c3l1": {
+  "p": {
+   "q": "Din „Toți liceenii sunt elevi”, ce poți afirma sigur despre elevi, folosind doar această propoziție?",
+   "o": [
+    "Toți elevii sunt liceeni",
+    "Unii elevi sunt liceeni",
+    "Niciun elev nu este licean"
+   ],
+   "a": 1,
+   "e": "E conversiunea prin accident a lui A: universala devine particulară. Predicatul „elevi” e nedistribuit în premisă, deci nu poate fi distribuit în concluzie."
+  },
+  "r": {
+   "t": "„Toți câștigătorii au fost din același oraș”",
+   "x": "Un titlu anunță că toți câștigătorii unui concurs au fost dintr-un oraș mic. Unii cititori ar putea înțelege că toți locuitorii orașului au câștigat. Dintr-o singură propoziție A rezultă doar că unii locuitori ai orașului sunt câștigători, pentru că A se convertește prin accident."
+  }
+ },
+ "c3l2": {
+  "p": {
+   "q": "Prin conversiune, din „Toți peștii sunt animale” rezultă:",
+   "o": [
+    "Toate animalele sunt pești",
+    "Unele animale sunt pești",
+    "Niciun animal nu este pește"
+   ],
+   "a": 1,
+   "e": "Conversiunea lui SaP e PiS, prin accident. Predicatul lui A e nedistribuit, deci nu poate deveni subiect universal."
+  },
+  "r": {
+   "t": "Olimpiada și pregătirea suplimentară",
+   "x": "Într-o școală se știe că toți elevii de la olimpiadă au făcut pregătire suplimentară. Cineva trage concluzia că toți cei care fac pregătire suplimentară merg la olimpiadă. Nu rezultă: conversa unei propoziții A e de tip I, deci știi doar că unii dintre cei cu pregătire suplimentară sunt la olimpiadă."
+  }
+ },
+ "c3l3": {
+  "p": {
+   "q": "„Toți elevii sunt sportivi” și „Niciun elev nu este non-sportiv” spun același lucru?",
+   "o": [
+    "Da, a doua e obversa primeia",
+    "Nu, a doua e mai puternică",
+    "Da, a doua e conversa primeia"
+   ],
+   "a": 0,
+   "e": "Obversiunea schimbă calitatea (A devine E) și neagă predicatul. Rezultatul spune exact același lucru, cu alte cuvinte."
+  },
+  "r": {
+   "t": "„Niciun loc nu este liber”",
+   "x": "La intrarea într-o sală scrie „Niciun loc nu este liber”. Înseamnă același lucru cu „Toate locurile sunt ocupate”. Aici „liber” înseamnă „nu este ocupat”, iar obversiunea schimbă calitatea și predicatul fără să schimbe sensul."
+  }
+ },
+ "c3l4": {
+  "p": {
+   "q": "Dacă toți liceenii sunt elevi, care e contrapusa parțială a propoziției?",
+   "o": [
+    "Niciun non-elev nu este licean",
+    "Toți non-elevii sunt liceeni",
+    "Unii elevi nu sunt liceeni"
+   ],
+   "a": 0,
+   "e": "Contrapoziția înseamnă obversiune, apoi conversiune. Obversa e „Niciun licean nu este non-elev”, iar conversa ei e „Niciun non-elev nu este licean”."
+  },
+  "r": {
+   "t": "„Cine nu are bilet nu intră”",
+   "x": "Un controlor știe că toți cei care intră la concert au bilet. Din asta rezultă că niciun om fără bilet nu intră. E contrapusa parțială: obversa lui „Toți cei intrați au bilet” e „Niciunul dintre cei intrați nu este fără bilet”, iar conversa ei e „Niciun om fără bilet nu este dintre cei intrați”."
+  }
+ },
+ "c3l5": {
+  "p": {
+   "q": "Ți se cere „obversa conversei” unei propoziții. Ce operație faci prima?",
+   "o": [
+    "Obversiunea",
+    "Conversiunea",
+    "Oricare, rezultatul e același"
+   ],
+   "a": 1,
+   "e": "Ordinea se citește de la coadă spre cap: faci întâi conversa, apoi obversa rezultatului. Cu ordinea schimbată, rezultatul e de obicei altul."
+  },
+  "r": {
+   "t": "Regula de la muzeu, rescrisă în doi pași",
+   "x": "Regula „Niciun adult nu intră gratuit” se poate rescrie în doi pași. Întâi conversa: „Nicio persoană care intră gratuit nu este adult”. Apoi obversa acesteia: „Toate persoanele care intră gratuit sunt non-adulți”. Aceleași operații, făcute în altă ordine, ar da alt rezultat."
+  }
+ },
+ "c3l6": {
+  "p": {
+   "q": "Raționamentul „Unii elevi sunt olimpici, deci toți elevii sunt olimpici” e incorect. De ce?",
+   "o": [
+    "S e nedistribuit în premisă și distribuit în concluzie",
+    "P e distribuit în premisă și nedistribuit în concluzie",
+    "E corect, este o conversiune"
+   ],
+   "a": 0,
+   "e": "Forma e SiP → SaP. Subiectul e nedistribuit în I și distribuit în A, ceea ce încalcă legea distribuirii termenilor."
+  },
+  "r": {
+   "t": "„Unii vecini fac gălăgie, deci toți fac”",
+   "x": "O persoană enervată spune: „Unii vecini fac gălăgie, deci toți vecinii fac gălăgie.” Logic, e SiP → SaP: termenul „vecini” e nedistribuit în premisă și distribuit în concluzie. Legea distribuirii arată exact ce se pierde pe drum: premisa vorbește despre unii, concluzia despre toți."
+  }
+ },
+ "c4l1": {
+  "p": {
+   "q": "„Toți violoniștii sunt muzicieni. Toți muzicienii sunt artiști. Deci toți violoniștii sunt artiști.” Care e termenul mediu?",
+   "o": [
+    "violoniști",
+    "muzicieni",
+    "artiști"
+   ],
+   "a": 1,
+   "e": "Termenul mediu apare în ambele premise și lipsește din concluzie. „Muzicieni” face legătura dintre violoniști și artiști."
+  },
+  "r": {
+   "t": "Rafturile cu etichete roșii",
+   "x": "„Toate produsele cu etichetă roșie sunt reduse. Toți pantofii din raftul ăsta au etichetă roșie. Deci toți pantofii din raftul ăsta sunt reduși.” Termenul „produse cu etichetă roșie” apare în ambele premise și lipsește din concluzie: e termenul mediu, care leagă pantofii de reducere. Cu un raționament așa, clientul ajunge la concluzie fără să verifice fiecare pereche."
+  }
+ },
+ "c4l2": {
+  "p": {
+   "q": "Care e schema modului EIO din figura 1 (majora, minora / concluzia)?",
+   "o": [
+    "MeP, SiM / SoP",
+    "PeM, SiM / SoP",
+    "MeP, MiS / SoP"
+   ],
+   "a": 0,
+   "e": "În figura 1, M e subiect în majoră (M-P) și predicat în minoră (S-M). Literele E, I, O se pun pe rând: MeP, SiM, SoP."
+  },
+  "r": {
+   "t": "Regula de returnare a unui produs",
+   "x": "„Niciun produs deschis nu se returnează. Unele produse din comanda ta sunt deschise. Deci unele produse din comanda ta nu se returnează.” Raționamentul are modul EIO, figura 1: termenul mediu e subiect în majoră și predicat în minoră. Când recunoști modul și figura, vezi imediat că raționamentul e valid."
+  }
+ },
+ "c4l3": {
+  "p": {
+   "q": "„Nicio pisică nu este pasăre. Niciun câine nu este pasăre. Deci nicio pisică nu este câine.” Premisele și concluzia sunt adevărate. E valid silogismul?",
+   "o": [
+    "Da, totul e adevărat",
+    "Nu, din două premise negative nu rezultă nimic",
+    "Nu, concluzia trebuie să fie particulară"
+   ],
+   "a": 1,
+   "e": "Silogismul încalcă regula a treia: din două premise negative nu rezultă nimic. Validitatea ține de formă, nu de adevărul propozițiilor."
+  },
+  "r": {
+   "t": "„Toți oamenii de succes se trezesc devreme”",
+   "x": "Pe rețele circulă un raționament: „Toți oamenii de succes se trezesc devreme. Eu mă trezesc devreme. Deci sunt un om de succes.” E un silogism AAA din figura 2 și încalcă regula mediului: „cei care se trezesc devreme” e predicat în ambele premise, deci nu e distribuit nicăieri. Faptul că două grupuri au o trăsătură comună nu le leagă între ele."
+  }
+ },
+ "c4l4": {
+  "p": {
+   "q": "Verifici un silogism pe diagrama Venn. Ce treci prima dată pe desen?",
+   "o": [
+    "Premisa universală (hașurare)",
+    "Premisa particulară (x)",
+    "Concluzia"
+   ],
+   "a": 0,
+   "e": "Universalele se desenează primele, prin hașurare. Dacă pui x înainte, îl poți așeza într-o zonă care apoi se golește. Concluzia nu se desenează deloc, doar se citește de pe desen."
+  },
+  "r": {
+   "t": "Un sondaj pe trei cercuri",
+   "x": "Un coleg face un sondaj: cine joacă fotbal, cine cântă, cine desenează. Pune răspunsurile pe trei cercuri care se suprapun. Informația „nimeni care cântă nu desenează” hașurează zona comună a celor două cercuri, iar „unii care desenează joacă fotbal” se notează cu un x în ce a rămas liber. Ordinea e aceeași ca la silogism: întâi propozițiile universale, apoi cele particulare."
+  }
+ },
+ "c4l5": {
+  "p": {
+   "q": "Concluzia dată e „Unele vehicule nu sunt electrice”. Ce mod din figura 1 alegi?",
+   "o": [
+    "AAA-1",
+    "EIO-1",
+    "AII-1"
+   ],
+   "a": 1,
+   "e": "Concluzia e de tip SoP, iar modul din figura 1 cu această concluzie e EIO-1: MeP, SiM / SoP."
+  },
+  "r": {
+   "t": "Cum susții o afirmație cu o regulă cunoscută",
+   "x": "O prietenă spune „Unele aplicații nu sunt gratuite” și vrei s-o sprijini cu un raționament. Cauți un termen mediu: „Nicio aplicație cu abonament nu este gratuită. Unele aplicații sunt cu abonament. Deci unele aplicații nu sunt gratuite.” E EIO-1, exact modul recomandat în lecție pentru o concluzie de tip O."
+  }
+ },
+ "c5l1": {
+  "p": {
+   "q": "Un profesor verifică toate cele 12 caiete din clasă, toate sunt făcute, și spune „toți elevii au caietul făcut”. Cât de sigură e concluzia?",
+   "o": [
+    "Sigură, e inducție completă",
+    "Doar probabilă, e inducție incompletă",
+    "Sigură, e deducție"
+   ],
+   "a": 0,
+   "e": "S-au verificat toate cazurile dintr-o mulțime mică și închisă, deci inducția e completă și concluzia e sigură."
+  },
+  "r": {
+   "t": "„Toate autobuzele lor întârzie”",
+   "x": "Un prieten a așteptat de două ori un autobuz de la o firmă, iar ambele au întârziat. Concluzia lui: „toate autobuzele lor întârzie”. E o inducție incompletă: concluzia spune mai mult decât premisele, deci e doar probabilă, iar cu atât de puține cazuri e și slabă. Dacă ar fi verificat toate cursele, ar fi fost inducție completă."
+  }
+ },
+ "c5l2": {
+  "p": {
+   "q": "Două plante la fel, același pământ, aceeași apă. Doar una stă la lumină și doar ea crește. Ce metodă a lui Mill se aplică?",
+   "o": [
+    "Metoda concordanței",
+    "Metoda diferenței",
+    "Metoda variațiilor concomitente"
+   ],
+   "a": 1,
+   "e": "Cele două cazuri sunt identice, cu o singură diferență (lumina). Aceea e probabil cauza, adică metoda diferenței."
+  },
+  "r": {
+   "t": "Bateria care se descarcă mai repede",
+   "x": "Telefonul tău ținea bateria o zi întreagă. De când ai instalat o aplicație nouă, se descarcă într-o jumătate de zi, iar altceva nu s-a schimbat. Prin metoda diferenței, aplicația nouă e probabil cauza. Concluzia rămâne probabilă, dar o poți verifica dezinstalând aplicația."
+  }
+ },
+ "c5l3": {
+  "p": {
+   "q": "Două telefoane au același procesor, aceeași memorie și același ecran. Primul ține bateria 10 ore. Ce poți spune despre al doilea?",
+   "o": [
+    "Sigur ține tot 10 ore",
+    "Probabil ține cam 10 ore",
+    "Nu poți spune absolut nimic"
+   ],
+   "a": 1,
+   "e": "Analogia dă o concluzie probabilă, nu sigură. E mai puternică dacă asemănările sunt multe și au legătură cu însușirea din concluzie."
+  },
+  "r": {
+   "t": "Un antrenor aplică un exercițiu la altă echipă",
+   "x": "Un antrenor a încercat un exercițiu nou cu o echipă și a mers bine. Cealaltă echipă a clubului are jucători de aceeași vârstă, același nivel și același program, deci presupune că exercițiul va merge și acolo. E o analogie: asemănările sunt multe și au legătură cu concluzia, dar concluzia rămâne probabilă. O deosebire importantă, de exemplu mai mulți jucători accidentați, ar slăbi analogia."
+  }
+ },
+ "c6l1": {
+  "p": {
+   "q": "„Trebuie să te odihnești, deoarece ai febră.” Care e concluzia?",
+   "o": [
+    "Trebuie să te odihnești",
+    "Ai febră",
+    "Nu se poate ști"
+   ],
+   "a": 0,
+   "e": "„Deoarece” anunță o premisă, deci „ai febră” e temeiul. Concluzia e propoziția pentru care se dă temeiul, chiar dacă stă la început."
+  },
+  "r": {
+   "t": "Ce susține, de fapt, o reclamă",
+   "x": "O reclamă spune: „Alege pachetul mare, pentru că iese mai ieftin la bucată.” Concluzia e „Alege pachetul mare”, iar „pentru că” anunță premisa. După ce le-ai găsit pe amândouă, poți întreba dacă premisa e adevărată și dacă din ea chiar rezultă concluzia."
+  }
+ },
+ "c6l2": {
+  "p": {
+   "q": "Ai arătat că fundamentul unei demonstrații e fals. Ai arătat că teza e falsă?",
+   "o": [
+    "Da",
+    "Nu, doar că teza nu a fost demonstrată"
+   ],
+   "a": 1,
+   "e": "Respingerea fundamentului sau a procedeului arată doar că teza nu a fost demonstrată. Pentru a respinge teza trebuie să arăți că ea însăși e falsă."
+  },
+  "r": {
+   "t": "Dezbaterea despre începutul orelor",
+   "x": "Un elev susține că școala ar trebui să înceapă mai târziu, pentru că elevii dorm prea puțin. Un coleg arată că premisa e falsă: elevii din clasă dorm destul. Așa a atacat fundamentul: teza primului elev nu a fost demonstrată, dar nici n-a fost arătată ca falsă."
+  }
+ },
+ "c6l3": {
+  "p": {
+   "q": "„Nu-l asculta, e repetent.” Ce eroare de argumentare apare?",
+   "o": [
+    "Ad hominem",
+    "Ad populum",
+    "Omul de paie"
+   ],
+   "a": 0,
+   "e": "Se atacă persoana, nu ce spune ea. Faptul că cineva e repetent nu arată că afirmația lui e falsă."
+  },
+  "r": {
+   "t": "Un slogan despre „cel mai bun suc”",
+   "x": "O reclamă la un suc spune: „Toată lumea îl bea, deci e cel mai bun.” E eroarea ad populum: faptul că mulți fac un lucru nu arată că lucrul e bun."
+  }
+ }
+}

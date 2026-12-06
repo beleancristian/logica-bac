@@ -1,0 +1,133 @@
+<title>Logică, clasa a IX-a</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+{{CSS}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="in">
+      <a class="brand" href="#acasa" style="text-decoration:none">Logică · clasa a IX‑a</a>
+      <nav class="nav" aria-label="Capitole">
+        <a class="dot" href="#cap1" style="--dc:var(--c1)" aria-label="Capitolul 1">1</a>
+        <a class="dot" href="#cap2" style="--dc:var(--c2)" aria-label="Capitolul 2">2</a>
+        <a class="dot" href="#cap3" style="--dc:var(--c3)" aria-label="Capitolul 3">3</a>
+        <a class="dot" href="#cap4" style="--dc:var(--c4)" aria-label="Capitolul 4">4</a>
+        <a class="dot" href="#cap5" style="--dc:var(--c5)" aria-label="Capitolul 5">5</a>
+        <a class="dot" href="#cap6" style="--dc:var(--c6)" aria-label="Capitolul 6">6</a>
+        <button type="button" class="tocbtn" id="toc-btn" aria-haspopup="dialog" aria-expanded="false">☰ Cuprins</button>
+        <a class="bacl" href="#bac">Exersează</a>
+        <a class="bacl" href="#simulare">Simulare</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="view" id="v-acasa">
+    <section class="band cover" style="--ch:var(--c4)">
+      <div class="in">
+        <div class="eyebrow">Logică, argumentare și comunicare · recapitulare și bac</div>
+        <h1>Toată logica de clasa a IX‑a, explicată pentru bac</h1>
+        <p class="lead">Șase capitole, fiecare deschis cu ceva ce poți mișca singur: un pătrat logic, un silogism verificat pe loc, cercuri care se suprapun. Lecțiile explică tot ce s-a cerut la bac între 2015 și 2026, cu exemple rezolvate pas cu pas și cu ce cere baremul. La final: exerciții fără sfârșit și simulări de bac cu cronometru.</p>
+        <div id="home-search" class="hsearch" role="search"></div>
+        <div class="stripe" aria-hidden="true"><span style="background:var(--c1)"></span><span style="background:var(--c2)"></span><span style="background:var(--c3)"></span><span style="background:var(--c4)"></span><span style="background:var(--c5)"></span><span style="background:var(--c6)"></span></div>
+        {{IMG:coperta}}
+      </div>
+    </section>
+    <div class="in">
+      <section id="home-today" class="today widget" aria-label="Azi"></section>
+      <section id="harta" class="harta widget" aria-label="Harta cărții"></section>
+      <div class="home-grid">
+        <a class="ccard" href="#cap1" style="--cc:var(--c1)"><span class="thumb">{{THUMB:cap1-termeni}}<span class="n">1</span></span><span class="t">Termenii</span><span class="h">Ce se întâmplă cu „patrulater” când îi adaugi „cu un unghi drept”?</span><span class="s">intensiune și extensiune · tipuri · raporturi și diagrame Euler · definiția · clasificarea</span></a>
+        <a class="ccard" href="#cap2" style="--cc:var(--c2)"><span class="thumb">{{THUMB:cap2-propozitii}}<span class="n">2</span></span><span class="t">Propozițiile categorice</span><span class="h">Dacă „Toți elevii sunt sportivi” e adevărată, ce știi despre „Unii elevi nu sunt sportivi”?</span><span class="s">structura · A, E, I, O · distribuirea termenilor · pătratul logic</span></a>
+        <a class="ccard" href="#cap3" style="--cc:var(--c3)"><span class="thumb">{{THUMB:cap3-inferente}}<span class="n">3</span></span><span class="t">Inferențele imediate</span><span class="h">Din „Toți liceenii sunt elevi” rezultă „Toți elevii sunt liceeni”?</span><span class="s">conversiunea · obversiunea · contrapoziția</span></a>
+        <a class="ccard" href="#cap4" style="--cc:var(--c4)"><span class="thumb">{{THUMB:cap4-silogism}}<span class="n">4</span></span><span class="t">Silogismul</span><span class="h">Toți violoniștii sunt muzicieni. Unii artiști sunt muzicieni. Deci unii artiști sunt violoniști?</span><span class="s">structura · figuri și moduri · regulile · diagrame Venn</span></a>
+        <a class="ccard" href="#cap5" style="--cc:var(--c5)"><span class="thumb">{{THUMB:cap5-inductie}}<span class="n">5</span></span><span class="t">Raționamentele inductive și analogia</span><span class="h">Cinci colegi au avut dureri de burtă după banchet. Ce au mâncat toți?</span><span class="s">deducție și inducție · metodele lui Mill · analogia</span></a>
+        <a class="ccard" href="#cap6" style="--cc:var(--c6)"><span class="thumb">{{THUMB:cap6-argumentare}}<span class="n">6</span></span><span class="t">Argumentarea</span><span class="h">De ce „Nu-l asculta, e repetent” nu e un argument?</span><span class="s">premise și concluzie · demonstrația și respingerea · erorile de argumentare</span></a>
+        <a class="ccard bac-card" href="#bac" style="--cc:var(--c4)"><span class="thumb">{{THUMB:card-exerseaza}}</span><span class="t">Exersează pentru bac</span><span class="h">Exerciții noi la fiecare apăsare, din toate capitolele, corectate pe loc.</span><span class="s">ca la Subiectele I, II și III de la proba de logică</span></a>
+        <a class="ccard bac-card" href="#simulare" style="--cc:var(--c6)"><span class="thumb">{{THUMB:card-simulare}}</span><span class="t">Simulare de bac, cu cronometru</span><span class="h">O lucrare întreagă, ca la examen: trei subiecte, 3 ore, nota la final și ce ai greșit.</span><span class="s">structura bacului din 2024-2026 · se generează alta la fiecare simulare</span></a>
+        <a class="ccard bac-card" href="#caiet" style="--cc:var(--c3)"><span class="thumb">{{THUMB:card-caiet}}</span><span class="t">Caietul meu</span><span class="h">Ce lecții ai citit, cât ai nimerit la întrebări și notele de la simulări.</span><span class="s">se păstrează pe acest telefon sau calculator</span></a>
+        <a class="ccard bac-card" href="#glosar" style="--cc:var(--c2)"><span class="thumb">{{THUMB:card-glosar}}</span><span class="t">Glosar</span><span class="h">Toți termenii din carte, fiecare explicat într-o propoziție, cu link spre lecție.</span><span class="s">cu căutare</span></a>
+        {{SUBIECTE_CARD}}
+      </div>
+      <section id="bacmap" class="bacmap widget"></section>
+      <section id="programa" class="widget progr"></section>
+      <div class="howto">
+        <h2>Cum o folosești</h2>
+        <ul>
+          <li>În fiecare zi, cele 5 întrebări din „Azi”: cele greșite revin a doua zi, cele știute după câteva zile, ca să nu le uiți până la bac.</li>
+          <li>Ca să-ți amintești, citește un capitol pe zi. Fiecare lecție are la final „Verifică-te”. Casetele „Cum se punctează” spun ce cere baremul.</li>
+          <li>Când te simți pregătit, dă o simulare: 3 ore, nota la final și ce ai greșit.</li>
+          <li>Ca să exersezi, intră la „Exersează” și alege capitolele. Exercițiile sunt făcute pe loc, deci nu se repetă la fel.</li>
+          <li>Când greșești, citește explicația și propoziția din lecție de sub ea. Apasă „Vezi propoziția în lecție” ca s-o găsești colorată în lecție.</li>
+          <li>Fiecare lecție are o fișă de lucru de tipărit, cu răspunsurile pe o pagină separată.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+{{CHAPTERS}}
+
+  <main class="view" id="v-bac" hidden style="--ch:var(--c4)">
+    <section class="band">
+      <div class="in">
+        <div class="eyebrow">Exersează pentru bac</div>
+        <h1>Zece întrebări, ca la bac</h1>
+        <p class="lead">Un test nou de fiecare dată, cu întrebările împărțite pe capitole cum se împart punctele la proba de logică: cele mai multe din termeni, inferențe și silogism, mai puține din propoziții, rar din inducție și argumentare. Răspunzi la toate, apoi vezi cât ai nimerit și ce lecții să recitești. Mai jos ai exerciții fără sfârșit, pe capitolele pe care le alegi.</p>
+      </div>
+    </section>
+    <div class="in"><div class="lift"><div id="test10" class="widget t10"></div></div>
+      <h2 class="t10-more">Exerciții fără sfârșit</h2>
+      <div class="gen" data-gen="all"></div><div style="height:48px"></div></div>
+  </main>
+
+  <main class="view" id="v-simulare" hidden style="--ch:var(--c6)">
+    <section class="band"><div class="in">
+      <div class="eyebrow">Simulare de bac</div>
+      <h1>Trei ore, trei subiecte, o notă</h1>
+      <p class="lead">O lucrare nouă la fiecare simulare, cu structura și punctajele de la bacul din 2024-2026. Lucrezi fără ajutor, iar la final vezi nota, punctele pe fiecare cerință și unde ai pierdut puncte.</p>
+    </div></section>
+    <div class="in"><div class="lift"><div id="sim"></div></div><div style="height:48px"></div></div>
+  </main>
+
+  <main class="view" id="v-glosar" hidden style="--ch:var(--c2)">
+    <section class="band"><div class="in">
+      <div class="eyebrow">Glosar</div>
+      <h1>Termenii logicii, pe scurt</h1>
+      <p class="lead">Fiecare termen într-o singură propoziție, cum îl recunoști la grilă, cu link spre lecția în care e explicat.</p>
+    </div></section>
+    <div class="in"><div class="lift widget" id="glosar"></div><div style="height:48px"></div></div>
+  </main>
+
+  <main class="view" id="v-caiet" hidden style="--ch:var(--c3)">
+    <section class="band"><div class="in">
+      <div class="eyebrow">Caietul meu</div>
+      <h1>Cât ai lucrat și cum îți merge</h1>
+      <p class="lead">Lecțiile citite, întrebările nimerite, exercițiile și notele de la simulări. Se păstrează doar pe acest dispozitiv.</p>
+    </div></section>
+    <div class="in"><div class="lift" id="caiet"></div><div style="height:48px"></div></div>
+  </main>
+
+  <main class="view" id="v-greseli" hidden style="--ch:var(--c5)">
+    <section class="band"><div class="in">
+      <div class="eyebrow">Greșelile mele</div>
+      <h1>Ce ai greșit, de refăcut</h1>
+      <p class="lead">Aici se adună întrebările la care ai răspuns greșit ultima dată, din lecții, din teste și din repetarea zilnică. Când nimerești o întrebare, iese din listă. Revine în repetarea de zi cu zi, ca să nu o uiți.</p>
+    </div></section>
+    <div class="in"><div class="lift" id="greseli"></div><div style="height:48px"></div></div>
+  </main>
+
+{{SUBIECTE_VIEW}}
+
+  <footer><div class="in">
+    <p>Scrisă după programa „Logică, argumentare și comunicare”, pe care au făcut-o elevii intrați la liceu înainte de 2026, și după subiectele de bac din anii trecuți. Nu e manual aprobat și încă nu a citit-o un profesor de logică.</p>
+    <p><a href="#glosar" style="color:inherit">Glosar</a> · <a href="#caiet" style="color:inherit">Caietul meu</a> · <a href="#subiecte" style="color:inherit">Variantele de bac</a></p>
+    <p>6 capitole · noiembrie 2026</p>
+  </div></footer>
+</div>
+
+<script>
+{{JS}}
+</script>

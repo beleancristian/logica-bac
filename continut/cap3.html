@@ -1,0 +1,173 @@
+  <section class="chap-head">
+    <div class="eyebrow">Capitolul 3 · Inferențele imediate</div>
+    <h1>Din „Toți liceenii sunt elevi” rezultă „Toți elevii sunt liceeni”?</h1>
+    <p class="lead">Nu. Rezultă doar „Unii elevi sunt liceeni”. Alege o propoziție și vezi tot ce poți scoate din ea, într-un singur pas, fără nicio altă premisă.</p>
+    <div class="widget" id="w-inf">
+      <div class="sel-row">
+        <label class="hint" for="inf-type">Tipul:</label>
+        <select id="inf-type"><option value="A">A · Toți S sunt P</option><option value="E">E · Niciun S nu este P</option><option value="I">I · Unii S sunt P</option><option value="O">O · Unii S nu sunt P</option></select>
+        <label class="hint" for="inf-pair">Despre:</label>
+        <select id="inf-pair"></select>
+      </div>
+      <p class="sent" id="inf-given" style="font-size:1.05rem"></p>
+      <div class="inf-rows" id="inf-rows"></div>
+    </div>
+  </section>
+
+  <article class="lesson" id="c3l1">
+    <div class="num">3.1</div>
+    <h2>Ce e o inferență imediată</h2>
+    <p class="q">Poți trage o concluzie dintr-o singură propoziție?</p>
+    <div class="text">
+      <p>Un <b>raționament</b> (o inferență) trece de la una sau mai multe propoziții date, <b>premisele</b>, la o propoziție nouă, <b>concluzia</b>. Când concluzia rezultă dintr-o singură premisă, inferența e <b>imediată</b>. Când are nevoie de două sau mai multe premise, e <b>mediată</b>, cum e silogismul din capitolul următor.</p>
+      <p>Inferențele imediate sunt de două feluri. Cele pe <b>pătratul logic</b> le știi deja din capitolul 2: din adevărul sau falsul unei propoziții afli valoarea celorlalte. Cele prin <b>schimbarea formei</b> sunt conversiunea, obversiunea și contrapoziția, din lecțiile de mai jos.</p>
+      <p>Regula care le ține pe toate: <b>un termen nedistribuit în premisă nu poate fi distribuit în concluzie</b>. Dacă premisa vorbește doar despre unii P, concluzia nu are voie să vorbească despre toți P.</p>
+    </div>
+    <div class="quiz" data-quiz="c3l1"></div>
+  </article>
+
+  <article class="lesson" id="c3l2">
+    <div class="num">3.2</div>
+    <h2>Conversiunea: subiectul și predicatul își schimbă locul</h2>
+    <p class="q">De ce „Niciun pește nu e mamifer” se întoarce liniștit, dar „Toți peștii sunt animale” nu?</p>
+    <div class="text">
+      <p>Conversiunea schimbă locul subiectului cu predicatul și păstrează calitatea. Premisa se numește <b>convertendă</b>, concluzia <b>conversă</b>.</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Premisa</th><th>Conversa</th><th>Cum</th><th>De ce</th></tr></thead>
+      <tbody>
+        <tr><td class="mono tA">SaP</td><td class="mono">PiS</td><td>prin accident (pierde universalitatea)</td><td>P e nedistribuit în premisă, deci nu poate deveni subiect universal</td></tr>
+        <tr><td class="mono tE">SeP</td><td class="mono">PeS</td><td>simplă</td><td>ambii termeni sunt distribuiți și rămân distribuiți</td></tr>
+        <tr><td class="mono tI">SiP</td><td class="mono">PiS</td><td>simplă</td><td>niciun termen nu e distribuit, nici înainte, nici după</td></tr>
+        <tr><td class="mono tO">SoP</td><td class="no">nu are</td><td>-</td><td>S e nedistribuit în premisă, dar ar deveni distribuit ca predicat al unei O</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box"><h3>Cum scrii la bac</h3><ul>
+      <li>Formal: <span class="mono">SaP → PiS</span>. Natural: „Toți liceenii sunt elevi” → „Unii elevi sunt liceeni”.</li>
+      <li>La O scrii explicit: „Propoziția nu are conversă, deoarece subiectul, nedistribuit în premisă, ar deveni distribuit în concluzie.”</li>
+      <li>Acordul se schimbă odată cu termenii: din „Toate cărțile sunt romane” iese „Unele romane sunt cărți”.</li>
+    </ul></div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Să întorci A simplu: din „Toți peștii sunt animale” nu rezultă „Toate animalele sunt pești”.</li>
+      <li>Să încerci conversa lui O. Răspunsul corect la bac e că O nu se convertește.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c3l2"></div>
+  </article>
+
+  <article class="lesson" id="c3l3">
+    <div class="num">3.3</div>
+    <h2>Obversiunea: schimbi calitatea și negi predicatul</h2>
+    <p class="q">Cum spui același lucru cu „nu” în loc de „da”?</p>
+    <div class="text">
+      <p>Obversiunea păstrează subiectul și cantitatea, schimbă <b>calitatea</b> (afirmativă devine negativă și invers) și înlocuiește predicatul cu contradictoriul lui, non-P (scris <span class="mono">P̄</span>). Merge la toate patru tipurile și spune exact același lucru, cu alte cuvinte.</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Premisa</th><th>Obversa</th><th>Exemplu</th></tr></thead>
+      <tbody>
+        <tr><td class="mono tA">SaP</td><td class="mono">SeP̄</td><td>Toți elevii sunt sportivi → Niciun elev nu este non-sportiv.</td></tr>
+        <tr><td class="mono tE">SeP</td><td class="mono">SaP̄</td><td>Niciun elev nu este sportiv → Toți elevii sunt non-sportivi.</td></tr>
+        <tr><td class="mono tI">SiP</td><td class="mono">SoP̄</td><td>Unii elevi sunt sportivi → Unii elevi nu sunt non-sportivi.</td></tr>
+        <tr><td class="mono tO">SoP</td><td class="mono">SiP̄</td><td>Unii elevi nu sunt sportivi → Unii elevi sunt non-sportivi.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box"><h3>Pe scurt</h3><ul>
+      <li>Două negații se anulează: schimbi și calitatea, și predicatul.</li>
+      <li>A ↔ E și I ↔ O, cu P devenit non-P.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c3l3"></div>
+  </article>
+
+  <article class="lesson" id="c3l5">
+    <div class="num">3.4</div>
+    <h2>Operații compuse: obversa conversei și celelalte</h2>
+    <p class="q">Ce înseamnă „obversa conversei” și în ce ordine lucrezi?</p>
+    <div class="text">
+      <p>La Subiectul al II-lea apar aproape mereu cerințe ca „obversa conversei”, „conversa subcontrarei” sau chiar „obversa conversei obversei”. Sunt doar operații pe care le știi deja, aplicate una după alta.</p>
+      <p><b>Ordinea se citește de la coadă spre cap.</b> „Obversa conversei propoziției P” înseamnă: faci întâi conversa lui P, apoi obversa rezultatului. Ultimul cuvânt din cerință e primul pas.</p>
+      <p>La fiecare pas scrii forma formală. Doar la sfârșit traduci în limbaj natural. Dacă un pas nu se poate face (de exemplu conversa unei O), răspunsul e că operația nu are rezultat și spui de ce.</p>
+    </div>
+    <div class="fig">
+      <h3 class="figt">Rezolvat pas cu pas</h3>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Cerința</th><th>Pașii, formal</th><th>Răspunsul în limbaj natural</th></tr></thead>
+        <tbody>
+          <tr><td>Obversa conversei propoziției „Niciun elev nu este sportiv de performanță”</td><td class="mono">SeP → (conversa) PeS → (obversa) PaS̄</td><td>Toți sportivii de performanță sunt non-elevi.</td></tr>
+          <tr><td>Conversa obversei propoziției „Unele cărți nu sunt romane polițiste”</td><td class="mono">SoP → (obversa) SiP̄ → (conversa) P̄iS</td><td>Unele non-romane polițiste sunt cărți.</td></tr>
+          <tr><td>Conversa subcontrarei propoziției „Unele filme sunt comedii”</td><td class="mono">SiP → (subcontrara) SoP → (conversa) nu are</td><td>Nu are: subcontrara e o propoziție O, iar O nu se convertește.</td></tr>
+          <tr><td>Obversa conversei obversei propoziției „Toate plantele sunt specii ocrotite”</td><td class="mono">SaP → (obv.) SeP̄ → (conv.) P̄eS → (obv.) P̄aS̄</td><td>Toate non-speciile ocrotite sunt non-plante.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="box"><h3>Cum se punctează</h3><ul>
+      <li>De obicei primești punctele separat pentru forma formală și pentru limbajul natural. Scrie-le pe amândouă, chiar dacă par evidente.</li>
+      <li>Scrie și pașii intermediari. Dacă greșești ultimul pas, pașii corecți arată că știi metoda.</li>
+      <li>Termenul negat se scrie cu „non-” în față, legat cu cratimă: non-elevi, non-sportivi.</li>
+    </ul></div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Să începi cu primul cuvânt din cerință. „Obversa conversei” începe cu conversa.</li>
+      <li>Să uiți că la conversa lui A propoziția devine particulară: SaP → PiS, nu PaS.</li>
+      <li>Să pui „non-” la subiect când faci obversiunea. Obversiunea neagă doar predicatul.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c3l5"></div>
+  </article>
+
+  <article class="lesson" id="c3l6">
+    <div class="num">3.5</div>
+    <h2>Raționamentele a doi elevi: formalizezi, decizi, explici</h2>
+    <p class="q">Cum arăți că un raționament e incorect, cu o singură frază?</p>
+    <div class="text">
+      <p>Cerința apare la fiecare bac și valorează 8 puncte. Primești două raționamente în limbaj natural, făcute de doi elevi, și trebuie: a) să le scrii în limbaj formal; b) să spui care e corect și care nu; c) să explici de ce unul dintre ele e corect sau incorect.</p>
+      <p>Instrumentul e <b>legea distribuirii termenilor</b>: un termen care nu e distribuit în premisă nu poate fi distribuit în concluzie. Îți amintești din capitolul 2: subiectul e distribuit în A și E, predicatul în E și O.</p>
+    </div>
+    <div class="fig">
+      <h3 class="figt">Rezolvat pas cu pas</h3>
+      <div class="text">
+        <p><b>Andrei:</b> „Dacă toți muzicienii sunt compozitori, atunci toți compozitorii sunt muzicieni.”<br><b>Ioana:</b> „Dacă niciun muzician nu este compozitor, atunci niciun compozitor nu este muzician.”</p>
+        <p><b>a) Formalizare.</b> Andrei: <span class="mono">SaP → PaS</span>. Ioana: <span class="mono">SeP → PeS</span>.</p>
+        <p><b>b) Corectitudine.</b> Raționamentul Ioanei e corect: e conversiunea simplă a unei propoziții E. Raționamentul lui Andrei e incorect.</p>
+        <p><b>c) Explicația, cum o scrii pe foaie:</b> „Raționamentul lui Andrei este incorect, deoarece termenul P este nedistribuit în premisă (predicat într-o propoziție universal afirmativă) și distribuit în concluzie (subiect într-o propoziție universal afirmativă), ceea ce încalcă legea distribuirii termenilor.”</p>
+      </div>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Raționamente care apar des</th><th>Corect?</th><th>De ce</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">SaP → PaS</td><td>nu</td><td>P nedistribuit în premisă, distribuit în concluzie</td></tr>
+        <tr><td class="mono">SaP → PiS</td><td>da</td><td>conversiunea prin accident a lui A</td></tr>
+        <tr><td class="mono">SeP → PeS</td><td>da</td><td>conversiunea simplă a lui E</td></tr>
+        <tr><td class="mono">SiP → PiS</td><td>da</td><td>conversiunea simplă a lui I</td></tr>
+        <tr><td class="mono">SoP → PoS</td><td>nu</td><td>S nedistribuit în premisă, distribuit în concluzie</td></tr>
+        <tr><td class="mono">SaP → SeP̄</td><td>da</td><td>obversiunea lui A</td></tr>
+        <tr><td class="mono">SiP → SaP</td><td>nu</td><td>S nedistribuit în premisă (I), distribuit în concluzie (A)</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box"><h3>Cum se punctează</h3><ul>
+      <li>Explicația primește puncte doar dacă numește termenul (S sau P) și spune unde e distribuit și unde nu. „Pentru că nu e voie” nu primește puncte.</li>
+      <li>Dacă raționamentul e corect, explicația spune ce operație e, de exemplu „conversiunea simplă a unei propoziții universal negative”.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c3l6"></div>
+  </article>
+
+  <article class="lesson" id="c3l4">
+    <div class="num">3.6</div>
+    <h2>Contrapoziția: obversiune, apoi conversiune</h2>
+    <p class="q">Dacă toți liceenii sunt elevi, ce poți spune despre cei care nu sunt elevi?</p>
+    <div class="box"><h3>La bac</h3><ul><li>Contrapoziția nu s-a cerut în nicio variantă din 2015-2026. O poți citi pentru înțelegere, dar nu insista pe ea.</li></ul></div>
+    <div class="text">
+      <p>Contrapoziția pune non-P pe locul subiectului. Se obține în doi pași: faci <b>obversa</b>, apoi <b>conversa</b> ei. Rezultatul e <b>contrapusa parțială</b>. Dacă mai faci o obversiune, ajungi la <b>contrapusa totală</b>, în care și predicatul e negat (non-S).</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Premisa</th><th>Obversa</th><th>Contrapusa parțială</th><th>Contrapusa totală</th></tr></thead>
+      <tbody>
+        <tr><td class="mono tA">SaP</td><td class="mono">SeP̄</td><td class="mono">P̄eS</td><td class="mono">P̄aS̄</td></tr>
+        <tr><td class="mono tE">SeP</td><td class="mono">SaP̄</td><td class="mono">P̄iS</td><td class="mono">P̄oS̄</td></tr>
+        <tr><td class="mono tI">SiP</td><td class="mono">SoP̄</td><td class="no">nu are (O nu se convertește)</td><td class="no">nu are</td></tr>
+        <tr><td class="mono tO">SoP</td><td class="mono">SiP̄</td><td class="mono">P̄iS</td><td class="mono">P̄oS̄</td></tr>
+      </tbody>
+    </table></div>
+    <div class="text"><p>Exemplu pentru A: „Toți liceenii sunt elevi” → „Niciun licean nu este non-elev” → „Niciun non-elev nu este licean” → „Toți non-elevii sunt non-liceeni”.</p></div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Să uiți că I nu are contrapusă: obversa ei e O, iar O nu se convertește.</li>
+      <li>La E, conversiunea din al doilea pas e prin accident (A → I), așa că și contrapusa iese particulară.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c3l4"></div>
+  </article>

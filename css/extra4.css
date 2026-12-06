@@ -1,0 +1,115 @@
+/* ================= 18 nov 2026, seara: greșelile, cartonașele, harta, ce ai scris, programa, mărimea textului, vocea ================= */
+body{font-size:1rem}
+.toc-fs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0 4px;font-size:.85rem;color:var(--muted)}
+.toc-fs .chip{padding:3px 10px;font-weight:700}
+
+/* greșelile mele */
+.gr-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.gr-left{font-weight:700;color:var(--ch)}
+.gr-qs{display:grid;gap:10px}
+.gr-done{opacity:.55;transition:opacity .4s}
+.gr-g{display:grid;gap:6px;padding:10px 0;border-top:1px solid var(--line)}
+.gr-gt{display:flex;justify-content:space-between;gap:10px}
+.gr-gt span{font-size:.8rem;color:var(--muted)}
+.gr-badge{display:inline-block;margin:0 0 10px;font-weight:600;color:var(--c5);text-decoration:none}
+
+/* cartonașele */
+.fl-bar{display:flex;gap:6px;margin-bottom:10px}
+.fl{padding:16px}
+.fl-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;font-size:.85rem;color:var(--muted)}
+.fl-top select{font:inherit;padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.fl-card{position:relative;display:block;width:100%;min-height:200px;border:0;padding:0;background:none;cursor:pointer;perspective:900px;font:inherit;color:var(--ink)}
+.fl-f,.fl-b{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:8px;padding:18px;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1);text-align:center}
+.fl-f{background:var(--ch);color:var(--onch,#fff)}
+.fl-f b{font-family:var(--f-display);font-size:1.6rem;line-height:1.2}
+.fl-f small,.fl-b small{font-size:.72rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.8}
+.fl-f em,.fl-b em{font-size:.78rem;opacity:.75}
+.fl-b{background:var(--bg);box-shadow:0 0 0 2px var(--ch);transform:rotateY(180deg);font-size:1rem;line-height:1.5}
+.fl-card.on .fl-f{transform:rotateY(-180deg)}
+.fl-card.on .fl-b{transform:rotateY(0)}
+.fl-act{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.fl-act[hidden]{display:none!important}
+.fl-done{text-align:center;padding:20px 0}
+@media (prefers-reduced-motion: reduce){.fl-f,.fl-b{transition:none}}
+
+/* harta cărții */
+.harta{padding:18px;margin-bottom:22px;--ch:var(--c4)}
+.harta h2{margin:2px 0 12px;font-family:var(--f-display);font-size:1.35rem}
+.hr-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.hr-steps{display:flex;align-items:flex-end;gap:6px;min-height:230px}
+.hr-st{position:relative;flex:1;display:grid;align-content:start;gap:4px;padding:10px 8px 14px;border-radius:12px 12px 4px 4px;background:var(--cc);color:var(--onc,#fff);text-decoration:none;min-width:0;overflow:hidden}
+.hr-steps .hr-st:nth-child(1){height:96px}.hr-steps .hr-st:nth-child(2){height:140px}.hr-steps .hr-st:nth-child(3){height:184px}.hr-steps .hr-st:nth-child(4){height:228px}
+.hr-n{font-family:var(--f-display);font-size:1.5rem;font-weight:700;line-height:1}
+.hr-t b{display:block;font-size:.88rem;line-height:1.2}
+.hr-t small{display:block;font-size:.7rem;line-height:1.25;opacity:.85;margin-top:2px}
+.hr-p{position:absolute;left:0;right:0;bottom:0;height:5px;background:color-mix(in srgb,#000 25%,transparent)}
+.hr-p i{display:block;height:100%;width:var(--p);background:currentColor;opacity:.9}
+.hr-side{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.hr-sm{border-radius:12px;min-height:76px}
+.harta .hr-st{transform:translateY(24px);opacity:0}
+.harta.go .hr-st{transform:none;opacity:1;transition:transform .5s calc(var(--i)*.12s) cubic-bezier(.2,1.3,.4,1),opacity .4s calc(var(--i)*.12s)}
+@media (min-width:760px){.hr-wrap{grid-template-columns:2fr 1fr;align-items:end}.hr-side{grid-template-columns:1fr}}
+@media (prefers-reduced-motion: reduce){.harta .hr-st{transform:none;opacity:1;transition:none}}
+
+/* ce ai scris */
+.box.note textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
+.note-s{font-size:.78rem;color:var(--muted)}
+.cn-n{padding:8px 0;border-top:1px solid var(--line)}
+.cn-n p{margin:4px 0 0;white-space:pre-wrap}
+
+/* programa */
+.progr{padding:18px;margin-top:16px;--ch:var(--c1)}
+.progr h2{margin:2px 0 4px;font-family:var(--f-display);font-size:1.35rem}
+.pg-lead{margin:0;color:var(--muted)}
+.progr table{margin-top:10px}
+.progr td a{display:inline-block;margin:0 6px 2px 0;font-weight:700}
+.progr .pg-grp td{font-weight:700;color:var(--ch);padding-top:14px}
+
+/* vocea lecției */
+.lvoice{display:grid;gap:6px;margin:6px 0 12px;padding:10px 12px;border-radius:12px;background:var(--paper);box-shadow:0 0 0 1px var(--line)}
+.lvoice b{font-size:.9rem}
+.lvoice audio{width:100%}
+@media (max-width:559px){
+  .hr-steps{flex-direction:column-reverse;align-items:stretch;min-height:0;gap:5px}
+  .hr-steps .hr-st{height:auto!important;margin-left:calc(var(--i)*9%);border-radius:12px;grid-template-columns:auto 1fr;align-items:center;column-gap:10px;padding:9px 12px 12px}
+  .hr-steps .hr-st .hr-n{grid-row:span 2}
+  .hr-sm{grid-template-columns:auto 1fr;align-items:center;column-gap:8px}
+}
+.fl-bar{margin-top:14px}
+.lv-old summary{cursor:pointer;font-size:.82rem;color:var(--muted);margin-top:4px}
+.lv-old audio{width:100%;margin-top:6px}
+
+/* cardurile de pe copertă: aceleași rânduri pe toată linia, numere vizibile (18 nov) */
+@supports (grid-template-rows:subgrid){
+  .home-grid{grid-auto-rows:auto;row-gap:16px}
+  .ccard{grid-row:span 5;grid-template-rows:subgrid;row-gap:6px;align-content:start}
+  .ccard .t{align-self:end}
+}
+.ccard .thumb{aspect-ratio:3/2;overflow:hidden}
+.ccard .thumb img{position:absolute;inset:0}
+.ccard .thumb .n{left:12px;bottom:12px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:var(--paper);color:var(--cc);box-shadow:0 0 0 3px var(--cc),0 4px 14px rgba(0,0,0,.3);text-shadow:none;line-height:1}
+.ccard .h{margin:0}
+.ccard .s{align-self:start}
+.ccard .prg{align-self:end}
+
+/* lista lecțiilor: pe rânduri, fără derulare laterală */
+.lnav{flex-wrap:wrap;overflow:visible;row-gap:8px}
+.lnav a{flex:0 1 auto;max-width:100%}
+.lnav a .ln-t{overflow:hidden;text-overflow:ellipsis}
+@media (min-width:700px){.lnav a{max-width:19rem}}
+@media (max-width:699px){
+  .lnav{gap:6px}
+  .lnav a{padding:7px 12px}
+  .lnav a:not([aria-current]) .ln-t{display:none}
+  .lnav a[aria-current]{white-space:normal}
+  .lnav a[aria-current] .ln-t{white-space:normal}
+}
+
+/* harta cărții, tema deschisă: treapta 4 pe un galben mai închis, ca să poată avea text alb ca celelalte (contrast 5,5:1) */
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .hr-st[href="#cap4"]{background:#9A5A00;color:#fff}}
+:root[data-theme="light"] .hr-st[href="#cap4"]{background:#9A5A00;color:#fff}
+
+/* textul de pe butoane și elementele colorate se potrivește cu culoarea secțiunii (18 nov: „Începe” avea text închis pe verde) */
+.today{--onch:var(--onc3)}
+.progr{--onch:var(--onc1)}
+#v-simulare{--onch:var(--onc6)} #v-glosar{--onch:var(--onc2)} #v-caiet{--onch:var(--onc3)} #v-greseli{--onch:var(--onc5)}

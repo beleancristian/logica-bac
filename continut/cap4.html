@@ -1,0 +1,194 @@
+  <section class="chap-head">
+    <div class="eyebrow">Capitolul 4 · Silogismul</div>
+    <h1>Toți violoniștii sunt muzicieni. Unii artiști sunt muzicieni. Deci unii artiști sunt violoniști?</h1>
+    <p class="lead">Sună bine, dar nu e valid. Construiește orice silogism mai jos: alege figura și modul, iar pagina verifică pe loc toate regulile și desenează diagrama Venn.</p>
+    <div class="widget" id="w-syl">
+      <div class="sel-row">
+        <label class="hint" for="syl-fig">Figura:</label>
+        <select id="syl-fig"><option value="1">1 · M-P, S-M</option><option value="2">2 · P-M, S-M</option><option value="3">3 · M-P, M-S</option><option value="4">4 · P-M, M-S</option></select>
+        <label class="hint" for="syl-m1">Modul:</label>
+        <select id="syl-m1" aria-label="Premisa majoră"><option>A</option><option>E</option><option>I</option><option>O</option></select>
+        <select id="syl-m2" aria-label="Premisa minoră"><option>A</option><option>E</option><option>I</option><option>O</option></select>
+        <select id="syl-m3" aria-label="Concluzia"><option>A</option><option>E</option><option>I</option><option>O</option></select>
+      </div>
+      <div class="sel-row">
+        <label class="hint" for="syl-terms">Termenii:</label>
+        <select id="syl-terms"></select>
+        <button class="chip" type="button" id="syl-rand">Un mod valid la întâmplare</button>
+      </div>
+      <div class="syl" id="syl-text"></div>
+      <div id="syl-verdict"></div>
+      <ul class="rules" id="syl-rules"></ul>
+      <div class="venn" id="syl-venn"></div>
+      <p class="figcap" id="syl-venn-cap"></p>
+    </div>
+  </section>
+
+  <article class="lesson" id="c4l1">
+    <div class="num">4.1</div>
+    <h2>Din ce e făcut un silogism</h2>
+    <p class="q">Ce leagă cele două premise?</p>
+    <div class="text">
+      <p><b>Silogismul</b> e o inferență mediată: din două propoziții categorice, premisele, scoate o a treia, concluzia. Are exact trei termeni.</p>
+      <p><b>Termenul minor (S)</b> e subiectul concluziei. <b>Termenul major (P)</b> e predicatul concluziei. <b>Termenul mediu (M)</b> apare în ambele premise și lipsește din concluzie: el face legătura.</p>
+      <p><b>Premisa majoră</b> e cea care conține termenul major. <b>Premisa minoră</b> e cea care conține termenul minor. La bac le scrii mereu în ordinea: majora, minora, concluzia.</p>
+    </div>
+    <div class="fig">
+      <div class="syl">
+        <span>Toți muzicienii sunt artiști. <span class="f">MaP · premisa majoră</span></span>
+        <span>Toți violoniștii sunt muzicieni. <span class="f">SaM · premisa minoră</span></span>
+        <span class="line"></span>
+        <span>Toți violoniștii sunt artiști. <span class="f">SaP · concluzia</span></span>
+      </div>
+      <p class="figcap">S = violoniști, P = artiști, M = muzicieni. Modul e AAA, figura 1.</p>
+    </div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Să iei drept majoră prima propoziție din enunț. Majora e cea cu predicatul concluziei, oriunde ar fi scrisă.</li>
+      <li>Să găsești patru termeni: dacă un cuvânt are două sensuri în premise, silogismul are de fapt patru termeni și nu e valid.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c4l1"></div>
+  </article>
+
+  <article class="lesson" id="c4l2">
+    <div class="num">4.2</div>
+    <h2>Figuri și moduri</h2>
+    <p class="q">Cum scrii scurt forma unui silogism?</p>
+    <div class="text">
+      <p><b>Figura</b> spune unde stă termenul mediu. <b>Modul</b> spune tipurile celor trei propoziții, în ordinea majoră, minoră, concluzie. „AII-3” înseamnă: majora A, minora I, concluzia I, figura a treia.</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Figura</th><th>Majora</th><th>Minora</th><th>Unde e M</th><th>Moduri valide</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">1</td><td class="mono">M-P</td><td class="mono">S-M</td><td>subiect în majoră, predicat în minoră</td><td class="mono">AAA, EAE, AII, EIO (AAI, EAO)</td></tr>
+        <tr><td class="mono">2</td><td class="mono">P-M</td><td class="mono">S-M</td><td>predicat în ambele</td><td class="mono">EAE, AEE, EIO, AOO (EAO, AEO)</td></tr>
+        <tr><td class="mono">3</td><td class="mono">M-P</td><td class="mono">M-S</td><td>subiect în ambele</td><td class="mono">AAI, IAI, AII, EAO, OAO, EIO</td></tr>
+        <tr><td class="mono">4</td><td class="mono">P-M</td><td class="mono">M-S</td><td>predicat în majoră, subiect în minoră</td><td class="mono">AAI, AEE, IAI, EAO, EIO (AEO)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="figcap">În paranteză sunt modurile slăbite: au concluzie particulară acolo unde ar fi putut avea una universală. Sunt valide după reguli, dar rar cerute.</p>
+    <div class="fig">
+      <h3 class="figt">Schemele de inferență, ca la III.A.a</h3>
+      <div class="text">
+        <p>Schema unui mod e cele trei propoziții scrise formal, în ordinea majoră, minoră, concluzie. O construiești în trei pași:</p>
+        <ol style="margin:0;padding-left:20px;display:grid;gap:4px">
+          <li>Concluzia e mereu S-P: pui a treia literă a modului între S și P.</li>
+          <li>Figura îți spune unde stă M (tabelul de sus): în figura 3, de exemplu, M e subiect în ambele premise.</li>
+          <li>Pui prima literă între termenii majorei și a doua între termenii minorei.</li>
+        </ol>
+      </div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Modul</th><th>Majora</th><th>Minora</th><th>Concluzia</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">AII-3</td><td class="mono">MaP</td><td class="mono">MiS</td><td class="mono">SiP</td></tr>
+          <tr><td class="mono">EIO-2</td><td class="mono">PeM</td><td class="mono">SiM</td><td class="mono">SoP</td></tr>
+          <tr><td class="mono">AEE-4</td><td class="mono">PaM</td><td class="mono">MeS</td><td class="mono">SeP</td></tr>
+          <tr><td class="mono">OAO-3</td><td class="mono">MoP</td><td class="mono">MaS</td><td class="mono">SoP</td></tr>
+        </tbody>
+      </table></div>
+      <div class="text">
+        <p><b>Silogismul în limbaj natural (III.A.b)</b> pentru AII-3: alegi trei termeni (S = violoniști, P = artiști, M = muzicieni) și îi pui în schemă: „Toți muzicienii sunt artiști. Unii muzicieni sunt violoniști. Deci unii violoniști sunt artiști.”</p>
+        <p>Nu contează dacă propozițiile sunt adevărate în realitate. Contează să aibă exact forma din schemă: același tip și aceeași poziție a termenilor.</p>
+      </div>
+    </div>
+    <div class="box"><h3>Cum se punctează</h3><ul>
+      <li>Schemele primesc punctele pe fiecare mod, doar dacă toate cele trei propoziții sunt corecte.</li>
+      <li>La silogismul în limbaj natural se verifică tipul fiecărei propoziții și locul lui M. O greșeală de acord (unii/unele) poate costa punctul.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c4l2"></div>
+  </article>
+
+  <article class="lesson" id="c4l3">
+    <div class="num">4.3</div>
+    <h2>Regulile silogismului</h2>
+    <p class="q">Cum dovedești că un silogism e greșit fără să cauți exemple?</p>
+    <div class="text"><p>Un silogism e valid dacă respectă toate regulile de mai jos. Dacă încalcă măcar una, e nevalid. La bac se cere să arăți ce regulă e încălcată.</p></div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Regula</th><th>Ce verifici</th></tr></thead>
+      <tbody>
+        <tr><td><b>1. Mediul distribuit</b></td><td>Termenul mediu trebuie să fie distribuit în cel puțin o premisă.</td></tr>
+        <tr><td><b>2. Fără termeni extinși</b></td><td>Un termen nedistribuit în premisa lui nu poate fi distribuit în concluzie (majorul în majoră, minorul în minoră).</td></tr>
+        <tr><td><b>3. Nu două negative</b></td><td>Din două premise negative nu rezultă nimic.</td></tr>
+        <tr><td><b>4. Calitatea concluziei</b></td><td>Dacă o premisă e negativă, concluzia e negativă. Dacă ambele sunt afirmative, concluzia e afirmativă.</td></tr>
+        <tr><td><b>5. Nu două particulare</b></td><td>Din două premise particulare nu rezultă nimic.</td></tr>
+        <tr><td><b>6. Cantitatea concluziei</b></td><td>Dacă o premisă e particulară, concluzia e particulară.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="text"><p>Exemplul din titlul capitolului e AII-2: „muzicieni” e predicat în două afirmative, deci nu e distribuit nicăieri. Încalcă regula 1.</p></div>
+    <div class="box"><h3>Cum lucrezi la bac</h3><ul>
+      <li>Scrii formal fiecare propoziție (de exemplu PaM, SiM, SiP).</li>
+      <li>Marchezi termenii distribuiți: subiectul la A și E, predicatul la E și O.</li>
+      <li>Treci prin reguli în ordine și o numești pe prima încălcată.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c4l3"></div>
+  </article>
+
+  <article class="lesson" id="c4l4">
+    <div class="num">4.4</div>
+    <h2>Verificarea cu diagrame Venn</h2>
+    <p class="q">Cum vezi pe desen dacă premisele duc la concluzie?</p>
+    <div class="text">
+      <p>Desenezi trei cercuri care se suprapun: S, P și M. Apoi treci premisele pe desen și nu desenezi nimic pentru concluzie.</p>
+      <ul style="margin:0;padding-left:20px;display:grid;gap:4px">
+        <li><b>Universalele</b> (A, E) se desenează primele, prin hașurare. Hașurat înseamnă „aici nu e nimic”. SaP hașurează partea din S care e în afara lui P. SeP hașurează partea comună a lui S și P.</li>
+        <li><b>Particularele</b> (I, O) se desenează cu un x. SiP pune x în partea comună. SoP pune x în S, în afara lui P. Dacă locul se împarte în două zone și niciuna nu e hașurată, x stă pe linia dintre ele.</li>
+      </ul>
+      <p>Silogismul e valid dacă, după premise, desenul arată deja concluzia. Desenul de la începutul capitolului face asta pentru orice mod ales.</p>
+    </div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Să desenezi întâi particulara. Dacă pui x înainte să hașurezi, îl poți pune într-o zonă care apoi se golește.</li>
+      <li>Să socotești valid un x care stă pe linie. Dacă x poate fi în două zone, nu știi sigur în care e.</li>
+      <li>Modurile slăbite și cele de tipul AAI-3 ies valide după reguli, dar pe Venn concluzia apare doar dacă presupui că termenii nu sunt vizi. Pagina îți spune când e cazul.</li>
+    </ul></div>
+    <div class="fig">
+      <h3 class="figt">Rezolvat pas cu pas: AII-3 și AAA-2</h3>
+      <div class="vpair">
+        <div><div class="fig-venn" data-mood="AII" data-fig="3"></div>
+          <p class="figcap"><b>AII-3.</b> Schema: MaP, MiS / SiP. 1) Majora MaP: hașurezi partea din M care e în afara lui P. 2) Minora MiS: pui x în partea comună a lui M și S; o zonă din ea e deja hașurată, deci x stă în M, S și P deodată. 3) Concluzia SiP cere un x în partea comună a lui S și P. Acolo este, deci modul e <b>valid</b>.</p></div>
+        <div><div class="fig-venn" data-mood="AAA" data-fig="2"></div>
+          <p class="figcap"><b>AAA-2.</b> Schema: PaM, SaM / SaP. 1) PaM: hașurezi partea din P din afara lui M. 2) SaM: hașurezi partea din S din afara lui M. 3) Concluzia SaP cere ca partea din S din afara lui P să fie toată hașurată. Zona din S și M, dar nu din P, a rămas albă, deci modul e <b>nevalid</b>.</p></div>
+      </div>
+    </div>
+    <div class="box"><h3>Cum se punctează</h3><ul>
+      <li>La bac primești puncte separat pentru fiecare diagramă și pentru decizia „valid” sau „nevalid”. Scrie decizia în cuvinte, sub desen.</li>
+      <li>Notează pe desen literele S, P, M. Fără ele, corectorul nu știe care cerc ce este.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c4l4"></div>
+  </article>
+
+  <article class="lesson" id="c4l5">
+    <div class="num">4.5</div>
+    <h2>Cum construiești un silogism pentru o concluzie dată</h2>
+    <p class="q">Ți se dă concluzia. De unde iei premisele?</p>
+    <div class="text">
+      <p>La III.B (6 puncte, la fiecare bac) primești o propoziție și trebuie să construiești un silogism valid care o are drept concluzie, formal și în limbaj natural. Concluzia îți dă deja S și P. Tu alegi termenul mediu și modul.</p>
+      <p>Cel mai sigur e să folosești un mod valid din figura 1, pe care îl alegi după tipul concluziei:</p>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Concluzia</th><th>Modul</th><th>Schema</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">SaP</td><td class="mono">AAA-1</td><td class="mono">MaP, SaM / SaP</td></tr>
+        <tr><td class="mono">SeP</td><td class="mono">EAE-1</td><td class="mono">MeP, SaM / SeP</td></tr>
+        <tr><td class="mono">SiP</td><td class="mono">AII-1</td><td class="mono">MaP, SiM / SiP</td></tr>
+        <tr><td class="mono">SoP</td><td class="mono">EIO-1</td><td class="mono">MeP, SiM / SoP</td></tr>
+      </tbody>
+    </table></div>
+    <div class="fig">
+      <h3 class="figt">Rezolvat pas cu pas</h3>
+      <div class="text">
+        <p><b>Cerința:</b> construiți un silogism valid care să aibă drept concluzie propoziția „Unele vehicule nu sunt electrice”.</p>
+        <p><b>1. Formal.</b> Concluzia e SoP, cu S = vehicule și P = electrice (obiecte electrice). Aleg EIO-1: <span class="mono">MeP, SiM / SoP</span>.</p>
+        <p><b>2. Termenul mediu.</b> Caut un M despre care pot spune „Niciun M nu este electric” și „Unele vehicule sunt M”: M = biciclete.</p>
+        <p><b>3. Natural.</b> „Nicio bicicletă nu este un obiect electric. Unele vehicule sunt biciclete. Deci unele vehicule nu sunt obiecte electrice.”</p>
+      </div>
+    </div>
+    <div class="box"><h3>Verifică înainte să predai</h3><ul>
+      <li>Termenul mediu e distribuit măcar o dată? (în EIO-1, M e distribuit în majoră, ca subiect al lui E)</li>
+      <li>Dacă concluzia e negativă, ai exact o premisă negativă?</li>
+      <li>Dacă concluzia e particulară, ai cel puțin o premisă particulară sau ai ales un mod valid din tabel?</li>
+    </ul></div>
+    <div class="box warn"><h3>Greșeli frecvente</h3><ul>
+      <li>Să pui ca termen mediu un cuvânt care apare deja în concluzie. M trebuie să fie un termen nou.</li>
+      <li>Să schimbi S și P între ele. Subiectul concluziei date rămâne S.</li>
+    </ul></div>
+    <div class="quiz" data-quiz="c4l5"></div>
+  </article>

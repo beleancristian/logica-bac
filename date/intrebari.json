@@ -1,0 +1,2682 @@
+{
+"c1l1": [
+{
+"q": "„Am trecut testul” și „N-am trecut testul”, spuse despre același test. Ce principiu spune că una dintre ele e sigur adevărată?",
+"o": [
+"identității",
+"noncontradicției",
+"terțului exclus",
+"rațiunii suficiente"
+],
+"a": 2,
+"e": "Din două propoziții contradictorii, una e adevărată: asta spune principiul terțului exclus.",
+"p": "Din două propoziții contradictorii, una e adevărată."
+},
+{
+"q": "Cuvântul „notă” e folosit o dată pentru nota muzicală și apoi pentru nota de la școală, în același raționament. Ce principiu e încălcat?",
+"o": [
+"identității",
+"noncontradicției",
+"terțului exclus",
+"rațiunii suficiente"
+],
+"a": 0,
+"e": "Termenul își schimbă sensul pe parcurs, deci e încălcat principiul identității.",
+"p": "Un termen păstrează același sens pe tot parcursul raționamentului."
+},
+{
+"q": "„E adevărat pentru că așa simt eu.” Ce lipsește acestei afirmații?",
+"o": [
+"un temei",
+"o contradicție",
+"un termen nou",
+"a treia variantă"
+],
+"a": 0,
+"e": "Principiul rațiunii suficiente cere ca orice afirmație acceptată să aibă un temei. „Așa simt eu” nu e un temei.",
+"p": "Orice afirmație acceptată ca adevărată trebuie să aibă un temei."
+},
+{
+"q": "Logica judecă un raționament după:",
+"o": [
+"conținutul lui",
+"forma lui",
+"lungimea lui",
+"cine l-a spus"
+],
+"a": 1,
+"e": "Logica se uită la formă: dacă din premise rezultă concluzia.",
+"p": "Logica judecă forma raționamentului, nu conținutul lui."
+},
+{
+"q": "Principiul noncontradicției cere:",
+"o": [
+"ca un termen să-și păstreze sensul",
+"să nu afirmi și să negi același lucru, în același timp și sub același raport",
+"ca orice afirmație să aibă un temei",
+"ca dintre două contradictorii una să fie adevărată"
+],
+"a": 1,
+"e": "Noncontradicția interzice să afirmi și să negi același lucru, în același timp și sub același raport.",
+"p": "Nu poți afirma și nega același lucru, în același timp și sub același raport."
+},
+{
+"q": "„Nici n-am promovat, nici n-am picat.” Ce principiu e încălcat?",
+"o": [
+"identității",
+"noncontradicției",
+"terțului exclus",
+"rațiunii suficiente"
+],
+"a": 2,
+"e": "Promovat și picat sunt contradictorii: una dintre ele e adevărată, a treia variantă nu există.",
+"p": "„Nici n-am promovat, nici n-am picat.”"
+},
+{
+"q": "Câte principii ale gândirii corecte sunt în lecție?",
+"o": [
+"două",
+"trei",
+"patru",
+"cinci"
+],
+"a": 2,
+"e": "Identitatea, noncontradicția, terțul exclus și rațiunea suficientă.",
+"p": "Orice gândire corectă respectă patru principii."
+},
+{
+"q": "Un raționament poate fi corect chiar dacă e vorba de ceva ce nu știi, de exemplu dacă plouă la Cluj?",
+"o": [
+"Da, logica verifică doar dacă concluzia rezultă din ce s-a spus.",
+"Nu, trebuie să știi întâi dacă plouă la Cluj.",
+"Doar dacă raționamentul are o singură propoziție."
+],
+"a": 0,
+"e": "Logica nu verifică dacă plouă la Cluj, ci dacă din ce s-a spus rezultă concluzia.",
+"p": "Nu o interesează dacă e adevărat că plouă la Cluj, ci dacă din ce am spus rezultă ce am concluzionat."
+}
+],
+"c1l2": [
+{
+"q": "Dacă din „elev de liceu” scoți însușirea „de liceu”, atunci:",
+"o": [
+"intensiunea scade, extensiunea crește",
+"intensiunea crește, extensiunea scade",
+"ambele scad",
+"nu se schimbă nimic"
+],
+"a": 0,
+"e": "Termenul spune mai puțin și cuprinde mai mulți elevi.",
+"p": "Dacă scoți o însușire, intensiunea scade și extensiunea crește."
+},
+{
+"q": "Intensiunea unui termen este:",
+"o": [
+"mulțimea obiectelor numite",
+"însușirile pe care le are orice obiect numit",
+"numărul de cuvinte din termen",
+"cel mai cunoscut exemplu"
+],
+"a": 1,
+"e": "Intensiunea e conținutul termenului: însușirile. Mulțimea obiectelor e extensiunea.",
+"p": "Intensiunea e conținutul: însușirile pe care le are orice obiect numit de termen."
+},
+{
+"q": "Seria „ogar, câine, mamifer, vertebrat, animal” are extensiunea:",
+"o": [
+"crescătoare",
+"descrescătoare",
+"la fel peste tot",
+"nu se poate spune"
+],
+"a": 0,
+"e": "Fiecare termen îl cuprinde pe cel dinainte, deci extensiunea crește.",
+"p": "„ogar, câine, mamifer, vertebrat, animal” are extensiunea crescătoare"
+},
+{
+"q": "Care termen are extensiunea cea mai mică?",
+"o": [
+"elev",
+"elev de liceu",
+"elev de liceu din Târgu Mureș",
+"persoană"
+],
+"a": 2,
+"e": "Are cele mai multe însușiri, deci cuprinde cei mai puțini oameni.",
+"p": "„Elev de liceu din Târgu Mureș” cuprinde mai puțini oameni decât „elev”."
+},
+{
+"q": "Ce se schimbă dacă la „pătrat” adaugi „cu patru laturi”?",
+"o": [
+"nimic",
+"scade extensiunea",
+"crește extensiunea",
+"termenul devine vid"
+],
+"a": 0,
+"e": "Toate pătratele au deja patru laturi, deci nu se schimbă nimic.",
+"p": "dacă adaugi o însușire pe care toate obiectele o au deja („pătrat” + „cu patru laturi”), nu se schimbă nimic."
+},
+{
+"q": "Între intensiune și extensiune există, de obicei, un raport:",
+"o": [
+"direct",
+"invers",
+"de identitate",
+"întâmplător"
+],
+"a": 1,
+"e": "Când una crește, cealaltă scade.",
+"p": "Între ele e de obicei un raport invers"
+},
+{
+"q": "Extensiunea termenului „pătrat” cuprinde:",
+"o": [
+"patru laturi egale și unghiuri drepte",
+"toate pătratele care există sau pot exista",
+"doar pătratele desenate în manual",
+"cuvântul „pătrat”"
+],
+"a": 1,
+"e": "Extensiunea e mulțimea obiectelor. Însușirile țin de intensiune.",
+"p": "Pentru „pătrat”: toate pătratele care există sau pot exista."
+},
+{
+"q": "Un termen cu mai multe cuvinte are întotdeauna extensiunea mai mare?",
+"o": [
+"da",
+"nu, de obicei o are mai mică",
+"doar dacă e un termen vid"
+],
+"a": 1,
+"e": "Mai multe cuvinte înseamnă de obicei mai multe însușiri, deci mai puține obiecte.",
+"p": "Să crezi că un termen cu multe cuvinte are extensiune mare."
+}
+],
+"c1l3": [
+{
+"q": "Termenul „Dunărea” este, după extensiune:",
+"o": [
+"vid",
+"singular",
+"general",
+"colectiv"
+],
+"a": 1,
+"e": "Numește un singur obiect.",
+"p": "„Dunărea” e singular"
+},
+{
+"q": "Termenul „frate” este:",
+"o": [
+"absolut",
+"relativ",
+"abstract",
+"vid"
+],
+"a": 1,
+"e": "Are sens doar față de altcineva: ești fratele cuiva.",
+"p": "„frate” e relativ (are sens doar față de altcineva)"
+},
+{
+"q": "Termenul „necinstit” este:",
+"o": [
+"pozitiv",
+"negativ",
+"colectiv",
+"vid"
+],
+"a": 1,
+"e": "Spune ce lipsește: cinstea.",
+"p": "„necinstit” e negativ (spune ce lipsește)"
+},
+{
+"q": "Termenul „om înalt” este:",
+"o": [
+"precis",
+"vag",
+"vid",
+"singular"
+],
+"a": 1,
+"e": "Nu știi exact de la ce înălțime începe „înalt”.",
+"p": "„om înalt” e vag (nu știi exact unde e granița)"
+},
+{
+"q": "Termenul „elev de liceu” este, după intensiune:",
+"o": [
+"simplu",
+"compus",
+"abstract",
+"relativ"
+],
+"a": 1,
+"e": "E un singur termen, format din mai multe cuvinte.",
+"p": "„elev de liceu” e compus"
+},
+{
+"q": "Termenul „elevi” (la plural) este:",
+"o": [
+"colectiv",
+"distributiv",
+"vid",
+"singular"
+],
+"a": 1,
+"e": "Ce spui despre elevi spui despre fiecare. Pluralul nu face un termen colectiv.",
+"p": "„Elevi” e distributiv: ce spui despre elevi spui despre fiecare."
+},
+{
+"q": "Termenul „om curajos” este:",
+"o": [
+"concret",
+"abstract",
+"vid",
+"negativ"
+],
+"a": 0,
+"e": "Numește oameni, nu o însușire. „Curaj” ar fi abstract.",
+"p": "„om curajos” e concret (numește obiecte)"
+}
+],
+"c1l4": [
+{
+"q": "Termenii „Eminescu” și „autorul Luceafărului” sunt în raport de:",
+"o": [
+"identitate",
+"subordonare",
+"încrucișare",
+"contrarietate"
+],
+"a": 0,
+"e": "Numesc aceeași persoană: aceeași extensiune, intensiuni diferite.",
+"p": "„Eminescu” și „autorul Luceafărului”"
+},
+{
+"q": "Termenii „profesor” și „părinte” sunt în raport de:",
+"o": [
+"identitate",
+"subordonare",
+"încrucișare",
+"contradicție"
+],
+"a": 2,
+"e": "Unii profesori sunt părinți, alții nu, iar unii părinți nu sunt profesori.",
+"p": "Încrucișare Au o parte din obiecte comune."
+},
+{
+"q": "Termenii „alb” și „negru” (genul: culoare) sunt în raport de:",
+"o": [
+"contradicție",
+"contrarietate",
+"încrucișare",
+"identitate"
+],
+"a": 1,
+"e": "Nu au nimic comun, dar mai sunt și alte culori, deci nu acoperă tot genul.",
+"p": "„alb” și „negru” (mai sunt și alte culori)"
+},
+{
+"q": "Dacă A e subordonat lui B, propoziția „Unii A nu sunt B” este:",
+"o": [
+"adevărată",
+"falsă",
+"nu se știe"
+],
+"a": 1,
+"e": "Tot A e în B, deci niciun A nu rămâne în afara lui B.",
+"p": "A subordonat lui B (specie) A F A F"
+},
+{
+"q": "Dacă A e supraordonat lui B, care propoziție e adevărată?",
+"o": [
+"Toți A sunt B.",
+"Niciun A nu e B.",
+"Unii A nu sunt B."
+],
+"a": 2,
+"e": "A e mai mare decât B, deci o parte din A rămâne în afara lui B.",
+"p": "A supraordonat lui B (gen) F F A A"
+},
+{
+"q": "Dacă A și B sunt în raport de opoziție, propoziția „Niciun A nu e B” este:",
+"o": [
+"adevărată",
+"falsă",
+"nu se știe"
+],
+"a": 0,
+"e": "Cercurile nu au nimic comun.",
+"p": "opoziție (contrarietate sau contradicție) F A F A"
+},
+{
+"q": "La diagrama cu 5 termeni de la I.B, cu ce începi desenul?",
+"o": [
+"cu genul, cel mai mare cerc",
+"cu termenul cel mai mic",
+"cu oricare cerc",
+"cu termenul în opoziție"
+],
+"a": 0,
+"e": "Genul îi cuprinde pe toți ceilalți, deci îl desenezi primul.",
+"p": "Începi cu genul (E), cel mai mare cerc."
+}
+],
+"c1l5": [
+{
+"q": "„Un fumător este o persoană care fumează.” Ce regulă încalcă?",
+"o": [
+"să fie adecvată",
+"să nu fie circulară",
+"să fie afirmativă",
+"să fie clară"
+],
+"a": 1,
+"e": "Definitul apare în definitor: fumător, fumează.",
+"p": "Să nu fie circulară definitul apare în definitor"
+},
+{
+"q": "„Arhitectura este muzică încremenită.” Definiția este:",
+"o": [
+"circulară",
+"obscură, metaforică",
+"prea îngustă",
+"negativă"
+],
+"a": 1,
+"e": "Folosește o figură de stil și nu spune ce este arhitectura.",
+"p": "Să fie clară, fără figuri de stil obscură, metaforică"
+},
+{
+"q": "„Pisica nu este câine.” Ce regulă încalcă?",
+"o": [
+"să nu fie negativă, când se poate afirmativ",
+"să nu fie circulară",
+"să fie adecvată",
+"nu încalcă nicio regulă"
+],
+"a": 0,
+"e": "Spune doar ce nu este pisica.",
+"p": "Să nu fie negativă, când se poate afirmativ spune doar ce nu este"
+},
+{
+"q": "„Triunghiul este figura cu trei laturi egale.” Definiția este:",
+"o": [
+"prea largă",
+"prea îngustă",
+"circulară",
+"corectă"
+],
+"a": 1,
+"e": "Lasă pe dinafară triunghiurile care nu au toate laturile egale.",
+"p": "„Triunghiul este figura cu trei laturi egale.” (prea îngustă)"
+},
+{
+"q": "Într-o definiție, definitorul este:",
+"o": [
+"termenul pe care îl explici",
+"explicația",
+"cuvântul „este”",
+"exemplul"
+],
+"a": 1,
+"e": "Definitul e termenul explicat, definitorul e explicația, iar „este” e relația de definire.",
+"p": "definitorul (explicația)"
+},
+{
+"q": "La III.D, cum scrii regula încălcată ca să primești punctul?",
+"o": [
+"ca propoziție întreagă, de exemplu „Definiția trebuie să fie clară, fără figuri de stil”",
+"doar „nu e clară”",
+"doar numele regulii, prescurtat",
+"nu contează cum"
+],
+"a": 0,
+"e": "Regula se scrie întreagă, ca propoziție.",
+"p": "„Definiția trebuie să fie clară, fără figuri de stil” îl primește."
+},
+{
+"q": "„Medicul este persoana care practică medicina.” Ce regulă încalcă?",
+"o": [
+"să fie clară",
+"să nu fie circulară",
+"să fie afirmativă",
+"să fie adecvată"
+],
+"a": 1,
+"e": "Medic, medicina: definitul apare, ascuns, în definitor.",
+"p": "circulare („Medicul este persoana care practică medicina”)"
+},
+{
+"q": "A defini un termen înseamnă a-i da:",
+"o": [
+"extensiunea",
+"intensiunea",
+"un exemplu",
+"un sinonim"
+],
+"a": 1,
+"e": "Definiția spune ce este lucrul, adică însușirile lui.",
+"p": "A defini înseamnă a arăta ce este un lucru, adică a-i da intensiunea."
+}
+],
+"c1l6": [
+{
+"q": "„Elevii se împart în fete, băieți și olimpici.” Ce regulă e încălcată?",
+"o": [
+"un singur criteriu la fiecare pas",
+"omogenitatea",
+"clasificarea să fie completă",
+"nu e încălcată nicio regulă"
+],
+"a": 0,
+"e": "Se amestecă două criterii: sexul și performanța.",
+"p": "„fete, băieți și olimpici” (sex și performanță deodată)"
+},
+{
+"q": "„Animale: cele care au blană și cele care nu au blană.” Ce regulă e încălcată?",
+"o": [
+"omogenitatea",
+"clasificarea să fie completă",
+"un singur criteriu",
+"clasele să se excludă"
+],
+"a": 0,
+"e": "În aceeași clasă ajung animale foarte diferite, ca șopârla și pescărușul.",
+"p": "(șopârla și pescărușul ajung împreună)"
+},
+{
+"q": "Clasificarea lucrează pe:",
+"o": [
+"intensiune",
+"extensiune",
+"definiții",
+"propoziții"
+],
+"a": 1,
+"e": "Împarte obiectele, deci lucrează pe extensiune. Definiția lucrează pe intensiune.",
+"p": "Dacă definiția lucrează pe intensiune, clasificarea lucrează pe extensiune."
+},
+{
+"q": "În clasificarea triunghiurilor în ascuțitunghice, dreptunghice și obtuzunghice, criteriul este:",
+"o": [
+"triunghiurile",
+"unghiurile",
+"clasele",
+"laturile"
+],
+"a": 1,
+"e": "Triunghiurile sunt mulțimea, unghiurile sunt criteriul.",
+"p": "criteriul (fundamentul) după care împarți (unghiurile)"
+},
+{
+"q": "Câte părți are orice clasificare?",
+"o": [
+"două",
+"trei",
+"patru",
+"cinci"
+],
+"a": 1,
+"e": "Mulțimea, criteriul și clasele.",
+"p": "Orice clasificare are trei părți"
+},
+{
+"q": "Care clasificare e corectă?",
+"o": [
+"Numerele naturale: pare și impare.",
+"Numerele naturale: pare, impare și prime.",
+"Triunghiurile: ascuțitunghice și obtuzunghice.",
+"Elevii: fete, băieți și olimpici."
+],
+"a": 0,
+"e": "Un singur criteriu, niciun număr în două clase și niciunul pe dinafară.",
+"p": "Clase care se exclud: un obiect intră într-o singură clasă"
+},
+{
+"q": "Regula „clasele să se excludă” cere ca:",
+"o": [
+"un obiect să intre într-o singură clasă",
+"toate obiectele să aibă loc",
+"să se folosească un singur criteriu",
+"clasele să fie la fel de mari"
+],
+"a": 0,
+"e": "Niciun obiect nu are voie să stea în două clase.",
+"p": "niciun obiect în două clase?"
+},
+{
+"q": "Din 2024, grila 5 de la bac e aproape mereu despre:",
+"o": [
+"clasificare",
+"definiție",
+"silogism",
+"inducție"
+],
+"a": 0,
+"e": "Ce regulă încalcă o clasificare, care e criteriul sau care clasificare e corectă.",
+"p": "Din 2024, grila 5 e aproape mereu despre clasificare"
+}
+],
+"c2l1": [
+{
+"q": "Care propoziție e categorică?",
+"o": [
+"Dacă plouă, rămân acasă.",
+"Unii elevi sunt olimpici.",
+"Vino mâine la școală!",
+"Oare plouă?"
+],
+"a": 1,
+"e": "Spune fără nicio condiție că unii elevi au o însușire.",
+"p": "„Unii elevi sunt olimpici” este."
+},
+{
+"q": "Câte părți are o propoziție categorică?",
+"o": [
+"două",
+"trei",
+"patru",
+"cinci"
+],
+"a": 2,
+"e": "Cuantorul, subiectul logic, copula și predicatul logic.",
+"p": "Orice propoziție categorică are patru părți."
+},
+{
+"q": "Copula este:",
+"o": [
+"cuvântul care spune câți",
+"cuvântul care leagă subiectul de predicat",
+"clasa despre care vorbim",
+"ce spunem despre subiect"
+],
+"a": 1,
+"e": "Copula leagă: „este”, „sunt”, „nu este”, „nu sunt”.",
+"p": "Copula leagă subiectul de predicat"
+},
+{
+"q": "În „Unele cărți pentru studiu nu sunt manuale școlare”, subiectul logic e:",
+"o": [
+"cărți",
+"cărți pentru studiu",
+"unele cărți",
+"manuale școlare"
+],
+"a": 1,
+"e": "Subiectul logic e tot grupul dintre cuantor și copulă.",
+"p": "subiectul logic e „cărți pentru studiu”"
+},
+{
+"q": "În aceeași propoziție, „Unele cărți pentru studiu nu sunt manuale școlare”, copula este:",
+"o": [
+"sunt",
+"nu sunt",
+"unele",
+"pentru"
+],
+"a": 1,
+"e": "Negația stă aici în copulă.",
+"p": "iar copula e „nu sunt”"
+},
+{
+"q": "În „Niciun cerc nu este pătrat”, negația stă:",
+"o": [
+"doar în copulă",
+"doar în cuantor",
+"în cuantor și în copulă",
+"nicăieri"
+],
+"a": 2,
+"e": "„Niciun” și „nu este” poartă amândouă negația. Propoziția e negativă.",
+"p": "Negația stă în copulă („nu sunt”) sau în cuantor („niciun”)."
+},
+{
+"q": "Predicatul logic este:",
+"o": [
+"doar primul cuvânt după copulă",
+"tot ce vine după copulă",
+"cuvântul „este”",
+"subiectul gramatical"
+],
+"a": 1,
+"e": "P e tot grupul de după copulă.",
+"p": "P e tot ce vine după copulă."
+},
+{
+"q": "Subiectul gramatical și subiectul logic sunt mereu același lucru?",
+"o": [
+"da",
+"nu",
+"doar la propozițiile negative"
+],
+"a": 1,
+"e": "Subiectul logic e tot grupul dintre cuantor și copulă, nu doar un cuvânt.",
+"p": "Subiectul gramatical și subiectul logic nu sunt același lucru."
+}
+],
+"c2l2": [
+{
+"q": "„Majoritatea elevilor sunt sportivi” este de tipul:",
+"o": [
+"A",
+"E",
+"I",
+"O"
+],
+"a": 2,
+"e": "„Majoritatea” nu înseamnă toți, deci e particulară afirmativă.",
+"p": "„Majoritatea” e tot particulară: nu vorbește despre toți."
+},
+{
+"q": "„Ion este sportiv” se tratează ca o propoziție de tipul:",
+"o": [
+"A",
+"E",
+"I",
+"O"
+],
+"a": 0,
+"e": "Propoziția singulară se tratează ca universală.",
+"p": "A, propoziția singulară se tratează ca universală"
+},
+{
+"q": "„Nu există niciun elev care să fie sportiv” este de tipul:",
+"o": [
+"A",
+"E",
+"I",
+"O"
+],
+"a": 1,
+"e": "Universală negativă.",
+"p": "Nu există niciun elev care să fie sportiv. E"
+},
+{
+"q": "În logică, „unii” înseamnă:",
+"o": [
+"exact câțiva",
+"cel puțin unul",
+"mai puțin de jumătate",
+"toți"
+],
+"a": 1,
+"e": "„Unii elevi sunt sportivi” rămâne adevărată chiar dacă toți sunt sportivi.",
+"p": "În logică, „unii” înseamnă „cel puțin unul”."
+},
+{
+"q": "Formula unei propoziții particulare negative este:",
+"o": [
+"SaP",
+"SeP",
+"SiP",
+"SoP"
+],
+"a": 3,
+"e": "O: unii S nu sunt P.",
+"p": "O SoP Unii S nu sunt P. particulară negativă"
+},
+{
+"q": "Ce îți dă calitatea propoziției?",
+"o": [
+"cuantorul",
+"copula (afirmativă sau negativă)",
+"lungimea subiectului",
+"predicatul"
+],
+"a": 1,
+"e": "Cuantorul dă cantitatea, copula dă calitatea.",
+"p": "cuantorul îți dă cantitatea, copula îți dă calitatea."
+},
+{
+"q": "„Orice elev este sportiv” este de tipul:",
+"o": [
+"A",
+"E",
+"I",
+"O"
+],
+"a": 0,
+"e": "„Orice” vorbește despre toți și afirmă.",
+"p": "Orice elev / fiecare elev este sportiv. A"
+}
+],
+"c2l3": [
+{
+"q": "Un termen e distribuit când propoziția:",
+"o": [
+"spune ceva despre toate obiectele din clasa lui",
+"îl pune pe primul loc",
+"e negativă",
+"e adevărată"
+],
+"a": 0,
+"e": "Distribuit înseamnă că vorbim despre toată clasa.",
+"p": "Un termen e distribuit când propoziția spune ceva despre toate obiectele din clasa lui."
+},
+{
+"q": "În propoziția de tip A („Toți S sunt P”):",
+"o": [
+"S distribuit, P nedistribuit",
+"ambii distribuiți",
+"ambii nedistribuiți",
+"S nedistribuit, P distribuit"
+],
+"a": 0,
+"e": "Vorbim despre toți S, dar nu despre toți P.",
+"p": "A distribuit nedistribuit"
+},
+{
+"q": "În propoziția de tip E („Niciun S nu este P”):",
+"o": [
+"doar S distribuit",
+"doar P distribuit",
+"ambii distribuiți",
+"ambii nedistribuiți"
+],
+"a": 2,
+"e": "E e universală (S distribuit) și negativă (P distribuit).",
+"p": "E distribuit distribuit"
+},
+{
+"q": "Subiectul e distribuit în propozițiile:",
+"o": [
+"afirmative",
+"negative",
+"universale (A, E)",
+"particulare (I, O)"
+],
+"a": 2,
+"e": "Universalele vorbesc despre toți S.",
+"p": "Subiectul e distribuit în universale (A, E)."
+},
+{
+"q": "Predicatul e distribuit în propozițiile:",
+"o": [
+"universale",
+"particulare",
+"afirmative",
+"negative (E, O)"
+],
+"a": 3,
+"e": "Negativele scot S din toată clasa lui P.",
+"p": "Predicatul e distribuit în negative (E, O)."
+},
+{
+"q": "În „Toți elevii sunt sportivi”, termenul „sportivi” este:",
+"o": [
+"distribuit",
+"nedistribuit",
+"și distribuit, și nedistribuit"
+],
+"a": 1,
+"e": "Nu spunem nimic despre toți sportivii, doar că elevii sunt printre ei.",
+"p": "deci P e nedistribuit"
+},
+{
+"q": "Distribuirea unui termen depinde de:",
+"o": [
+"forma propoziției",
+"ce e adevărat în realitate",
+"numărul de cuvinte ale termenului",
+"ordinea alfabetică"
+],
+"a": 0,
+"e": "Distribuirea ține de formă, nu de realitate.",
+"p": "Distribuirea ține de forma propoziției, nu de ce e adevărat în realitate."
+},
+{
+"q": "La ce îți trebuie distribuirea mai târziu?",
+"o": [
+"la conversiune și la regulile silogismului",
+"doar la definiții",
+"la inducție",
+"la nimic"
+],
+"a": 0,
+"e": "Regulile conversiunii și ale silogismului folosesc distribuirea.",
+"p": "Distribuirea îți trebuie mai târziu, la conversiune și la regulile silogismului."
+}
+],
+"c2l4": [
+{
+"q": "Propozițiile contradictorii pe pătratul logic sunt:",
+"o": [
+"A-E și I-O",
+"A-O și E-I",
+"A-I și E-O",
+"A-E și A-I"
+],
+"a": 1,
+"e": "Contradictoriile sunt pe diagonale.",
+"p": "Contradicție A-O, E-I"
+},
+{
+"q": "Dacă A e adevărată, I este:",
+"o": [
+"adevărată",
+"falsă",
+"nu se știe"
+],
+"a": 0,
+"e": "Adevărul coboară de la supraalternă la subalternă.",
+"p": "Adevărul coboară: dacă A e adevărată, și I e."
+},
+{
+"q": "Dacă I e adevărată, A este:",
+"o": [
+"adevărată",
+"falsă",
+"nu se știe"
+],
+"a": 2,
+"e": "Ce e adevărat pentru unii nu e neapărat adevărat pentru toți.",
+"p": "Din I adevărată nu rezultă nimic despre A."
+},
+{
+"q": "Dacă A e falsă, ce știm sigur?",
+"o": [
+"E e adevărată",
+"O e adevărată",
+"I e falsă",
+"E e falsă"
+],
+"a": 1,
+"e": "O e contradictoria lui A. Despre E nu știm nimic.",
+"p": "Din A falsă nu rezultă E adevărată. Rezultă doar O adevărată."
+},
+{
+"q": "Propoziția universală dintr-o pereche de subalterne se numește:",
+"o": [
+"subalternă",
+"supraalternă",
+"subcontrară",
+"contrară"
+],
+"a": 1,
+"e": "Universala e supraalterna, particulara e subalterna.",
+"p": "propoziția universală (A sau E) se numește supraalternă"
+},
+{
+"q": "Pe pătratul logic, propozițiile au mereu:",
+"o": [
+"același subiect și același predicat",
+"subiecte diferite",
+"doar predicate negate",
+"termeni inversați"
+],
+"a": 0,
+"e": "Pătratul leagă propozițiile cu aceiași S și P.",
+"p": "Pătratul leagă cele patru propoziții care au același subiect și același predicat"
+},
+{
+"q": "Dacă O e falsă, E este:",
+"o": [
+"adevărată",
+"falsă",
+"nu se știe"
+],
+"a": 1,
+"e": "Falsul urcă de la subalternă (O) la supraalternă (E).",
+"p": "Falsul urcă: dacă I e falsă, și A e."
+}
+],
+"c2l5": [
+{
+"q": "Primul pas când construiești o propoziție pe pătrat este:",
+"o": [
+"să afli tipul propoziției date",
+"să schimbi subiectul cu predicatul",
+"să o traduci în engleză",
+"să verifici dacă e adevărată"
+],
+"a": 0,
+"e": "Întâi tipul (A, E, I sau O), apoi tipul cerut de pe pătrat.",
+"p": "Află tipul propoziției date (A, E, I sau O)."
+},
+{
+"q": "Contradictoria propoziției „Toate semnele de circulație sunt benefice evitării accidentelor” este:",
+"o": [
+"Niciun semn de circulație nu este benefic evitării accidentelor.",
+"Unele semne de circulație nu sunt benefice evitării accidentelor.",
+"Unele semne de circulație sunt benefice evitării accidentelor.",
+"Toate accidentele sunt evitate de semne."
+],
+"a": 1,
+"e": "SaP → SoP.",
+"p": "contradictoria SaP → SoP Unele semne de circulație nu sunt benefice evitării accidentelor."
+},
+{
+"q": "Supraalterna propoziției „Unii oameni nu sunt persoane cu studii superioare” este:",
+"o": [
+"Niciun om nu este persoană cu studii superioare.",
+"Toți oamenii sunt persoane cu studii superioare.",
+"Unii oameni sunt persoane cu studii superioare.",
+"Niciun om nu sunt persoane cu studii superioare."
+],
+"a": 0,
+"e": "SoP → SeP, cu „niciun” la singular.",
+"p": "supraalterna SoP → SeP Niciun om nu este persoană cu studii superioare."
+},
+{
+"q": "Pentru ce tipuri de propoziții se cere subcontrara?",
+"o": [
+"doar pentru A și E",
+"doar pentru I și O",
+"pentru toate",
+"doar pentru O"
+],
+"a": 1,
+"e": "Subcontrarele sunt I și O.",
+"p": "Subcontrara și supraalterna se cer doar pentru I și O."
+},
+{
+"q": "Contrara propoziției „Niciun cerc nu este figură geometrică cu laturi și unghiuri” este:",
+"o": [
+"Toate cercurile sunt figuri geometrice cu laturi și unghiuri.",
+"Unele cercuri sunt figuri geometrice cu laturi și unghiuri.",
+"Unele cercuri nu sunt figuri geometrice cu laturi și unghiuri.",
+"Nicio figură geometrică nu este cerc."
+],
+"a": 0,
+"e": "SeP → SaP. Nu contează că propoziția nouă e falsă în realitate.",
+"p": "contrara SeP → SaP Toate cercurile sunt figuri geometrice cu laturi și unghiuri."
+},
+{
+"q": "Câte puncte primești pentru fiecare propoziție de la II.A?",
+"o": [
+"1 (doar forma)",
+"2 (1 forma, 1 limbajul natural)",
+"3",
+"4"
+],
+"a": 1,
+"e": "Scrie-le mereu pe amândouă.",
+"p": "câte 2 puncte fiecare: 1 punct pentru forma formală, 1 punct pentru limbajul natural."
+},
+{
+"q": "Pe pătratul logic, subiectul propoziției date:",
+"o": [
+"rămâne subiect",
+"devine predicat",
+"dispare",
+"se neagă"
+],
+"a": 0,
+"e": "Doar conversiunea inversează termenii.",
+"p": "pe pătratul logic subiectul rămâne subiect."
+},
+{
+"q": "Propoziția nouă construită pe pătrat trebuie să fie adevărată în realitate?",
+"o": [
+"da, altfel pierzi punctul",
+"nu, se cere doar forma corectă",
+"doar dacă e universală"
+],
+"a": 1,
+"e": "Se notează forma, nu adevărul din realitate.",
+"p": "Nu contează dacă propoziția nouă e adevărată în realitate. Se cere doar forma corectă."
+}
+],
+"c3l1": [
+{
+"q": "O inferență mediată are nevoie de:",
+"o": [
+"o singură premisă",
+"două sau mai multe premise",
+"nicio premisă",
+"exact trei concluzii"
+],
+"a": 1,
+"e": "Mediată înseamnă că concluzia vine din cel puțin două premise, ca la silogism.",
+"p": "Când are nevoie de două sau mai multe premise, e mediată"
+},
+{
+"q": "Silogismul este o inferență:",
+"o": [
+"imediată",
+"mediată",
+"inductivă",
+"prin analogie"
+],
+"a": 1,
+"e": "Are două premise.",
+"p": "cum e silogismul din capitolul următor"
+},
+{
+"q": "Care dintre acestea e o inferență imediată prin schimbarea formei?",
+"o": [
+"conversiunea",
+"silogismul",
+"inducția",
+"analogia"
+],
+"a": 0,
+"e": "Conversiunea, obversiunea și contrapoziția schimbă forma unei singure propoziții.",
+"p": "Cele prin schimbarea formei sunt conversiunea, obversiunea și contrapoziția"
+},
+{
+"q": "Premisele unui raționament sunt:",
+"o": [
+"propozițiile date, de la care pleci",
+"propoziția nouă la care ajungi",
+"doar propozițiile negative",
+"termenii"
+],
+"a": 0,
+"e": "Pleci de la premise și ajungi la concluzie.",
+"p": "trece de la una sau mai multe propoziții date, premisele"
+},
+{
+"q": "Dacă premisa vorbește doar despre unii P, concluzia:",
+"o": [
+"poate vorbi despre toți P",
+"nu are voie să vorbească despre toți P",
+"trebuie să fie negativă",
+"nu poate avea P"
+],
+"a": 1,
+"e": "Ar distribui un termen nedistribuit în premisă.",
+"p": "Dacă premisa vorbește doar despre unii P, concluzia nu are voie să vorbească despre toți P."
+},
+{
+"q": "Inferențele pe pătratul logic sunt:",
+"o": [
+"imediate",
+"mediate",
+"inductive",
+"greșite"
+],
+"a": 0,
+"e": "Din valoarea unei singure propoziții afli valoarea celorlalte.",
+"p": "Cele pe pătratul logic le știi deja din capitolul 2"
+},
+{
+"q": "„Unii colegi sunt la film, deci toți cei de la film sunt colegi.” Raționamentul:",
+"o": [
+"e corect",
+"încalcă regula distribuirii termenilor",
+"e o obversiune",
+"e o inferență mediată"
+],
+"a": 1,
+"e": "„Cei de la film” e nedistribuit în premisă (predicat al lui I) și distribuit în concluzie (subiect al lui A).",
+"p": "un termen nedistribuit în premisă nu poate fi distribuit în concluzie"
+},
+{
+"q": "Concluzia unui raționament este:",
+"o": [
+"propoziția nouă la care ajungi",
+"prima propoziție dată",
+"orice propoziție negativă",
+"cea mai lungă propoziție"
+],
+"a": 0,
+"e": "Din premise ajungi la concluzie.",
+"p": "la o propoziție nouă, concluzia"
+}
+],
+"c3l2": [
+{
+"q": "Conversiunea păstrează:",
+"o": [
+"locul termenilor",
+"calitatea",
+"cantitatea mereu",
+"predicatul nenegat"
+],
+"a": 1,
+"e": "Schimbă locul termenilor și păstrează calitatea (afirmativă rămâne afirmativă).",
+"p": "Conversiunea schimbă locul subiectului cu predicatul și păstrează calitatea."
+},
+{
+"q": "Conversa lui SeP este:",
+"o": [
+"PeS",
+"PiS",
+"PoS",
+"nu are"
+],
+"a": 0,
+"e": "E se convertește simplu.",
+"p": "SeP PeS simplă"
+},
+{
+"q": "Conversa lui SiP este:",
+"o": [
+"PaS",
+"PiS",
+"PoS",
+"nu are"
+],
+"a": 1,
+"e": "I se convertește simplu.",
+"p": "SiP PiS simplă"
+},
+{
+"q": "Premisa unei conversiuni se numește:",
+"o": [
+"conversă",
+"convertendă",
+"obversă",
+"subalternă"
+],
+"a": 1,
+"e": "Premisa e convertenda, concluzia e conversa.",
+"p": "Premisa se numește convertendă"
+},
+{
+"q": "De ce A se convertește doar prin accident?",
+"o": [
+"P e nedistribuit în premisă, deci nu poate deveni subiect universal",
+"S e distribuit",
+"pentru că A e negativă",
+"se convertește simplu"
+],
+"a": 0,
+"e": "Dacă ai scrie PaS, P ar deveni distribuit.",
+"p": "P e nedistribuit în premisă, deci nu poate deveni subiect universal"
+},
+{
+"q": "Conversa propoziției „Toate cărțile sunt romane” este:",
+"o": [
+"Toate romanele sunt cărți.",
+"Unele romane sunt cărți.",
+"Niciun roman nu este carte.",
+"Unele cărți nu sunt romane."
+],
+"a": 1,
+"e": "SaP → PiS, cu acordul potrivit noului subiect.",
+"p": "din „Toate cărțile sunt romane” iese „Unele romane sunt cărți”."
+},
+{
+"q": "Cum răspunzi la bac când ți se cere conversa unei propoziții O?",
+"o": [
+"scrii PoS",
+"scrii că nu are conversă și explici de ce",
+"scrii PiS",
+"lași spațiul liber"
+],
+"a": 1,
+"e": "Răspunsul corect e că O nu se convertește, cu explicația despre distribuire.",
+"p": "Răspunsul corect la bac e că O nu se convertește."
+},
+{
+"q": "Conversiunea lui I e simplă pentru că:",
+"o": [
+"niciun termen nu e distribuit, nici înainte, nici după",
+"ambii termeni sunt distribuiți",
+"I e negativă",
+"pierde universalitatea"
+],
+"a": 0,
+"e": "Nu se distribuie nimic nou, deci regula e respectată.",
+"p": "niciun termen nu e distribuit, nici înainte, nici după"
+}
+],
+"c3l3": [
+{
+"q": "Obversa lui SeP este:",
+"o": [
+"SaP̄",
+"SiP̄",
+"PeS",
+"SoP̄"
+],
+"a": 0,
+"e": "E devine A, iar P devine non-P.",
+"p": "SeP SaP̄"
+},
+{
+"q": "Obversa lui SiP este:",
+"o": [
+"SaP̄",
+"SoP̄",
+"PiS",
+"SeP̄"
+],
+"a": 1,
+"e": "I devine O, iar P devine non-P.",
+"p": "SiP SoP̄"
+},
+{
+"q": "Obversa lui SoP este:",
+"o": [
+"SiP̄",
+"SaP̄",
+"nu are",
+"PoS"
+],
+"a": 0,
+"e": "O devine I, iar P devine non-P. Obversiunea merge la toate tipurile.",
+"p": "SoP SiP̄"
+},
+{
+"q": "Obversiunea se poate face:",
+"o": [
+"la toate cele patru tipuri",
+"doar la A și E",
+"doar la propozițiile afirmative",
+"doar la I"
+],
+"a": 0,
+"e": "Spre deosebire de conversiune, merge la toate.",
+"p": "Merge la toate patru tipurile"
+},
+{
+"q": "La obversiune, subiectul:",
+"o": [
+"rămâne același",
+"devine non-S",
+"își schimbă locul cu predicatul",
+"dispare"
+],
+"a": 0,
+"e": "Se neagă doar predicatul.",
+"p": "Obversiunea păstrează subiectul și cantitatea"
+},
+{
+"q": "Obversa lui „Unii elevi nu sunt sportivi” este:",
+"o": [
+"Unii elevi sunt non-sportivi.",
+"Toți elevii sunt non-sportivi.",
+"Unii sportivi nu sunt elevi.",
+"Niciun elev nu este sportiv."
+],
+"a": 0,
+"e": "SoP → SiP̄.",
+"p": "Unii elevi nu sunt sportivi → Unii elevi sunt non-sportivi."
+},
+{
+"q": "Obversa spune față de propoziția dată:",
+"o": [
+"exact același lucru, cu alte cuvinte",
+"ceva mai puțin",
+"opusul",
+"ceva fals"
+],
+"a": 0,
+"e": "Cele două negații se anulează, deci sensul rămâne.",
+"p": "spune exact același lucru, cu alte cuvinte"
+},
+{
+"q": "Cantitatea propoziției la obversiune:",
+"o": [
+"rămâne aceeași",
+"se schimbă mereu",
+"devine particulară",
+"devine universală"
+],
+"a": 0,
+"e": "Universala rămâne universală, particulara rămâne particulară.",
+"p": "Obversiunea păstrează subiectul și cantitatea"
+}
+],
+"c3l4": [
+{
+"q": "Contrapoziția se obține prin:",
+"o": [
+"obversiune, apoi conversiune",
+"conversiune, apoi obversiune",
+"două conversiuni",
+"o singură obversiune"
+],
+"a": 0,
+"e": "Întâi obversa, apoi conversa ei.",
+"p": "Se obține în doi pași: faci obversa , apoi conversa ei."
+},
+{
+"q": "Contrapusa parțială a lui SeP este:",
+"o": [
+"P̄iS",
+"P̄eS",
+"P̄aS̄",
+"nu are"
+],
+"a": 0,
+"e": "SeP → SaP̄ → (conversa prin accident) P̄iS.",
+"p": "SeP SaP̄ P̄iS"
+},
+{
+"q": "Contrapusa totală a lui SaP este:",
+"o": [
+"P̄aS̄",
+"P̄eS",
+"PiS",
+"nu are"
+],
+"a": 0,
+"e": "După contrapusa parțială P̄eS mai faci o obversiune: P̄aS̄.",
+"p": "SaP SeP̄ P̄eS P̄aS̄"
+},
+{
+"q": "Contrapusa parțială a lui SoP este:",
+"o": [
+"P̄iS",
+"nu are",
+"P̄eS",
+"PoS"
+],
+"a": 0,
+"e": "SoP → SiP̄ → P̄iS.",
+"p": "SoP SiP̄ P̄iS"
+},
+{
+"q": "În contrapusa totală, ce e negat?",
+"o": [
+"și subiectul, și predicatul",
+"doar subiectul",
+"doar predicatul",
+"nimic"
+],
+"a": 0,
+"e": "Subiectul e non-P, iar predicatul e non-S.",
+"p": "în care și predicatul e negat (non-S)"
+},
+{
+"q": "De ce contrapusa lui E iese particulară?",
+"o": [
+"pentru că la al doilea pas conversiunea e prin accident (A → I)",
+"pentru că E e particulară",
+"pentru că obversa lui E e O",
+"nu iese particulară"
+],
+"a": 0,
+"e": "Obversa lui E e A, iar A se convertește prin accident.",
+"p": "La E, conversiunea din al doilea pas e prin accident (A → I), așa că și contrapusa iese particulară."
+},
+{
+"q": "Cât de des s-a cerut contrapoziția la bac între 2015 și 2026?",
+"o": [
+"niciodată",
+"la fiecare variantă",
+"o dată",
+"de cinci ori"
+],
+"a": 0,
+"e": "O poți citi pentru înțelegere, dar nu insista pe ea.",
+"p": "Contrapoziția nu s-a cerut în nicio variantă din 2015-2026."
+},
+{
+"q": "„Toți liceenii sunt elevi.” Contrapusa parțială este:",
+"o": [
+"Niciun non-elev nu este licean.",
+"Toți elevii sunt liceeni.",
+"Unii elevi sunt liceeni.",
+"Niciun licean nu este elev."
+],
+"a": 0,
+"e": "SaP → SeP̄ → P̄eS.",
+"p": "„Niciun non-elev nu este licean”"
+}
+],
+"c3l5": [
+{
+"q": "„Conversa obversei” lui P înseamnă că faci:",
+"o": [
+"întâi obversa, apoi conversa",
+"întâi conversa, apoi obversa",
+"doar conversa",
+"doar obversa"
+],
+"a": 0,
+"e": "Ultimul cuvânt din cerință (obversei) e primul pas.",
+"p": "Ultimul cuvânt din cerință e primul pas."
+},
+{
+"q": "Obversa conversei lui SeP este:",
+"o": [
+"PaS̄",
+"SaP̄",
+"PiS",
+"nu are"
+],
+"a": 0,
+"e": "SeP → (conversa) PeS → (obversa) PaS̄.",
+"p": "SeP → (conversa) PeS → (obversa) PaS̄"
+},
+{
+"q": "Conversa obversei lui SoP este:",
+"o": [
+"P̄iS",
+"PoS",
+"nu are",
+"SiP̄"
+],
+"a": 0,
+"e": "SoP → (obversa) SiP̄ → (conversa) P̄iS.",
+"p": "SoP → (obversa) SiP̄ → (conversa) P̄iS"
+},
+{
+"q": "Când traduci în limbaj natural la o operație compusă?",
+"o": [
+"după fiecare pas",
+"doar la sfârșit",
+"nu traduci deloc",
+"doar la primul pas"
+],
+"a": 1,
+"e": "La fiecare pas scrii forma formală; traduci la sfârșit.",
+"p": "Doar la sfârșit traduci în limbaj natural."
+},
+{
+"q": "Cum se scrie termenul negat la bac?",
+"o": [
+"cu „non-” în față, legat cu cratimă",
+"cu „ne-” lipit",
+"cu „nu” înainte, separat",
+"între paranteze"
+],
+"a": 0,
+"e": "De exemplu: non-elevi, non-sportivi.",
+"p": "Termenul negat se scrie cu „non-” în față, legat cu cratimă"
+},
+{
+"q": "Obversa conversei obversei lui SaP este:",
+"o": [
+"P̄aS̄",
+"PiS",
+"SeP̄",
+"nu are"
+],
+"a": 0,
+"e": "SaP → SeP̄ → P̄eS → P̄aS̄.",
+"p": "SaP → (obv.) SeP̄ → (conv.) P̄eS → (obv.) P̄aS̄"
+},
+{
+"q": "Ce faci dacă un pas din operația compusă nu se poate face?",
+"o": [
+"spui că operația nu are rezultat și explici de ce",
+"sari peste el",
+"inventezi un rezultat",
+"faci alt pas"
+],
+"a": 0,
+"e": "De exemplu, conversa unei O nu există.",
+"p": "răspunsul e că operația nu are rezultat și spui de ce"
+}
+],
+"c3l6": [
+{
+"q": "Raționamentul SaP → PiS este:",
+"o": [
+"corect: conversiunea prin accident a lui A",
+"incorect",
+"corect: obversiunea lui A",
+"incorect: S devine distribuit"
+],
+"a": 0,
+"e": "A se convertește prin accident în I.",
+"p": "SaP → PiS da conversiunea prin accident a lui A"
+},
+{
+"q": "Raționamentul SoP → PoS este:",
+"o": [
+"corect",
+"incorect: S nedistribuit în premisă, distribuit în concluzie",
+"corect: conversiune simplă",
+"incorect: P nedistribuit în premisă"
+],
+"a": 1,
+"e": "S devine predicat al unei O, deci distribuit.",
+"p": "SoP → PoS nu S nedistribuit în premisă, distribuit în concluzie"
+},
+{
+"q": "Raționamentul SiP → SaP este:",
+"o": [
+"corect",
+"incorect: S nedistribuit în I, distribuit în A",
+"corect: subalternare",
+"incorect: P devine distribuit"
+],
+"a": 1,
+"e": "Din unii nu poți trece la toți.",
+"p": "SiP → SaP nu S nedistribuit în premisă (I), distribuit în concluzie (A)"
+},
+{
+"q": "Raționamentul SaP → SeP̄ este:",
+"o": [
+"corect: obversiunea lui A",
+"incorect",
+"corect: conversiunea lui A",
+"incorect: P̄ e distribuit"
+],
+"a": 0,
+"e": "Obversiunea e mereu corectă.",
+"p": "SaP → SeP̄ da obversiunea lui A"
+},
+{
+"q": "Ce instrument folosești ca să arăți că un raționament e incorect?",
+"o": [
+"legea distribuirii termenilor",
+"pătratul logic",
+"diagrama Venn",
+"metodele lui Mill"
+],
+"a": 0,
+"e": "Un termen nedistribuit în premisă nu poate fi distribuit în concluzie.",
+"p": "Instrumentul e legea distribuirii termenilor"
+},
+{
+"q": "Ce explicație primește puncte la c)?",
+"o": [
+"„Pentru că nu e voie.”",
+"Una care numește termenul și spune unde e distribuit și unde nu.",
+"„Pentru că e greșit.”",
+"Orice explicație scurtă."
+],
+"a": 1,
+"e": "Explicația trebuie să numească termenul (S sau P) și să spună unde e distribuit.",
+"p": "Explicația primește puncte doar dacă numește termenul (S sau P) și spune unde e distribuit și unde nu."
+},
+{
+"q": "Câte puncte valorează cerința cu cei doi elevi?",
+"o": [
+"4",
+"6",
+"8",
+"10"
+],
+"a": 2,
+"e": "Formalizarea, decizia și explicația.",
+"p": "Cerința apare la fiecare bac și valorează 8 puncte."
+},
+{
+"q": "Dacă raționamentul e corect, ce scrii la explicație?",
+"o": [
+"ce operație e, de exemplu „conversiunea simplă a unei propoziții universal negative”",
+"nimic",
+"că e corect pentru că sună bine",
+"doar formula"
+],
+"a": 0,
+"e": "Explicația spune ce operație corectă s-a făcut.",
+"p": "Dacă raționamentul e corect, explicația spune ce operație e"
+}
+],
+"c4l1": [
+{
+"q": "Termenul minor este:",
+"o": [
+"subiectul concluziei",
+"predicatul concluziei",
+"termenul care lipsește din concluzie",
+"primul cuvânt din majoră"
+],
+"a": 0,
+"e": "S e subiectul concluziei.",
+"p": "Termenul minor (S) e subiectul concluziei."
+},
+{
+"q": "Câți termeni are un silogism?",
+"o": [
+"doi",
+"exact trei",
+"patru",
+"oricâți"
+],
+"a": 1,
+"e": "Minorul, majorul și mediul.",
+"p": "Are exact trei termeni."
+},
+{
+"q": "Premisa minoră este cea care conține:",
+"o": [
+"termenul major",
+"termenul minor",
+"doar termenul mediu",
+"concluzia"
+],
+"a": 1,
+"e": "Minora conține termenul minor, S.",
+"p": "Premisa minoră e cea care conține termenul minor."
+},
+{
+"q": "În ce ordine scrii silogismul la bac?",
+"o": [
+"majora, minora, concluzia",
+"minora, majora, concluzia",
+"concluzia, majora, minora",
+"cum apare în enunț"
+],
+"a": 0,
+"e": "Ordinea e mereu aceeași.",
+"p": "La bac le scrii mereu în ordinea: majora, minora, concluzia."
+},
+{
+"q": "Silogismul este o inferență:",
+"o": [
+"imediată",
+"mediată",
+"inductivă",
+"prin analogie"
+],
+"a": 1,
+"e": "Are două premise.",
+"p": "Silogismul e o inferență mediată"
+},
+{
+"q": "Ce se întâmplă dacă un cuvânt are două sensuri în cele două premise?",
+"o": [
+"silogismul are de fapt patru termeni și nu e valid",
+"nu contează",
+"silogismul devine mai puternic",
+"concluzia devine negativă"
+],
+"a": 0,
+"e": "Termenul mediu nu mai leagă nimic.",
+"p": "dacă un cuvânt are două sensuri în premise, silogismul are de fapt patru termeni și nu e valid."
+},
+{
+"q": "Premisa majoră este:",
+"o": [
+"mereu prima propoziție din enunț",
+"cea care conține predicatul concluziei",
+"cea mai lungă",
+"cea negativă"
+],
+"a": 1,
+"e": "Oriunde ar fi scrisă, majora e cea cu P.",
+"p": "Majora e cea cu predicatul concluziei, oriunde ar fi scrisă."
+},
+{
+"q": "„Toți muzicienii sunt artiști. Toți violoniștii sunt muzicieni. Deci toți violoniștii sunt artiști.” Termenul mediu este:",
+"o": [
+"violoniști",
+"artiști",
+"muzicieni",
+"toți"
+],
+"a": 2,
+"e": "Apare în ambele premise și lipsește din concluzie.",
+"p": "S = violoniști, P = artiști, M = muzicieni."
+}
+],
+"c4l2": [
+{
+"q": "Figura unui silogism spune:",
+"o": [
+"unde stă termenul mediu",
+"câte premise sunt",
+"dacă e valid",
+"tipul concluziei"
+],
+"a": 0,
+"e": "Modul spune tipurile, figura spune poziția lui M.",
+"p": "Figura spune unde stă termenul mediu."
+},
+{
+"q": "În figura a 3-a, termenul mediu este:",
+"o": [
+"subiect în ambele premise",
+"predicat în ambele premise",
+"subiect în majoră, predicat în minoră",
+"predicat în majoră, subiect în minoră"
+],
+"a": 0,
+"e": "Figura 3: M-P, M-S.",
+"p": "în figura 3, de exemplu, M e subiect în ambele premise."
+},
+{
+"q": "Schema modului EIO-2 este:",
+"o": [
+"PeM, SiM / SoP",
+"MeP, SiM / SoP",
+"MeP, MiS / SoP",
+"PeM, MiS / SoP"
+],
+"a": 0,
+"e": "În figura 2, M e predicat în ambele premise.",
+"p": "EIO-2 PeM SiM SoP"
+},
+{
+"q": "Schema modului AEE-4 este:",
+"o": [
+"PaM, MeS / SeP",
+"MaP, SeM / SeP",
+"PaM, SeM / SeP",
+"MaP, MeS / SeP"
+],
+"a": 0,
+"e": "În figura 4, M e predicat în majoră și subiect în minoră.",
+"p": "AEE-4 PaM MeS SeP"
+},
+{
+"q": "Modurile slăbite sunt cele care:",
+"o": [
+"au concluzie particulară acolo unde puteau avea una universală",
+"încalcă o regulă",
+"au două premise negative",
+"nu au termen mediu"
+],
+"a": 0,
+"e": "Sunt valide după reguli, dar rar cerute.",
+"p": "au concluzie particulară acolo unde ar fi putut avea una universală."
+},
+{
+"q": "În schema unui mod, concluzia e mereu:",
+"o": [
+"S-P, cu a treia literă a modului între ele",
+"M-P",
+"P-S",
+"S-M"
+],
+"a": 0,
+"e": "Concluzia leagă S de P.",
+"p": "Concluzia e mereu S-P: pui a treia literă a modului între S și P."
+},
+{
+"q": "Care dintre aceste moduri e valid în figura a 2-a?",
+"o": [
+"AAA",
+"EAE",
+"AII",
+"IAI"
+],
+"a": 1,
+"e": "În figura 2 sunt valide EAE, AEE, EIO, AOO.",
+"p": "2 P-M S-M predicat în ambele EAE, AEE, EIO, AOO"
+},
+{
+"q": "Când construiești un silogism pe o schemă dată, propozițiile trebuie să fie adevărate în realitate?",
+"o": [
+"da",
+"nu, contează doar forma",
+"doar concluzia"
+],
+"a": 1,
+"e": "Contează tipul fiecărei propoziții și locul termenilor.",
+"p": "Nu contează dacă propozițiile sunt adevărate în realitate."
+}
+],
+"c4l3": [
+{
+"q": "Un silogism care încalcă o singură regulă este:",
+"o": [
+"valid",
+"nevalid",
+"valid doar în figura 1"
+],
+"a": 1,
+"e": "Trebuie să le respecte pe toate.",
+"p": "Dacă încalcă măcar una, e nevalid."
+},
+{
+"q": "Ce rezultă din două premise particulare?",
+"o": [
+"o concluzie particulară",
+"o concluzie negativă",
+"nimic",
+"o concluzie universală"
+],
+"a": 2,
+"e": "Regula 5.",
+"p": "Din două premise particulare nu rezultă nimic."
+},
+{
+"q": "Dacă o premisă e negativă, concluzia este:",
+"o": [
+"afirmativă",
+"negativă",
+"universală",
+"nu există"
+],
+"a": 1,
+"e": "Regula 4.",
+"p": "Dacă o premisă e negativă, concluzia e negativă."
+},
+{
+"q": "Dacă o premisă e particulară, concluzia este:",
+"o": [
+"universală",
+"particulară",
+"negativă",
+"afirmativă"
+],
+"a": 1,
+"e": "Regula 6.",
+"p": "Dacă o premisă e particulară, concluzia e particulară."
+},
+{
+"q": "„Toți câinii sunt mamifere. Nicio pisică nu e câine. Deci nicio pisică nu e mamifer.” Ce regulă e încălcată?",
+"o": [
+"termenul mediu nedistribuit",
+"un termen nedistribuit în premisă e distribuit în concluzie",
+"două premise negative",
+"două premise particulare"
+],
+"a": 1,
+"e": "„Mamifere” e nedistribuit în majoră (predicat al lui A) și distribuit în concluzie (predicat al lui E).",
+"p": "Un termen nedistribuit în premisa lui nu poate fi distribuit în concluzie"
+},
+{
+"q": "Primul pas când verifici un silogism la bac este:",
+"o": [
+"să scrii formal fiecare propoziție",
+"să desenezi Venn",
+"să ghicești",
+"să citești concluzia de două ori"
+],
+"a": 0,
+"e": "Apoi marchezi distribuiții și treci prin reguli.",
+"p": "Scrii formal fiecare propoziție (de exemplu PaM, SiM, SiP)."
+},
+{
+"q": "Ce termeni marchezi ca distribuiți?",
+"o": [
+"subiectul la A și E, predicatul la E și O",
+"toți subiecții",
+"toți predicații",
+"doar termenul mediu"
+],
+"a": 0,
+"e": "Așa verifici regulile 1 și 2.",
+"p": "Marchezi termenii distribuiți: subiectul la A și E, predicatul la E și O."
+},
+{
+"q": "Dacă ambele premise sunt afirmative, concluzia este:",
+"o": [
+"afirmativă",
+"negativă",
+"oricum",
+"particulară"
+],
+"a": 0,
+"e": "Regula 4, a doua parte.",
+"p": "Dacă ambele sunt afirmative, concluzia e afirmativă."
+}
+],
+"c4l4": [
+{
+"q": "Pe diagrama Venn, SaP hașurează:",
+"o": [
+"partea din S care e în afara lui P",
+"partea comună a lui S și P",
+"tot cercul P",
+"nimic"
+],
+"a": 0,
+"e": "Toți S sunt P: în S, în afara lui P, nu e nimic.",
+"p": "SaP hașurează partea din S care e în afara lui P."
+},
+{
+"q": "Pe diagrama Venn, SeP hașurează:",
+"o": [
+"partea comună a lui S și P",
+"partea din S din afara lui P",
+"tot cercul S",
+"partea din P din afara lui S"
+],
+"a": 0,
+"e": "Niciun S nu e P: partea comună e goală.",
+"p": "SeP hașurează partea comună a lui S și P."
+},
+{
+"q": "SiP se desenează:",
+"o": [
+"cu un x în partea comună a lui S și P",
+"prin hașurare",
+"cu un x în afara cercurilor",
+"nu se desenează"
+],
+"a": 0,
+"e": "Particularele se desenează cu x.",
+"p": "SiP pune x în partea comună."
+},
+{
+"q": "SoP se desenează:",
+"o": [
+"cu un x în S, în afara lui P",
+"cu un x în partea comună",
+"prin hașurarea lui S",
+"cu un x în P"
+],
+"a": 0,
+"e": "Unii S nu sunt P: x în S, dar nu în P.",
+"p": "SoP pune x în S, în afara lui P."
+},
+{
+"q": "Când pui x pe linie?",
+"o": [
+"când locul se împarte în două zone și niciuna nu e hașurată",
+"mereu",
+"când premisa e universală",
+"niciodată"
+],
+"a": 0,
+"e": "Nu știi în care dintre cele două zone e.",
+"p": "Dacă locul se împarte în două zone și niciuna nu e hașurată, x stă pe linia dintre ele."
+},
+{
+"q": "Ce desenezi pentru concluzie?",
+"o": [
+"nimic",
+"o hașură",
+"un x",
+"un cerc nou"
+],
+"a": 0,
+"e": "Desenezi doar premisele și te uiți dacă desenul arată deja concluzia.",
+"p": "Apoi treci premisele pe desen și nu desenezi nimic pentru concluzie."
+},
+{
+"q": "După verificarea Venn, modul AAA-2 este:",
+"o": [
+"valid",
+"nevalid",
+"valid doar cu termeni nevizi"
+],
+"a": 1,
+"e": "O zonă din S, din afara lui P, a rămas albă.",
+"p": "Zona din S și M, dar nu din P, a rămas albă, deci modul e nevalid"
+},
+{
+"q": "Un x care stă pe linie dovedește o concluzie particulară?",
+"o": [
+"da",
+"nu, x poate fi în oricare dintre cele două zone",
+"doar în figura 1"
+],
+"a": 1,
+"e": "Nu știi sigur în care zonă e.",
+"p": "Să socotești valid un x care stă pe linie."
+}
+],
+"c4l5": [
+{
+"q": "Câte puncte are cerința III.B?",
+"o": [
+"4",
+"6",
+"8",
+"10"
+],
+"a": 1,
+"e": "Apare la fiecare bac.",
+"p": "La III.B (6 puncte, la fiecare bac)"
+},
+{
+"q": "Pentru o concluzie de tip SaP, ce mod din figura 1 folosești?",
+"o": [
+"AAA-1",
+"EAE-1",
+"AII-1",
+"EIO-1"
+],
+"a": 0,
+"e": "Schema: MaP, SaM / SaP.",
+"p": "SaP AAA-1 MaP, SaM / SaP"
+},
+{
+"q": "Pentru o concluzie de tip SeP, ce mod din figura 1 folosești?",
+"o": [
+"AAA-1",
+"EAE-1",
+"AII-1",
+"EIO-1"
+],
+"a": 1,
+"e": "Schema: MeP, SaM / SeP.",
+"p": "SeP EAE-1 MeP, SaM / SeP"
+},
+{
+"q": "Pentru o concluzie de tip SiP, ce mod din figura 1 folosești?",
+"o": [
+"AAA-1",
+"EAE-1",
+"AII-1",
+"EIO-1"
+],
+"a": 2,
+"e": "Schema: MaP, SiM / SiP.",
+"p": "SiP AII-1 MaP, SiM / SiP"
+},
+{
+"q": "Ce îți dă deja concluzia dată?",
+"o": [
+"S și P",
+"M",
+"modul",
+"figura"
+],
+"a": 0,
+"e": "Tu alegi termenul mediu și modul.",
+"p": "Concluzia îți dă deja S și P."
+},
+{
+"q": "Termenul mediu poate fi un cuvânt din concluzie?",
+"o": [
+"da",
+"nu, trebuie să fie un termen nou",
+"doar dacă e subiectul"
+],
+"a": 1,
+"e": "M face legătura între S și P și lipsește din concluzie.",
+"p": "M trebuie să fie un termen nou."
+},
+{
+"q": "Dacă concluzia e negativă, câte premise negative trebuie să ai?",
+"o": [
+"niciuna",
+"exact una",
+"două",
+"oricâte"
+],
+"a": 1,
+"e": "Din două negative nu rezultă nimic, iar fără niciuna concluzia ar fi afirmativă.",
+"p": "Dacă concluzia e negativă, ai exact o premisă negativă?"
+},
+{
+"q": "În EIO-1, unde e distribuit termenul mediu?",
+"o": [
+"în majoră, ca subiect al lui E",
+"în minoră, ca subiect al lui I",
+"nicăieri",
+"în concluzie"
+],
+"a": 0,
+"e": "Subiectul lui E e distribuit.",
+"p": "în EIO-1, M e distribuit în majoră, ca subiect al lui E"
+}
+],
+"c5l1": [
+{
+"q": "În raționamentele deductive, cu premise adevărate și formă validă, concluzia este:",
+"o": [
+"sigur adevărată",
+"probabilă",
+"mereu falsă",
+"nu se știe"
+],
+"a": 0,
+"e": "Concluzia nu spune nimic în plus față de premise.",
+"p": "dacă premisele sunt adevărate și forma e validă, concluzia e sigur adevărată."
+},
+{
+"q": "„Primii cinci elevi din catalog au media 10, deci toți au media 10.” Raționamentul este:",
+"o": [
+"inducție completă",
+"inducție incompletă",
+"deducție",
+"analogie"
+],
+"a": 1,
+"e": "S-au verificat doar câțiva elevi.",
+"p": "„primii cinci elevi din catalog au media 10, deci toți au media 10”"
+},
+{
+"q": "Inducția prin simplă enumerare:",
+"o": [
+"doar adună cazuri, fără să caute cauza",
+"verifică toate cazurile",
+"folosește metodele lui Mill",
+"e o deducție"
+],
+"a": 0,
+"e": "De aceea concluzia ei e slabă.",
+"p": "Inducție incompletă care doar adună cazuri, fără să caute cauza."
+},
+{
+"q": "Inducția științifică:",
+"o": [
+"caută legătura cauzală, cu metodele lui Mill",
+"verifică toate cazurile",
+"doar numără cazuri",
+"e o analogie"
+],
+"a": 0,
+"e": "E tot incompletă, dar mai puternică.",
+"p": "Inducție incompletă care caută legătura cauzală, cu metodele lui Mill."
+},
+{
+"q": "Generalizarea pripită este:",
+"o": [
+"o concluzie despre toți, trasă din prea puține cazuri",
+"o inducție completă",
+"un silogism",
+"o definiție"
+],
+"a": 0,
+"e": "Sau din cazuri alese pe sprânceană.",
+"p": "Generalizarea pripită: o concluzie despre toți, trasă din prea puține cazuri"
+},
+{
+"q": "Ce întrebare îți pui ca să deosebești inducția completă de cea incompletă?",
+"o": [
+"S-au verificat chiar toate cazurile?",
+"E propoziția negativă?",
+"Are trei termeni?",
+"E adevărată concluzia?"
+],
+"a": 0,
+"e": "Dacă da, e completă; dacă nu, incompletă.",
+"p": "Întrebarea de pus: s-au verificat chiar toate cazurile?"
+},
+{
+"q": "Ce fel de cerințe s-au dat la bac din acest capitol?",
+"o": [
+"doar grile",
+"doar silogisme",
+"eseuri",
+"diagrame Euler"
+],
+"a": 0,
+"e": "Aproape toate despre inducția completă și incompletă.",
+"p": "Din capitolul ăsta s-au dat doar grile"
+},
+{
+"q": "În raționamentele inductive, concluzia:",
+"o": [
+"spune mai mult decât premisele",
+"spune mai puțin decât premisele",
+"repetă premisele",
+"nu are legătură cu premisele"
+],
+"a": 0,
+"e": "Din câteva cazuri trage o regulă pentru toate.",
+"p": "În raționamentele inductive concluzia spune mai mult decât premisele"
+}
+],
+"c5l2": [
+{
+"q": "Câte metode a descris Mill?",
+"o": [
+"trei",
+"patru",
+"cinci",
+"șase"
+],
+"a": 2,
+"e": "Concordanța, diferența, metoda unită, variațiile concomitente și rămășițele.",
+"p": "a descris cinci metode prin care căutăm cauza unui fenomen."
+},
+{
+"q": "„Colegii bolnavi au mâncat lucruri diferite, dar toți au mâncat aceeași prăjitură.” Metoda este:",
+"o": [
+"concordanței",
+"diferenței",
+"rămășițelor",
+"variațiilor concomitente"
+],
+"a": 0,
+"e": "Cazuri foarte diferite, o singură împrejurare comună.",
+"p": "Cazuri foarte diferite au o singură împrejurare comună."
+},
+{
+"q": "„Două plante la fel; doar una stă la lumină și doar ea crește.” Metoda este:",
+"o": [
+"concordanței",
+"diferenței",
+"unită",
+"rămășițelor"
+],
+"a": 1,
+"e": "Două cazuri identice, cu o singură diferență.",
+"p": "Două cazuri identice, cu o singură diferență."
+},
+{
+"q": "„Toți cei care au luat medicamentul s-au vindecat. Cei care nu l-au luat, nu.” Metoda este:",
+"o": [
+"concordanței",
+"diferenței",
+"unită",
+"variațiilor concomitente"
+],
+"a": 2,
+"e": "Folosește și concordanța, și diferența.",
+"p": "Toți cei care au luat medicamentul s-au vindecat. Cei care nu l-au luat, nu."
+},
+{
+"q": "Metoda rămășițelor înseamnă că:",
+"o": [
+"scazi din efect ce știi deja că are alte cauze",
+"compari două cazuri identice",
+"cauți ce crește împreună",
+"numeri cazurile"
+],
+"a": 0,
+"e": "Ce rămâne are cauza care a rămas.",
+"p": "Scazi din efect ce știi deja că are alte cauze."
+},
+{
+"q": "Toate metodele lui Mill pornesc de la:",
+"o": [
+"o comparație între cazuri",
+"o definiție",
+"un silogism",
+"o singură observație"
+],
+"a": 0,
+"e": "Compari situații ca să găsești cauza.",
+"p": "Toate pornesc de la o comparație între cazuri."
+},
+{
+"q": "„Cu cât apeși mai tare pedala, cu atât mașina merge mai repede.” Metoda este:",
+"o": [
+"variațiilor concomitente",
+"rămășițelor",
+"diferenței",
+"concordanței"
+],
+"a": 0,
+"e": "Când una crește, crește și cealaltă.",
+"p": "Cu cât apeși mai tare pedala, cu atât mașina merge mai repede."
+},
+{
+"q": "Metodele lui Mill sunt folosite în:",
+"o": [
+"inducția științifică",
+"silogism",
+"conversiune",
+"definiție"
+],
+"a": 0,
+"e": "Inducția științifică caută legătura cauzală cu metodele lui Mill.",
+"p": "Filosoful englez John Stuart Mill a descris cinci metode prin care căutăm cauza unui fenomen."
+}
+],
+"c5l3": [
+{
+"q": "Concluzia unei analogii este:",
+"o": [
+"mereu probabilă",
+"mereu sigură",
+"mereu falsă",
+"o definiție"
+],
+"a": 0,
+"e": "Asemănarea în câteva privințe nu garantează asemănarea în una nouă.",
+"p": "Concluzia e mereu probabilă."
+},
+{
+"q": "Analogia e mai puternică dacă asemănările sunt:",
+"o": [
+"multe și importante",
+"puține",
+"de suprafață",
+"doar de culoare"
+],
+"a": 0,
+"e": "Și dacă au legătură cu însușirea din concluzie.",
+"p": "Analogia e mai puternică dacă asemănările sunt multe și importante"
+},
+{
+"q": "„Și eu, și Einstein am avut note slabe la mate, deci voi fi un mare fizician.” Este:",
+"o": [
+"o analogie falsă",
+"o inducție completă",
+"un silogism valid",
+"o demonstrație"
+],
+"a": 0,
+"e": "Asemănare de suprafață, fără legătură cu concluzia.",
+"p": "„Și eu, și Einstein am avut note slabe la mate, deci voi fi un mare fizician.”"
+},
+{
+"q": "Ce slăbește cel mai mult o analogie?",
+"o": [
+"o deosebire importantă tocmai în privința din concluzie",
+"multe asemănări",
+"asemănări importante",
+"asemănări legate de concluzie"
+],
+"a": 0,
+"e": "Deosebirile importante acolo unde contează strică analogia.",
+"p": "dacă nu există deosebiri importante tocmai acolo."
+},
+{
+"q": "Schema analogiei este:",
+"o": [
+"A are x, y, z, w; B are x, y, z; deci probabil B are și w",
+"toți A sunt B; C e A; deci C e B",
+"A și B se exclud",
+"dacă A, atunci B"
+],
+"a": 0,
+"e": "Din asemănări cunoscute trage o asemănare nouă.",
+"p": "„A are însușirile x, y, z și w. B are x, y și z. Deci probabil B are și w.”"
+},
+{
+"q": "Analogia trece de la asemănarea în câteva privințe la:",
+"o": [
+"asemănarea într-o privință nouă",
+"deosebirea totală",
+"o definiție",
+"un silogism"
+],
+"a": 0,
+"e": "Așa funcționează orice analogie.",
+"p": "la asemănarea lor într-o privință nouă."
+},
+{
+"q": "Asemănările dintr-o analogie bună trebuie să aibă legătură cu:",
+"o": [
+"însușirea din concluzie",
+"culoarea obiectelor",
+"numele lor",
+"nimic anume"
+],
+"a": 0,
+"e": "Asemănările fără legătură cu concluzia nu o susțin.",
+"p": "dacă au legătură cu însușirea concluziei"
+},
+{
+"q": "O analogie falsă se sprijină pe:",
+"o": [
+"asemănări de suprafață, fără legătură cu concluzia",
+"multe asemănări importante",
+"toate cazurile",
+"o definiție corectă"
+],
+"a": 0,
+"e": "Asemănările nu contează pentru ce se concluzionează.",
+"p": "Analogia falsă: asemănări de suprafață, fără legătură cu concluzia."
+},
+{
+"q": "Analogia face parte dintre raționamentele:",
+"o": [
+"cu concluzie probabilă",
+"cu concluzie sigură",
+"imediate",
+"deductive"
+],
+"a": 0,
+"e": "Ca inducția incompletă, dă doar o concluzie probabilă.",
+"p": "Concluzia e mereu probabilă."
+}
+],
+"c6l1": [
+{
+"q": "Care cuvânt anunță de obicei o premisă?",
+"o": [
+"deoarece",
+"prin urmare",
+"așadar",
+"în concluzie"
+],
+"a": 0,
+"e": "„Deoarece” anunță motivul, adică premisa.",
+"p": "pentru că, deoarece, întrucât, dat fiind că, căci, având în vedere că"
+},
+{
+"q": "Un text care doar povestește ce s-a întâmplat este:",
+"o": [
+"un argument",
+"nu e argument",
+"o demonstrație",
+"un silogism"
+],
+"a": 1,
+"e": "Nu dă motive pentru o concluzie.",
+"p": "Un text care doar povestește sau descrie nu e argument."
+},
+{
+"q": "Cuvintele care anunță rolul unei propoziții se numesc:",
+"o": [
+"indicatori",
+"copule",
+"cuantori",
+"termeni"
+],
+"a": 0,
+"e": "De exemplu „deci” sau „pentru că”.",
+"p": "Cuvintele care anunță rolul unei propoziții se numesc indicatori"
+},
+{
+"q": "Un argument e valid când:",
+"o": [
+"concluzia rezultă din premise",
+"premisele sunt adevărate",
+"concluzia e adevărată",
+"are multe premise"
+],
+"a": 0,
+"e": "Validitatea ține de legătura dintre premise și concluzie.",
+"p": "Un argument e valid când concluzia rezultă din premise."
+},
+{
+"q": "Un argument corect (temeinic) este:",
+"o": [
+"valid și cu premise adevărate",
+"doar valid",
+"doar cu premise adevărate",
+"cel cu cele mai multe premise"
+],
+"a": 0,
+"e": "Trebuie îndeplinite ambele condiții.",
+"p": "E corect (temeinic) când e valid și, în plus, premisele sunt adevărate."
+},
+{
+"q": "„Toți peștii zboară. Rechinul e pește. Deci rechinul zboară.” Argumentul este:",
+"o": [
+"valid, dar nu corect",
+"corect",
+"nevalid",
+"nu e argument"
+],
+"a": 0,
+"e": "Concluzia rezultă din premise, dar prima premisă e falsă.",
+"p": "Un argument poate fi valid și cu premise false"
+},
+{
+"q": "Care cuvânt anunță o concluzie?",
+"o": [
+"rezultă că",
+"pentru că",
+"întrucât",
+"căci"
+],
+"a": 0,
+"e": "„Rezultă că” anunță concluzia.",
+"p": "deci, prin urmare, așadar, în concluzie, rezultă că, de aceea"
+},
+{
+"q": "Într-un argument, premisele sunt:",
+"o": [
+"propozițiile date ca temei pentru concluzie",
+"concluzia",
+"cuvintele „deci” și „pentru că”",
+"doar propozițiile negative"
+],
+"a": 0,
+"e": "Ele susțin concluzia.",
+"p": "premisele , sunt date ca temei pentru alta, concluzia"
+}
+],
+"c6l2": [
+{
+"q": "Teza unei demonstrații este:",
+"o": [
+"propoziția de demonstrat",
+"premisele",
+"raționamentul",
+"respingerea"
+],
+"a": 0,
+"e": "Ce vrei să dovedești.",
+"p": "teza : propoziția de demonstrat"
+},
+{
+"q": "Fundamentul unei demonstrații este format din:",
+"o": [
+"propozițiile adevărate pe care te sprijini",
+"teză",
+"procedeu",
+"contradicții"
+],
+"a": 0,
+"e": "Premisele, deja știute ca adevărate.",
+"p": "fundamentul : premisele, adică propozițiile adevărate pe care te sprijini"
+},
+{
+"q": "Demonstrația directă:",
+"o": [
+"pleacă de la fundament și ajunge la teză",
+"arată că opusul tezei duce la contradicție",
+"respinge teza",
+"nu are fundament"
+],
+"a": 0,
+"e": "Indirectă e reducerea la absurd.",
+"p": "Demonstrația e directă când pleci de la fundament și ajungi la teză."
+},
+{
+"q": "Dacă ai respins fundamentul unei demonstrații, ai arătat că:",
+"o": [
+"teza n-a fost demonstrată",
+"teza e falsă",
+"teza e adevărată",
+"procedeul e corect"
+],
+"a": 0,
+"e": "N-ai arătat că teza e falsă.",
+"p": "Dacă ai respins fundamentul sau procedeul, n-ai arătat că teza e falsă. Ai arătat doar că n-a fost demonstrată."
+},
+{
+"q": "„E adevărat pentru că e adevărat.” Ce regulă e încălcată?",
+"o": [
+"regula fundamentului: demonstrația e circulară",
+"regula tezei",
+"nicio regulă",
+"regula clasificării"
+],
+"a": 0,
+"e": "Fundamentul folosește chiar teza.",
+"p": "se încalcă regula fundamentului: demonstrația e circulară."
+},
+{
+"q": "Regula pentru teză cere ca ea:",
+"o": [
+"să fie clară, precisă și să rămână aceeași pe tot parcursul",
+"să fie cât mai lungă",
+"să se schimbe la final",
+"să fie negativă"
+],
+"a": 0,
+"e": "O teză care se schimbă pe drum nu mai e demonstrată.",
+"p": "Să fie formulată clar și precis și să rămână aceeași pe tot parcursul demonstrației."
+},
+{
+"q": "Regula pentru procedeu cere ca teza:",
+"o": [
+"să rezulte logic, necesar, din fundament",
+"să fie probabilă",
+"să fie scurtă",
+"să fie adevărată în realitate"
+],
+"a": 0,
+"e": "Altfel teza nu e demonstrată.",
+"p": "Teza trebuie să rezulte logic, necesar, din fundament."
+},
+{
+"q": "Respingerea arată că:",
+"o": [
+"o teză e falsă sau că demonstrația ei nu ține",
+"teza e adevărată",
+"fundamentul e adevărat",
+"nimic"
+],
+"a": 0,
+"e": "Poți respinge teza, fundamentul sau procedeul.",
+"p": "Respingerea arată că o teză e falsă sau că demonstrația ei nu ține."
+}
+],
+"c6l3": [
+{
+"q": "Erorile formale țin de:",
+"o": [
+"forma raționamentului",
+"conținut",
+"persoana care vorbește",
+"numărul de premise"
+],
+"a": 0,
+"e": "De exemplu un silogism care încalcă o regulă.",
+"p": "Erorile formale țin de forma raționamentului"
+},
+{
+"q": "O eroare făcută din greșeală, fără intenție, se numește:",
+"o": [
+"paralogism",
+"sofism",
+"silogism",
+"analogie"
+],
+"a": 0,
+"e": "Sofismul e intenționat.",
+"p": "Când e făcută din greșeală, se numește paralogism ."
+},
+{
+"q": "„Îmi spui să nu fumez, dar și tu fumezi.” Eroarea este:",
+"o": [
+"tu quoque",
+"ad populum",
+"post hoc",
+"echivocul"
+],
+"a": 0,
+"e": "Respinge critica arătând că și criticul face la fel.",
+"p": "„Îmi spui să nu fumez, dar și tu fumezi.”"
+},
+{
+"q": "„Trebuie să-mi dați 10, am învățat toată noaptea.” Eroarea este:",
+"o": [
+"ad misericordiam",
+"ad baculum",
+"ad hominem",
+"falsa dilemă"
+],
+"a": 0,
+"e": "Cere milă în loc de motive.",
+"p": "„Trebuie să-mi dați 10, am învățat toată noaptea.”"
+},
+{
+"q": "„Am purtat tricoul roșu și am luat 10. E tricoul meu norocos.” Eroarea este:",
+"o": [
+"post hoc",
+"ad populum",
+"omul de paie",
+"ad ignorantiam"
+],
+"a": 0,
+"e": "După asta, deci din cauza asta.",
+"p": "„Am purtat tricoul roșu și am luat 10. E tricoul meu norocos.”"
+},
+{
+"q": "„Vrei mai puține teme? Deci vrei ca elevii să nu mai învețe nimic.” Eroarea este:",
+"o": [
+"omul de paie",
+"panta alunecoasă",
+"ad hominem",
+"echivocul"
+],
+"a": 0,
+"e": "Deformează poziția celuilalt ca s-o atace ușor.",
+"p": "„Vrei mai puține teme? Deci vrei ca elevii să nu mai învețe nimic.”"
+},
+{
+"q": "„Nimeni n-a dovedit că fantomele nu există, deci există.” Eroarea este:",
+"o": [
+"ad ignorantiam",
+"ad verecundiam",
+"tu quoque",
+"generalizarea pripită"
+],
+"a": 0,
+"e": "Lipsa dovezii contrare nu dovedește nimic.",
+"p": "„Nimeni n-a dovedit că fantomele nu există, deci există.”"
+},
+{
+"q": "„Dacă azi lipsești o oră, mâine abandonezi școala.” Eroarea este:",
+"o": [
+"panta alunecoasă",
+"falsa dilemă",
+"post hoc",
+"ad populum"
+],
+"a": 0,
+"e": "Un pas mic duce sigur la dezastru, fără dovezi pentru lanț.",
+"p": "„Dacă azi lipsești o oră, mâine abandonezi școala.”"
+}
+]
+}

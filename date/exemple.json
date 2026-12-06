@@ -1,0 +1,1066 @@
+{
+"c1l1": [
+{
+"t": "Același cuvânt, două sensuri",
+"x": "La ora de muzică, profesorul spune „Am cântat o notă greșită”, iar un elev înțelege că cineva a luat o notă proastă. Dacă un cuvânt își schimbă sensul la jumătatea discuției, nimic din ce urmează nu mai are sens. Principiul identității cere ca un cuvânt să însemne același lucru de la început până la sfârșit."
+},
+{
+"t": "Două mesaje în grupul clasei",
+"x": "Cineva scrie „Mâine nu avem test”, iar un minut mai târziu „Nu uitați de testul de mâine”. Despre aceeași zi și același test, nu pot fi adevărate amândouă. Principiul noncontradicției te face să întrebi care dintre mesaje e cel bun."
+},
+{
+"t": "Ai încuiat ușa sau nu?",
+"x": "Pleci de acasă și nu mai știi dacă ai încuiat ușa. Fie ai încuiat-o, fie nu: a treia variantă nu există. De aceea te întorci să verifici. Asta spune principiul terțului exclus."
+},
+{
+"t": "Postarea care promite minuni",
+"x": "O postare spune că un ceai „vindecă orice răceală în două ore”, fără nicio dovadă. Principiul rațiunii suficiente îți cere un temei înainte să crezi ceva. Fără temei, afirmația rămâne o simplă afirmație."
+},
+{
+"t": "Forma corectă, concluzia falsă",
+"x": "„Toate păsările zboară. Pinguinul e pasăre. Deci pinguinul zboară.” Forma raționamentului e corectă, dar prima propoziție e falsă, așa că și concluzia iese falsă. Logica verifică forma; pentru o concluzie adevărată îți trebuie și premise adevărate."
+},
+{
+"t": "Afișul cu prețul cel mai mic",
+"x": "Un afiș scrie mare „Cel mai mic preț din oraș”, iar jos, mărunt, „prețul poate fi mai mic în alte magazine”. Nu le poți crede pe amândouă în același timp. Una dintre ele e falsă."
+},
+{
+"t": "De ce crezi că mâine plouă?",
+"x": "Spui „Mâine plouă” și cineva te întreabă de unde știi. Dacă răspunzi „Așa arată prognoza”, ai un temei. Dacă răspunzi „Așa simt eu”, nu ai. Principiul rațiunii suficiente cere temeiul."
+},
+{
+"t": "Nota de trecere",
+"x": "La un test la care trecerea e de la nota 5, fie ai cel puțin 5, fie nu. Nu poți fi „nici trecut, nici picat”. Dintre „Am trecut testul” și „Nu am trecut testul”, una e sigur adevărată."
+},
+{
+"t": "Cearta despre meci",
+"x": "Unul spune „Echipa a jucat bine”, gândindu-se la prima repriză. Altul spune „Echipa a jucat prost”, gândindu-se la a doua. Par să se contrazică, dar vorbesc despre lucruri diferite. O contradicție adevărată e doar despre același lucru, în același timp și sub același raport."
+}
+],
+"c1l2": [
+{
+"t": "Căutarea pe internet",
+"x": "Scrii „pizza” și primești milioane de rezultate. Scrii „pizza vegetariană cu livrare în Târgu Mureș” și primești câteva zeci. Fiecare cuvânt în plus a adăugat o însușire și a micșorat lista."
+},
+{
+"t": "Echipa de baschet",
+"x": "Antrenorul caută întâi „elevi”, apoi „elevi înalți”, apoi „elevi înalți care aruncă bine de la distanță”. Cu fiecare cerință, descrierea se îmbogățește și grupul se micșorează."
+},
+{
+"t": "Anunțurile de apartamente",
+"x": "Pe un site de anunțuri bifezi „apartament”, apoi „două camere”, apoi „cu balcon”, apoi „lângă parc”. Descrierea crește la fiecare bifă, iar numărul de anunțuri scade."
+},
+{
+"t": "Meniul de la cantină",
+"x": "„Mâncare” cuprinde tot ce se servește. „Desert” cuprinde mai puțin, iar „desert fără zahăr” și mai puțin. Fiecare pas îți spune mai mult despre ce primești și cuprinde mai puține feluri."
+},
+{
+"t": "La bibliotecă",
+"x": "Bibliotecara te întreabă ce carte vrei. „Un roman” nu o ajută prea mult. „Un roman polițist scris de un autor român” îi spune mult mai multe, iar raftul pe care caută se micșorează."
+},
+{
+"t": "Jocul „Ce animal sunt?”",
+"x": "Fiecare indiciu („am patru picioare”, „trăiesc în Africa”, „am gâtul foarte lung”) adaugă o însușire. Lista animalelor posibile se tot strânge, până rămâne doar girafa."
+},
+{
+"t": "O însușire pe care o au toți",
+"x": "Dacă ceri un „telefon cu ecran”, nu ai restrâns nimic: toate telefoanele de azi au ecran. Însușirea nouă nu schimbă extensiunea, pentru că toate obiectele o aveau deja."
+},
+{
+"t": "De la stradă la țară",
+"x": "„Elevii de pe strada ta”, „elevii din oraș”, „elevii din țară”: fiecare grup îl cuprinde pe cel dinainte, deci extensiunea crește. În schimb, termenul spune tot mai puțin despre unde stă elevul."
+},
+{
+"t": "Invitații de la ziua ta",
+"x": "„Colegii mei” cuprinde toată clasa. „Colegii mei care au venit la ziua mea” cuprinde mai puțini. Termenul mai lung spune mai mult și numește mai puțini oameni."
+}
+],
+"c1l3": [
+{
+"t": "Unicornul din desene",
+"x": "„Unicorn” e un cuvânt pe care îl înțelege oricine, dar nu numește niciun animal care există. E un termen vid, ca „centaur”."
+},
+{
+"t": "Capitala României",
+"x": "„Capitala României” numește un singur oraș, Bucureștiul. Termenul e singular, chiar dacă e făcut din două cuvinte."
+},
+{
+"t": "Echipa a câștigat",
+"x": "Când spui „Echipa a câștigat”, vorbești despre echipă ca întreg. Nu înseamnă că fiecare jucător a câștigat singur un meci. „Echipă” e un termen colectiv, „jucător” e distributiv."
+},
+{
+"t": "Orchestra",
+"x": "„Orchestra are 80 de membri” e adevărat despre orchestră, nu despre fiecare muzician. Termenul colectiv numește grupul luat ca întreg."
+},
+{
+"t": "Vecinul",
+"x": "Nimeni nu e „vecin” de unul singur: ești vecin cu cineva. „Vecin” e un termen relativ, ca „frate” sau „coleg”."
+},
+{
+"t": "Zona pentru nefumători",
+"x": "Zona de „nefumători” e numită după ce lipsește: oamenii de acolo nu fumează. „Nefumător” e un termen negativ, iar „fumător” e pozitiv."
+},
+{
+"t": "Prietenia",
+"x": "Nu poți arăta cu degetul „prietenia”, poți arăta doar doi prieteni. „Prietenie” numește o însușire, deci e abstract. „Prieten” e concret."
+},
+{
+"t": "„Avem multe teme”",
+"x": "„Multe” nu spune câte. De la câte teme începe „multe”: de la trei, de la cinci? E un termen vag. „Patru teme” e precis."
+},
+{
+"t": "Profesorul de logică",
+"x": "„Profesor de logică” e un singur termen, deși are trei cuvinte. E compus, pe când „profesor” e simplu. Numărul de cuvinte nu îl face să fie mai mulți termeni."
+}
+],
+"c1l4": [
+{
+"t": "1 Decembrie",
+"x": "„Ziua de 1 Decembrie” și „Ziua Națională a României” numesc aceeași zi, în moduri diferite. Au aceeași extensiune: sunt în raport de identitate."
+},
+{
+"t": "Telefonul din buzunar",
+"x": "Toate smartphone-urile sunt telefoane, dar nu toate telefoanele sunt smartphone-uri: mai sunt telefoanele fixe. „Smartphone” e subordonat lui „telefon”."
+},
+{
+"t": "Sportivi și olimpici",
+"x": "În clasă, unii sportivi sunt și olimpici la matematică, alții nu, iar unii olimpici nu fac sport. Cercurile se încrucișează, deci „Unii sportivi sunt olimpici” e adevărată, iar „Toți sportivii sunt olimpici” e falsă."
+},
+{
+"t": "Aur și argint",
+"x": "Nicio medalie nu e și de aur, și de argint, dar mai există și medalia de bronz. Termenii nu au nimic comun și nu acoperă tot genul: raport de contrarietate."
+},
+{
+"t": "Major și minor",
+"x": "Orice persoană e fie majoră, fie minoră, și nimeni nu e amândouă. Împreună acoperă tot genul „persoane”: raport de contradicție."
+},
+{
+"t": "Echipele școlii, pe o singură diagramă",
+"x": "Genul e „elevii școlii”. Cei de la baschet și cei de la handbal se încrucișează, iar căpitanul care joacă în ambele echipe stă în zona comună. Elevii care nu fac sport stau în gen, dar în afara ambelor cercuri. Așa arată o diagramă cu mai mulți termeni, ca la I.B."
+},
+{
+"t": "Căței și câini",
+"x": "„Toți cățeii sunt câini” e adevărată, „Toți câinii sunt căței” e falsă. La subordonare contează cine e în cine."
+},
+{
+"t": "Semaforul",
+"x": "Semaforul nu e niciodată roșu și verde în același timp, dar are și galben. „Roșu” și „verde” sunt în contrarietate, nu în contradicție."
+},
+{
+"t": "Voturile",
+"x": "La alegeri, un vot e fie valabil, fie nul, și niciunul nu e amândouă. Nu rămâne o a treia variantă, așa că „vot valabil” și „vot nul” sunt în contradicție."
+}
+],
+"c1l5": [
+{
+"t": "Dicționarul care te plimbă în cerc",
+"x": "Cauți „liber” și scrie „care are libertate”. Cauți „libertate” și scrie „faptul de a fi liber”. Ai citit două definiții și tot nu știi nimic nou: sunt circulare."
+},
+{
+"t": "Telefonul, un aparat electronic",
+"x": "„Telefonul este un aparat electronic.” Și calculatorul, și televizorul sunt aparate electronice. Definiția cuprinde prea multe obiecte: e prea largă."
+},
+{
+"t": "Sportul, adică fotbal și baschet",
+"x": "„Sportul este fotbalul și baschetul.” Lasă pe dinafară înotul, tenisul, atletismul. Definiția e prea îngustă."
+},
+{
+"t": "Colegul bun",
+"x": "„Un coleg bun nu e unul care pârăște.” Afli doar ce nu face un coleg bun, nu ce este. Definiția e negativă, deși se putea spune afirmativ."
+},
+{
+"t": "Reclama la cafea",
+"x": "„Cafeaua este energia dimineții.” Sună frumos, dar e o metaforă. Din ea nu afli ce este cafeaua, deci nu e o definiție bună."
+},
+{
+"t": "Regulamentul școlii",
+"x": "„Absența motivată este absența pentru care elevul aduce un document acceptat de diriginte.” Genul proxim e absența, iar diferența specifică e documentul acceptat. Așa arată o definiție corectă."
+},
+{
+"t": "Manualul aparatului",
+"x": "Manualul unei mașini de spălat scrie: „Modul economic este modul care economisește.” Afli doar că economisește, nu ce face mașina. Definiția e circulară."
+},
+{
+"t": "Tricicleta",
+"x": "„Tricicleta este vehiculul cu pedale și trei roți.” Genul proxim e vehiculul cu pedale, iar diferența specifică e numărul de roți. Definiția e scurtă, clară și cuprinde exact tricicletele."
+},
+{
+"t": "Prietenul la nevoie",
+"x": "„Prietenul este cel care îți rămâne alături la greu.” E un îndemn frumos, dar și un frate sau un vecin îți pot rămâne alături. Definiția e prea largă și, în plus, mai mult laudă decât explică."
+}
+],
+"c1l6": [
+{
+"t": "Dulapul cu haine",
+"x": "Împarți hainele în „de vară”, „de iarnă” și „albastre”. Ai amestecat anotimpul cu culoarea, așa că un pulover albastru de iarnă intră în două locuri."
+},
+{
+"t": "Raftul cu cărți",
+"x": "Pui cărțile pe rafturi: „romane”, „poezie” și „cărți vechi”. „Vechi” e alt criteriu, deci un roman vechi poate sta pe două rafturi."
+},
+{
+"t": "Coșurile de reciclare",
+"x": "Plastic, hârtie, sticlă, metal. Dar coaja de banană unde o pui? Fără o clasă pentru resturile de mâncare, clasificarea nu e completă."
+},
+{
+"t": "Grupele de la sală",
+"x": "Copiii sunt împărțiți pe vârste: 6-9 ani, 10-12 ani, 12-14 ani. Un copil de 12 ani intră în două grupe, deci clasele nu se exclud."
+},
+{
+"t": "Meniul restaurantului",
+"x": "Ciorbe, feluri principale, deserturi: un singur criteriu (momentul mesei), iar fiecare fel stă într-o singură secțiune. E o clasificare corectă."
+},
+{
+"t": "Lucrările pe note",
+"x": "Lucrările sunt împărțite în „sub 5”, „între 5 și 8” și „peste 8”. Unde intră un 8 fix? Granițele trebuie puse clar, ca fiecare lucrare să aibă exact un loc."
+},
+{
+"t": "Telefoanele",
+"x": "Împarți telefoanele după sistemul de operare: Android, iOS și „altele”. Clasa „altele” face clasificarea completă: niciun telefon nu rămâne fără loc."
+},
+{
+"t": "Cine zboară și cine nu",
+"x": "Animalele împărțite în „zboară” și „nu zboară”: liliacul ajunge lângă vultur, iar pinguinul lângă leu. Criteriul e unul singur, dar clasele adună animale foarte diferite. Clasificarea nu e omogenă."
+},
+{
+"t": "Campionatul școlii",
+"x": "Echipele sunt împărțite pe ani de studiu: a IX-a, a X-a, a XI-a, a XII-a. Mulțimea sunt echipele, criteriul e anul, iar clasele sunt câte una pentru fiecare an."
+}
+],
+"c2l1": [
+{
+"t": "Anunțul de la avizier",
+"x": "„Toți elevii claselor a XI-a sunt așteptați la festivitate.” Subiectul logic e „elevii claselor a XI-a”, nu doar „elevii”. Dacă reții doar primul cuvânt, ajungi să crezi că e chemată toată școala."
+},
+{
+"t": "Eticheta de pe sticlă",
+"x": "„Unele sucuri din această gamă nu conțin zahăr adăugat.” Cuantorul e „unele”, copula e „nu conțin” (adică „nu sunt”), iar subiectul logic e „sucuri din această gamă”. Eticheta nu promite nimic despre toate sucurile."
+},
+{
+"t": "Regula de la sală",
+"x": "„Dacă ai abonament, poți intra.” Propoziția pune o condiție, deci nu e categorică. „Toți cei cu abonament pot intra” ar fi categorică."
+},
+{
+"t": "Titlul despre tineri",
+"x": "„Unii tineri din orașele mici sunt voluntari la crucea roșie.” Predicatul logic e tot grupul de după copulă: „voluntari la crucea roșie”. Dacă iei doar „voluntari”, pierzi o parte din ce se spune."
+},
+{
+"t": "Regulamentul concursului",
+"x": "„Niciun participant nu este membru al juriului.” Aici negația stă în cuantor („niciun”). Subiectul logic e „participant”, predicatul logic e „membru al juriului”."
+},
+{
+"t": "Ce spune profesorul",
+"x": "„Toate lucrările predate după termen sunt depunctate.” Subiectul logic e „lucrările predate după termen”. Lucrările predate la timp nu intră în propoziție."
+},
+{
+"t": "Prognoza meteo",
+"x": "„Dacă temperatura scade sub zero, drumurile vor fi alunecoase.” Depinde de o condiție, deci nu e o propoziție categorică. Logica din capitolul ăsta lucrează doar cu propoziții fără condiții."
+},
+{
+"t": "Postarea despre filme",
+"x": "„Unele filme românești recente sunt premiate în străinătate.” Cuantor: „unele”. Subiect logic: „filme românești recente”. Copulă: „sunt”. Predicat logic: „premiate în străinătate”."
+},
+{
+"t": "Afișul de la bibliotecă",
+"x": "„Toate cărțile împrumutate trebuie returnate în 14 zile.” Subiectul logic e „cărțile împrumutate”. Despre cărțile care stau pe raft, afișul nu spune nimic."
+}
+],
+"c2l2": [
+{
+"t": "„Nu toți au venit”",
+"x": "Dirigintele spune „Nu toți elevii au venit azi”. Asta nu înseamnă că n-a venit nimeni, ci doar că lipsește cel puțin unul. E o propoziție O: „Unii elevi nu au venit”."
+},
+{
+"t": "„Doar membrii pot intra”",
+"x": "Un afiș spune „Doar membrii clubului au acces”. Înseamnă „Toți cei care au acces sunt membri”, adică o propoziție A cu termenii inversați. Nu înseamnă că toți membrii vin."
+},
+{
+"t": "„Majoritatea au luat peste 8”",
+"x": "„Majoritatea elevilor au luat peste 8 la test.” Oricât de mulți ar fi, nu sunt toți. Propoziția e particulară afirmativă (I)."
+},
+{
+"t": "„Nimeni nu a copiat”",
+"x": "„Niciun elev nu a copiat la test.” Vorbește despre toți elevii și neagă: universală negativă (E)."
+},
+{
+"t": "Prietenul tău e sportiv",
+"x": "„Andrei e sportiv” vorbește despre un singur om. În logică, propoziția despre o singură persoană se tratează ca universală, deci e de tip A."
+},
+{
+"t": "„Unii” care se dovedesc toți",
+"x": "Spui „Unii colegi au venit la ziua mea”, apoi afli că au venit toți. Propoziția ta rămâne adevărată: în logică, „unii” înseamnă „cel puțin unul”, nu „doar câțiva”."
+},
+{
+"t": "„Fiecare telefon are garanție”",
+"x": "„Fiecare telefon vândut aici are doi ani de garanție.” „Fiecare” vorbește despre toți, deci e o universală afirmativă (A)."
+},
+{
+"t": "„Există restaurante fără terasă”",
+"x": "„Există restaurante din centru care nu au terasă.” „Există” anunță o particulară, iar „nu au” o face negativă: tip O."
+},
+{
+"t": "Promisiunea din reclamă",
+"x": "„Nu toate cremele sunt la fel.” Reclama spune doar că măcar o cremă e altfel. E o propoziție O, deși sună ca o regulă despre toate."
+}
+],
+"c2l3": [
+{
+"t": "Lista de invitați",
+"x": "„Toți colegii de clasă sunt invitați.” Vorbește despre toți colegii (S distribuit), dar nu despre toți invitații: pot fi invitați și verii tăi (P nedistribuit)."
+},
+{
+"t": "Interdicția de la piscină",
+"x": "„Niciun copil sub 12 ani nu intră neînsoțit.” Spune ceva despre toți copiii sub 12 ani și îi scoate din toată grupa celor care intră neînsoțiți. Ambii termeni sunt distribuiți."
+},
+{
+"t": "Câțiva voluntari",
+"x": "„Unii elevi sunt voluntari.” Nu spune nimic despre toți elevii și nici despre toți voluntarii. Niciun termen nu e distribuit."
+},
+{
+"t": "Cei care n-au primit diploma",
+"x": "„Unii participanți nu sunt premiați.” Despre premiați spune ceva sigur: niciunul dintre ei nu e printre acei participanți. Predicatul „premiați” e distribuit."
+},
+{
+"t": "Regula de la bibliotecă",
+"x": "„Toate cărțile rare sunt citite doar în sala de lectură.” Vorbim despre toate cărțile rare, deci subiectul e distribuit. Despre toate cărțile din sala de lectură nu spunem nimic."
+},
+{
+"t": "Fără telefon la test",
+"x": "„Niciun elev nu are voie cu telefonul la test.” E o universală negativă: și „elev”, și „cei cu voie la telefon” sunt distribuiți."
+},
+{
+"t": "Câteva magazine închise",
+"x": "„Unele magazine nu sunt deschise duminica.” Subiectul e nedistribuit (doar unele magazine), dar predicatul e distribuit: niciunul dintre magazinele deschise duminica nu e printre ele."
+},
+{
+"t": "Clubul de șah",
+"x": "„Toți membrii clubului de șah sunt elevi.” Membrii clubului: toți (distribuit). Elevii: doar o parte dintre ei sunt în club (nedistribuit)."
+},
+{
+"t": "De ce contează mai târziu",
+"x": "Din „Toți membrii clubului sunt elevi” nu poți scoate „Toți elevii sunt membri ai clubului”. Termenul „elevi” e nedistribuit în propoziția dată și nu are voie să devină distribuit. Asta e regula pe care o folosești la conversiune."
+}
+],
+"c2l4": [
+{
+"t": "Promisiunea „toți vor promova”",
+"x": "Profesorul spune „Toți elevii vor promova”, iar un elev rămâne corigent. A e falsă, deci O („Unii elevi nu promovează”) e adevărată. Nu rezultă că nu promovează nimeni."
+},
+{
+"t": "„Niciun tren nu întârzie”",
+"x": "Pe un afiș: „Niciun tren nu întârzie azi.” Dacă vezi un tren întârziat, E e falsă, deci I („Unele trenuri întârzie”) e adevărată. Despre toate trenurile nu afli nimic."
+},
+{
+"t": "Câțiva colegi au trecut",
+"x": "Știi sigur că unii colegi au trecut examenul (I adevărată). Asta nu-ți spune nimic despre „Toți colegii au trecut”: adevărul nu urcă."
+},
+{
+"t": "Nimeni n-a rezolvat problema",
+"x": "Dacă e falsă propoziția „Unii elevi au rezolvat problema” (I falsă), atunci și „Toți elevii au rezolvat-o” e falsă. Falsul urcă."
+},
+{
+"t": "Toate biletele vândute",
+"x": "„Toate biletele la concert sunt vândute” e adevărată (A). Atunci „Unele bilete sunt vândute” (I) e și ea adevărată: adevărul coboară. Iar „Niciun bilet nu e vândut” (E) e falsă."
+},
+{
+"t": "Unii da, unii nu",
+"x": "Într-o clasă, unii elevi poartă ochelari și alții nu. Și I („Unii elevi poartă ochelari”), și O („Unii elevi nu poartă ochelari”) sunt adevărate. Subcontrarele pot fi amândouă adevărate."
+},
+{
+"t": "Ambele universale false",
+"x": "Jumătate din clasă merge în excursie. „Toți merg în excursie” e falsă, iar „Niciunul nu merge” e și ea falsă. Contrarele pot fi amândouă false."
+},
+{
+"t": "Cearta pe recenzii",
+"x": "Unul spune „Niciun client nu e mulțumit”, altul „Unii clienți sunt mulțumiți”. Sunt contradictorii: una e sigur adevărată și cealaltă sigur falsă. Ajunge să găsești un singur client mulțumit."
+},
+{
+"t": "Regula meniului",
+"x": "„Toate felurile de mâncare sunt fără gluten” e adevărată (A). Atunci „Unele feluri nu sunt fără gluten” (O) e falsă: contradictoriile au mereu valori opuse."
+}
+],
+"c2l5": [
+{
+"t": "Răspunsul la o generalizare",
+"x": "Un prieten spune „Toți profesorii dau teme multe”. Ca să-i arăți că greșește, îți ajunge contradictoria: „Unii profesori nu dau teme multe” (SoP). Un singur exemplu bun o dovedește."
+},
+{
+"t": "Mesajul „nimeni nu mă înțelege”",
+"x": "„Niciun om nu mă înțelege” (SeP). Contradictoria ei, „Unii oameni mă înțeleg” (SiP), are nevoie doar de un prieten bun ca să fie adevărată."
+},
+{
+"t": "Acordul care pierde punctul",
+"x": "Ai de scris contrara lui „Toate florile sunt plante”. Forma e SeP, iar în limbaj natural: „Nicio floare nu este plantă”. „Nicio floare nu sunt plante” pierde punctul de la acord, chiar dacă forma e bună."
+},
+{
+"t": "Același subiect, aceleași cuvinte",
+"x": "Dacă propoziția dată e „Unele cărți pentru studiu sunt manuale școlare”, nu scrii la subcontrară „Unele cărți nu sunt manuale”. Păstrezi exact „cărți pentru studiu” și „manuale școlare”."
+},
+{
+"t": "Afirmația din reclamă",
+"x": "Reclama spune „Toate produsele noastre sunt naturale” (SaP). Contrara ar fi „Niciun produs al nostru nu este natural” (SeP), iar contradictoria „Unele produse ale noastre nu sunt naturale” (SoP)."
+},
+{
+"t": "Concluzia despre vreme",
+"x": "„Unele zile din noiembrie sunt însorite” (SiP). Supraalterna e „Toate zilele din noiembrie sunt însorite” (SaP). Nu contează că e falsă în realitate: se cere doar forma."
+},
+{
+"t": "Tabăra de vară",
+"x": "„Unii elevi nu merg în tabără” (SoP). Supraalterna e „Niciun elev nu merge în tabără” (SeP). Cu „niciun” treci la singular: „merge”, nu „merg”."
+},
+{
+"t": "Antrenorul și echipa",
+"x": "„Toți jucătorii sunt la antrenament” (SaP). Subalterna e „Unii jucători sunt la antrenament” (SiP). Subalterna se cere doar pentru A și E."
+},
+{
+"t": "Cum verifici, la final",
+"x": "După ce ai scris propoziția nouă, citește-o cu voce tare. Dacă subiectul și predicatul sunt aceleași cuvinte ca în propoziția dată și acordul sună bine, ai luat ambele puncte."
+}
+],
+"c3l1": [
+{
+"t": "Din „Niciun magazin nu e deschis”",
+"x": "Afli că niciun magazin din cartier nu e deschis noaptea. Fără altă informație, poți spune și „Niciun loc deschis noaptea nu e magazin din cartier”. Ai tras o concluzie dintr-o singură propoziție: o inferență imediată."
+},
+{
+"t": "Două propoziții, o concluzie",
+"x": "„Toți elevii din echipă se antrenează zilnic. Mihai e în echipă. Deci Mihai se antrenează zilnic.” Aici ai nevoie de două premise ca să ajungi la concluzie, deci inferența e mediată, nu imediată."
+},
+{
+"t": "Afișul de la intrare",
+"x": "Pe ușă scrie „Toți vizitatorii poartă ecuson”. De aici știi imediat că „Unii vizitatori poartă ecuson” e adevărată. Ai folosit pătratul logic: adevărul coboară de la A la I."
+},
+{
+"t": "Concluzia prea mare",
+"x": "„Unii prieteni de-ai mei au fost la concert, deci toți cei de la concert sunt prieteni de-ai mei.” Premisa vorbește doar despre unii, iar concluzia despre toți. Un termen nedistribuit a ajuns distribuit, deci concluzia nu rezultă."
+},
+{
+"t": "Același lucru, spus altfel",
+"x": "„Toate biletele sunt vândute” și „Niciun bilet nu e nevândut” spun exact același lucru. Trecerea de la una la alta e o inferență imediată: obversiunea."
+},
+{
+"t": "Din fals, adevăr",
+"x": "Afli că e falsă afirmația „Toți colegii au predat proiectul”. Imediat știi că „Unii colegi nu au predat proiectul” e adevărată. Pe pătratul logic, contradictoriile au valori opuse."
+},
+{
+"t": "Zvonul de pe hol",
+"x": "„Unii profesori sunt în concediu.” Cineva aude asta și spune „Deci niciun profesor nu e la școală”. Din I adevărată nu rezultă nimic despre E sau A, așa că zvonul nu are temei."
+},
+{
+"t": "Regula de la parcare",
+"x": "„Nicio mașină fără abonament nu intră în parcare.” De aici rezultă direct „Nicio mașină din parcare nu e fără abonament”. E conversiunea simplă a unei propoziții E."
+},
+{
+"t": "Ce rămâne nespus",
+"x": "„Toți câștigătorii au primit o diplomă.” Nu poți spune de aici că toți cei cu diplomă au câștigat: poate au primit și participanții diplome. Concluzia corectă e doar „Unii dintre cei cu diplomă sunt câștigători”."
+}
+],
+"c3l2": [
+{
+"t": "Câinii și animalele de companie",
+"x": "„Toți câinii din bloc sunt animale de companie.” Conversa e „Unele animale de companie din bloc sunt câini”, nu „Toate”. Pisicile vecinilor sunt și ele animale de companie."
+},
+{
+"t": "Nicio pisică nu latră",
+"x": "„Nicio pisică nu latră” se întoarce simplu: „Niciun animal care latră nu e pisică”. La E, ambii termeni sunt distribuiți și rămân distribuiți."
+},
+{
+"t": "Elevi care fac robotică",
+"x": "„Unii elevi fac robotică” se întoarce simplu în „Unii dintre cei care fac robotică sunt elevi”. La I nu e niciun termen distribuit, nici înainte, nici după."
+},
+{
+"t": "Unii șoferi nu sunt atenți",
+"x": "„Unii șoferi nu sunt atenți” nu are conversă. Dacă ai scrie „Unii oameni atenți nu sunt șoferi”, ai vorbi despre toți șoferii, deși premisa vorbea doar despre unii."
+},
+{
+"t": "Medicii și absolvenții",
+"x": "„Toți medicii au absolvit o facultate.” Nu rezultă că toți absolvenții sunt medici. Conversa corectă: „Unii absolvenți de facultate sunt medici”."
+},
+{
+"t": "Reclama cu vedete",
+"x": "„Toate vedetele folosesc acest șampon” nu înseamnă că oricine îl folosește devine vedetă. Conversa lui A e prin accident: „Unii dintre cei care îl folosesc sunt vedete”."
+},
+{
+"t": "Fumatul în școală",
+"x": "„Niciun elev nu fumează în școală” are conversa „Niciunul dintre cei care fumează în școală nu e elev”. Spune exact același lucru, cu termenii întorși."
+},
+{
+"t": "Acordul care se schimbă",
+"x": "Din „Toate cărțile de pe raft sunt romane” iese „Unele romane sunt cărți de pe raft”. Când termenii își schimbă locul, schimbi și acordul cu noul subiect."
+},
+{
+"t": "Olimpicii",
+"x": "„Toți olimpicii sunt elevi buni la matematică.” Un elev bun la matematică nu e neapărat olimpic. Din A obții doar I: „Unii elevi buni la matematică sunt olimpici”."
+}
+],
+"c3l3": [
+{
+"t": "Toate locurile ocupate",
+"x": "„Toate locurile sunt ocupate” și „Niciun loc nu este neocupat” spun același lucru. Ai schimbat calitatea (din afirmativă în negativă) și ai negat predicatul."
+},
+{
+"t": "Niciun elev absent",
+"x": "„Niciun elev nu e absent” devine „Toți elevii sunt non-absenți”, adică prezenți. Două negații se anulează."
+},
+{
+"t": "Unele mere necoapte",
+"x": "„Unele mere nu sunt coapte” are obversa „Unele mere sunt non-coapte”. Sensul rămâne același, doar forma e afirmativă."
+},
+{
+"t": "Unele magazine deschise",
+"x": "„Unele magazine sunt deschise” devine „Unele magazine nu sunt non-deschise”. Sună ciudat, dar e corect: obversa lui I e O, cu P negat."
+},
+{
+"t": "Regula de la bibliotecă",
+"x": "„Toate cărțile sunt returnabile” se poate spune și „Nicio carte nu e non-returnabilă”. Bibliotecara poate folosi oricare formă: spun același lucru."
+},
+{
+"t": "Testul fără greșeli",
+"x": "„Niciun răspuns nu e greșit” devine „Toate răspunsurile sunt non-greșite”. Subiectul rămâne „răspunsurile”, cantitatea rămâne universală."
+},
+{
+"t": "Obiectele interzise",
+"x": "„Toate obiectele din bagaj sunt permise” are obversa „Niciun obiect din bagaj nu e non-permis”. E ce verifică cei de la aeroport, spus în două feluri."
+},
+{
+"t": "Fără să schimbi subiectul",
+"x": "La obversiune, subiectul nu se neagă. Din „Toți elevii sunt sportivi” iese „Niciun elev nu e non-sportiv”, nu „Niciun non-elev nu e sportiv”."
+},
+{
+"t": "De ce „non-” cu cratimă",
+"x": "La bac, termenul negat se scrie legat cu cratimă: non-sportivi, non-elevi. Așa se vede clar că e un singur termen, contradictoriul lui P."
+}
+],
+"c3l4": [
+{
+"t": "Fără card, fără intrare",
+"x": "„Toți cei care intră în clădire au card de acces.” Contrapusa parțială: „Niciunul dintre cei fără card nu intră în clădire”. E exact regula pe care o aplică paznicul."
+},
+{
+"t": "Elevii și uniforma",
+"x": "„Toți elevii școlii poartă uniformă.” De aici: „Niciunul dintre cei fără uniformă nu e elev al școlii”, apoi contrapusa totală: „Toți cei fără uniformă sunt non-elevi ai școlii”."
+},
+{
+"t": "Cine nu are carnet",
+"x": "„Toți șoferii au carnet” duce la „Niciun om fără carnet nu e șofer”. Contrapoziția pune non-P („fără carnet”) pe locul subiectului."
+},
+{
+"t": "Unde nu merge",
+"x": "„Unii elevi sunt sportivi” nu are contrapusă. Obversa ei, „Unii elevi nu sunt non-sportivi”, e o propoziție O, iar O nu se convertește."
+},
+{
+"t": "Plantele care nu fac flori",
+"x": "„Unele plante nu fac flori” (SoP). Obversa: „Unele plante sunt non-producătoare de flori”. Conversa ei: „Unele non-producătoare de flori sunt plante”. Aici contrapusa există."
+},
+{
+"t": "Biletul la concert",
+"x": "„Toți cei din sală au bilet” → „Niciunul dintre cei din sală nu e fără bilet” → „Niciun om fără bilet nu e în sală”. Trei propoziții, același lucru."
+},
+{
+"t": "Nicio pisică nu e câine",
+"x": "„Nicio pisică nu e câine” (SeP). Obversa: „Toate pisicile sunt non-câini”. Conversa ei e prin accident: „Unii non-câini sunt pisici”. De aceea contrapusa lui E iese particulară."
+},
+{
+"t": "La bac",
+"x": "Contrapoziția nu s-a cerut în nicio variantă din 2015-2026. E bine s-o înțelegi, pentru că e făcută din două operații pe care le știi deja, dar nu-ți pierde timpul cu ea înainte de bac."
+},
+{
+"t": "Regula din parc",
+"x": "„Toți câinii din parc sunt în lesă” → „Niciun câine fără lesă nu e în parc”. Dacă vezi un câine fără lesă, știi sigur că regula a fost încălcată."
+}
+],
+"c3l5": [
+{
+"t": "Ordinea din cerință",
+"x": "„Obversa conversei” se citește de la coadă: întâi conversa, apoi obversa ei. E ca la o rețetă scrisă invers: ultimul cuvânt e primul pas."
+},
+{
+"t": "Regula de la sală",
+"x": "„Niciun minor nu intră la sală.” Conversa: „Niciunul dintre cei care intră la sală nu e minor”. Obversa ei: „Toți cei care intră la sală sunt non-minori”."
+},
+{
+"t": "Elevii și uniformele",
+"x": "„Toți elevii poartă uniformă” (SaP). Obversa: „Niciun elev nu e dintre cei fără uniformă” (SeP̄). Conversa ei: „Niciunul dintre cei fără uniformă nu e elev” (P̄eS)."
+},
+{
+"t": "Când un pas nu se poate face",
+"x": "„Conversa obversei” lui „Unii elevi sunt olimpici”: obversa e „Unii elevi nu sunt non-olimpici” (O), iar O nu se convertește. Răspunsul e că operația nu are rezultat, și spui de ce."
+},
+{
+"t": "Conversa lui A pierde universalitatea",
+"x": "„Toate florile din grădină sunt trandafiri.” Conversa e „Unii trandafiri sunt flori din grădină”. Dacă scrii „Toți trandafirii...”, ai greșit primul pas și tot ce urmează iese greșit."
+},
+{
+"t": "Contradictoria, apoi conversa",
+"x": "„Conversa contradictoriei” lui „Toți colegii au telefon”: contradictoria e „Unii colegi nu au telefon” (O), iar O nu se convertește. Deci nu are."
+},
+{
+"t": "Subalterna, apoi conversa",
+"x": "„Conversa subalternei” lui „Niciun pește nu respiră aer”: subalterna e „Unii pești nu respiră aer” (O). O nu se convertește, deci operația nu are rezultat."
+},
+{
+"t": "Scrie pașii",
+"x": "Dacă la ultimul pas greșești acordul, pașii formali scriși corect arată că știi metoda. Pentru ei poți primi puncte chiar dacă rezultatul final are o greșeală."
+},
+{
+"t": "Contrara, apoi conversa",
+"x": "„Conversa contrarei” lui „Toți sportivii sunt disciplinați”: contrara e „Niciun sportiv nu e disciplinat” (SeP), iar conversa ei e „Niciun om disciplinat nu e sportiv” (PeS). Nu contează că sună fals: se cere forma."
+}
+],
+"c3l6": [
+{
+"t": "„Toți sunt la fel”",
+"x": "„Dacă toți fotbaliștii sunt sportivi, atunci toți sportivii sunt fotbaliști.” E SaP → PaS: „sportivi” e nedistribuit în premisă și distribuit în concluzie. Raționamentul e incorect."
+},
+{
+"t": "Raționamentul corect",
+"x": "„Dacă niciun pește nu e mamifer, atunci niciun mamifer nu e pește.” E SeP → PeS, conversiunea simplă a unei propoziții E. Raționamentul e corect."
+},
+{
+"t": "Generalizarea din vestiar",
+"x": "„Unii jucători sunt obosiți, deci toți jucătorii sunt obosiți.” E SiP → SaP: „jucători” e nedistribuit în premisă (I) și distribuit în concluzie (A). Incorect."
+},
+{
+"t": "Cei care nu au venit",
+"x": "„Dacă unii invitați nu au venit, atunci unii dintre cei care au venit nu sunt invitați.” E SoP → PoS. S e nedistribuit în premisă și distribuit în concluzie, deci raționamentul e incorect."
+},
+{
+"t": "Varianta prudentă",
+"x": "„Dacă toți câștigătorii sunt elevi, atunci unii elevi sunt câștigători.” E SaP → PiS, conversiunea prin accident. Raționamentul e corect."
+},
+{
+"t": "Ce scrii la c)",
+"x": "„Pentru că nu se poate” nu primește puncte. Scrii ce termen e distribuit unde: „termenul P este nedistribuit în premisă, ca predicat al unei universale afirmative, și distribuit în concluzie, ca subiect al unei universale afirmative”."
+},
+{
+"t": "Obversa e mereu corectă",
+"x": "„Dacă toți elevii sunt prezenți, atunci niciun elev nu e non-prezent.” E SaP → SeP̄, obversiunea lui A. Raționamentul e corect."
+},
+{
+"t": "Concluzia despre colegi",
+"x": "„Unii colegi sunt vegetarieni, deci unii vegetarieni sunt colegi.” E SiP → PiS, conversiunea simplă a lui I. Corect."
+},
+{
+"t": "Cum găsești greșeala repede",
+"x": "Te uiți la fiecare termen din concluzie care e distribuit. Dacă același termen era nedistribuit în premisă, ai găsit greșeala și ai și explicația pentru punctul c)."
+}
+],
+"c4l1": [
+{
+"t": "Merele și fructele",
+"x": "„Toate fructele sunt sănătoase. Toate merele sunt fructe. Deci toate merele sunt sănătoase.” S = mere, P = sănătoase, M = fructe. Termenul mediu apare în ambele premise și lipsește din concluzie."
+},
+{
+"t": "Majora nu e mereu prima",
+"x": "„Toți elevii din clasă au trecut testul. Toți cei care au trecut testul primesc diplomă. Deci toți elevii din clasă primesc diplomă.” Predicatul concluziei e „primesc diplomă”, așa că majora e a doua propoziție, nu prima."
+},
+{
+"t": "Steaua care strălucește",
+"x": "„Toate stelele strălucesc. Actorul acesta e o stea. Deci actorul strălucește.” „Stea” înseamnă o dată corp ceresc și o dată om celebru. Silogismul are de fapt patru termeni și nu e valid."
+},
+{
+"t": "Hamsterul",
+"x": "„Niciun animal de companie nu e sălbatic. Toți hamsterii sunt animale de companie. Deci niciun hamster nu e sălbatic.” Termenul mediu, „animale de companie”, face legătura și dispare din concluzie."
+},
+{
+"t": "Un singur obiect",
+"x": "„Toate sporturile de echipă cer antrenament comun. Fotbalul e sport de echipă. Deci fotbalul cere antrenament comun.” Subiectul concluziei e un singur sport, iar propoziția despre el se tratează ca universală."
+},
+{
+"t": "Cum îl găsești pe P",
+"x": "Citește întâi concluzia. În „Deci unii elevi sunt voluntari”, ce spui despre elevi e termenul major: „voluntari”. Premisa în care apare „voluntari” e majora."
+},
+{
+"t": "Reclama la iaurt",
+"x": "„Toate produsele bio sunt sănătoase. Iaurtul nostru e bio. Deci e sănătos.” Forma e corectă, iar termenul mediu e „bio”. Dacă însă prima premisă e falsă, concluzia nu mai e sigură."
+},
+{
+"t": "Fiecare termen, de două ori",
+"x": "Într-un silogism corect construit, fiecare dintre cei trei termeni apare exact de două ori: S în minoră și în concluzie, P în majoră și în concluzie, M în cele două premise."
+},
+{
+"t": "Ordinea de la bac",
+"x": "Chiar dacă în enunț minora e scrisă prima, la bac rescrii silogismul în ordinea: majora, minora, concluzia. Așa vezi imediat figura și modul."
+}
+],
+"c4l2": [
+{
+"t": "Pisica nu e pește",
+"x": "„Niciun pește nu are blană. Toate pisicile au blană. Deci nicio pisică nu e pește.” PeM, SaM / SeP: modul EAE, figura 2, pentru că M („au blană”) e predicat în ambele premise."
+},
+{
+"t": "Corul școlii",
+"x": "„Toți elevii din cor cântă bine. Unii elevi din cor sunt sportivi. Deci unii sportivi cântă bine.” MaP, MiS / SiP: AII-3, pentru că M („elevii din cor”) e subiect în ambele premise."
+},
+{
+"t": "Sângele cald",
+"x": "„Toate mamiferele au sânge cald. Toți câinii sunt mamifere. Deci toți câinii au sânge cald.” MaP, SaM / SaP: AAA-1, cel mai cunoscut mod valid."
+},
+{
+"t": "Cărțile de la bibliotecă",
+"x": "„Nicio carte de la bibliotecă nu se vinde. Unele cărți de pe masă sunt de la bibliotecă. Deci unele cărți de pe masă nu se vând.” MeP, SiM / SoP: EIO-1."
+},
+{
+"t": "Penele",
+"x": "„Toate păsările au pene. Niciun câine nu are pene. Deci niciun câine nu e pasăre.” PaM, SeM / SeP: AEE-2, valid."
+},
+{
+"t": "Cardul de membru",
+"x": "„Toți membrii clubului au card. Unii elevi nu au card. Deci unii elevi nu sunt membri ai clubului.” PaM, SoM / SoP: AOO-2, valid."
+},
+{
+"t": "Sportivii vegetarieni",
+"x": "„Unii sportivi sunt vegetarieni. Toți sportivii se antrenează zilnic. Deci unii dintre cei care se antrenează zilnic sunt vegetarieni.” MiP, MaS / SiP: IAI-3."
+},
+{
+"t": "Schema scrisă pe ciornă",
+"x": "Pentru AII-3: concluzia e SiP. În figura 3, M e subiect în ambele premise, deci MaP și MiS. Schema: MaP, MiS / SiP. Doar după asta pui cuvintele."
+},
+{
+"t": "Pe schema EIO-2",
+"x": "PeM, SiM / SoP devine: „Niciun pește nu are blană. Unele animale din curte au blană. Deci unele animale din curte nu sunt pești.” Același tip și aceeași poziție a termenilor ca în schemă."
+}
+],
+"c4l3": [
+{
+"t": "Pisicile și câinii",
+"x": "„Toate pisicile au patru picioare. Toți câinii au patru picioare. Deci toți câinii sunt pisici.” „Au patru picioare” e predicat în două afirmative, deci nu e distribuit nicăieri. Încalcă regula 1."
+},
+{
+"t": "Două negații",
+"x": "„Niciun elev nu e profesor. Niciun profesor nu e minor.” Din aceste două premise negative nu rezultă nimic despre elevi și minori. Regula 3."
+},
+{
+"t": "Doi „unii”",
+"x": "„Unii elevi sunt sportivi. Unii sportivi sunt profesioniști. Deci unii elevi sunt profesioniști.” Două premise particulare nu duc la nicio concluzie. Regula 5 (și mediul nu e distribuit)."
+},
+{
+"t": "Pisica, un mamifer",
+"x": "„Toți câinii sunt mamifere. Nicio pisică nu e câine. Deci nicio pisică nu e mamifer.” „Mamifere” e nedistribuit în majoră (predicat al lui A) și distribuit în concluzie (predicat al lui E). Regula 2."
+},
+{
+"t": "Tinerii cititori",
+"x": "„Toți elevii sunt cititori. Toți elevii sunt tineri. Deci toți tinerii sunt cititori.” „Tineri” e nedistribuit în minoră și distribuit în concluzie. Regula 2, la termenul minor."
+},
+{
+"t": "Concluzia care uită negația",
+"x": "„Niciun pește nu zboară. Unii pești sunt mari. Deci unele lucruri mari zboară.” O premisă e negativă, dar concluzia e afirmativă. Regula 4."
+},
+{
+"t": "Uniforma",
+"x": "„Toți elevii au uniformă. Unii sportivi sunt elevi. Deci toți sportivii au uniformă.” O premisă e particulară, iar concluzia e universală: regula 6. Odată cu ea e încălcată și regula 2, la termenul minor."
+},
+{
+"t": "Când toate regulile trec",
+"x": "EIO-1: „Niciun pește nu e mamifer. Unele animale din acvariu sunt pești. Deci unele animale din acvariu nu sunt mamifere.” M e distribuit în majoră, e o singură negativă, iar concluzia e negativă și particulară. Valid."
+},
+{
+"t": "Lista ta de verificare",
+"x": "1) Scrii formal fiecare propoziție. 2) Marchezi distribuiții: subiectul la A și E, predicatul la E și O. 3) Treci prin cele șase reguli în ordine și o numești pe prima încălcată."
+}
+],
+"c4l4": [
+{
+"t": "AAA-1 pe desen",
+"x": "„Toate fructele sunt sănătoase. Toate merele sunt fructe.” Hașurezi partea din M din afara lui P, apoi partea din S din afara lui M. Tot ce e din S în afara lui P a ajuns hașurat, deci desenul arată „Toate merele sunt sănătoase”. Valid."
+},
+{
+"t": "EIO-1 pe desen",
+"x": "Majora MeP: hașurezi partea comună a lui M și P. Minora SiM: x ar sta în partea comună a lui S și M, dar o bucată din ea e hașurată. Rămâne doar bucata din afara lui P, deci x arată că unii S nu sunt P. Valid."
+},
+{
+"t": "AII-2 nevalid",
+"x": "PaM: hașurezi partea din P din afara lui M. SiM: x intră în partea comună a lui S și M, care e tăiată în două de P, și nicio bucată nu e hașurată. x stă pe linie, deci nu știi dacă e în P. Concluzia SiP nu se vede: nevalid."
+},
+{
+"t": "De ce universalele primele",
+"x": "Dacă pui x înainte să hașurezi, îl poți așeza într-o bucată care apoi se dovedește goală. Hașurile îți arată mai întâi unde nu poate sta nimic, deci unde nu poate sta nici x."
+},
+{
+"t": "Planul sălii",
+"x": "Pe planul unei săli, organizatorii hașurează rândurile închise: acolo nu stă nimeni. Așa citești și diagrama Venn: hașurat înseamnă gol, nu plin."
+},
+{
+"t": "Literele pe cercuri",
+"x": "Un desen fără S, P și M scrise lângă cercuri nu poate fi punctat: corectorul nu știe ce cerc ce este. Scrie literele de la început."
+},
+{
+"t": "Delfinii",
+"x": "„Toți delfinii sunt mamifere. Toți delfinii înoată. Deci unele ființe care înoată sunt mamifere.” AAI-3 e valid după reguli. Pe desen concluzia apare doar dacă presupui că există delfini, adică termenii nu sunt vizi."
+},
+{
+"t": "OAO-3 pe desen",
+"x": "Întâi universala MaS: hașurezi partea din M din afara lui S. Apoi MoP: x în M, în afara lui P. Singura bucată rămasă e în S, deci x arată că unii S nu sunt P. Valid."
+},
+{
+"t": "Decizia scrisă",
+"x": "Sub fiecare diagramă scrii în cuvinte: „Modul este valid” sau „Modul este nevalid”. Decizia are punctul ei separat de desen, așa că nu o lăsa doar subînțeleasă."
+}
+],
+"c4l5": [
+{
+"t": "Toți liceenii sunt tineri",
+"x": "Concluzia e SaP, deci AAA-1. Alegi M = elevi: „Toți elevii sunt tineri. Toți liceenii sunt elevi. Deci toți liceenii sunt tineri.”"
+},
+{
+"t": "Nicio pisică nu e reptilă",
+"x": "Concluzia e SeP, deci EAE-1. M = mamifere: „Niciun mamifer nu e reptilă. Toate pisicile sunt mamifere. Deci nicio pisică nu e reptilă.”"
+},
+{
+"t": "Unii elevi sunt sportivi",
+"x": "Concluzia e SiP, deci AII-1. M = fotbaliști: „Toți fotbaliștii sunt sportivi. Unii elevi sunt fotbaliști. Deci unii elevi sunt sportivi.”"
+},
+{
+"t": "Unele fructe nu sunt dulci",
+"x": "Concluzia e SoP, deci EIO-1. M = lămâi: „Nicio lămâie nu e dulce. Unele fructe sunt lămâi. Deci unele fructe nu sunt dulci.”"
+},
+{
+"t": "Greșeala cu termenul mediu",
+"x": "Pentru „Unii elevi sunt sportivi”, nu poți alege M = sportivi: e deja în concluzie. M trebuie să fie un termen nou, care leagă elevii de sportivi."
+},
+{
+"t": "Nu întoarce concluzia",
+"x": "Concluzia dată e „Unele fructe nu sunt dulci”. Dacă scrii un silogism care se termină cu „Unele lucruri dulci nu sunt fructe”, ai schimbat S cu P și pierzi punctele."
+},
+{
+"t": "Filmele pentru copii",
+"x": "Concluzia „Unele filme nu sunt potrivite pentru copii” e SoP. Cu EIO-1 și M = filme de groază: „Niciun film de groază nu e potrivit pentru copii. Unele filme sunt de groază. Deci unele filme nu sunt potrivite pentru copii.”"
+},
+{
+"t": "Smartphone-urile",
+"x": "„Toate smartphone-urile sunt aparate electronice” e SaP. Cu AAA-1 și M = telefoane: „Toate telefoanele sunt aparate electronice. Toate smartphone-urile sunt telefoane. Deci toate smartphone-urile sunt aparate electronice.”"
+},
+{
+"t": "Tinerii voluntari",
+"x": "„Unii tineri sunt voluntari” e SiP. Cu AII-1 și M = membri ai echipei de prim ajutor: „Toți membrii echipei de prim ajutor sunt voluntari. Unii tineri sunt membri ai echipei de prim ajutor. Deci unii tineri sunt voluntari.”"
+}
+],
+"c5l1": [
+{
+"t": "Toate cele 4 pisici ale vecinei",
+"x": "Vecina are 4 pisici. Le vezi pe rând și toate sunt negre. Concluzia „Toate pisicile vecinei sunt negre” e sigură: ai verificat toate cazurile. E inducție completă."
+},
+{
+"t": "Primii elevi din catalog",
+"x": "„Primii cinci elevi din catalog au media peste 9, deci toți au media peste 9.” S-au verificat doar câțiva, așa că e inducție incompletă, iar concluzia e doar probabilă (și probabil falsă)."
+},
+{
+"t": "Restaurantul cu o stea",
+"x": "Ai mâncat o dată la un restaurant și n-a fost bun, așa că spui „La restaurantul ăsta nu se gătește bine”. E o generalizare pripită: un singur caz pentru o regulă despre toate mesele."
+},
+{
+"t": "Sondajul pe stradă",
+"x": "Un sondaj întreabă 50 de oameni dintr-un singur cartier și trage o concluzie despre tot orașul. Cazurile sunt alese pe sprânceană, deci concluzia e slabă, oricât de sigur ar suna titlul."
+},
+{
+"t": "Silogismul nu adaugă nimic",
+"x": "„Toți oamenii sunt muritori. Socrate e om. Deci Socrate e muritor.” Concluzia nu spune nimic în plus față de premise: e deducție. Dacă premisele sunt adevărate și forma e validă, concluzia e sigur adevărată."
+},
+{
+"t": "Toate zilele lucrătoare",
+"x": "Verifici orarul de luni până vineri și vezi că ai ore în fiecare zi după 8. Concluzia „În toate zilele lucrătoare încep orele la 8” e sigură: ai verificat toate cele cinci cazuri."
+},
+{
+"t": "Medicamentul testat",
+"x": "Un medicament e testat pe câteva mii de oameni și funcționează. Medicii trag concluzia că va funcționa la toți pacienții cu aceeași boală. E inducție incompletă, dar științifică: au căutat cauza, nu doar au numărat cazuri."
+},
+{
+"t": "Soarele răsare mâine",
+"x": "Soarele a răsărit în fiecare zi de când știm. Concluzia că va răsări și mâine e o inducție incompletă: foarte puternică, dar tot probabilă, pentru că mâine nu s-a întâmplat încă."
+},
+{
+"t": "Toate notele din semestru",
+"x": "Te uiți la toate cele șase note de la română din semestru și toate sunt peste 7. „Toate notele mele de la română din semestru sunt peste 7” e o inducție completă, deci sigură."
+}
+],
+"c5l2": [
+{
+"t": "Alergia",
+"x": "De fiecare dată când ai o erupție pe piele, ai mâncat căpșuni în ziua aceea, deși restul meselor au fost diferite. Căpșunile sunt singura împrejurare comună: metoda concordanței."
+},
+{
+"t": "Wi-Fi-ul care cade",
+"x": "Internetul merge bine, dar cade de fiecare dată când pornește cuptorul cu microunde, iar altceva nu se schimbă. Metoda diferenței îți arată cuptorul ca probabilă cauză."
+},
+{
+"t": "Somnul și notele",
+"x": "Un elev observă că în săptămânile în care doarme mai mult ia note mai bune, iar când doarme mai puțin, notele scad. Două lucruri care cresc și scad împreună: metoda variațiilor concomitente."
+},
+{
+"t": "Bagajul la aeroport",
+"x": "Valiza plină cântărește 23 kg. Știi că hainele au 18 kg. Restul de 5 kg e valiza goală plus cărțile pe care le-ai uitat înăuntru. Scazi ce știi și cauți cauza pentru ce rămâne: metoda rămășițelor."
+},
+{
+"t": "Planta de pe pervaz",
+"x": "Două plante la fel, udate la fel. Cea de pe pervaz crește, cea din colțul camerei nu. Singura diferență e lumina: metoda diferenței."
+},
+{
+"t": "Toxiinfecția de la tabără",
+"x": "Elevii care s-au îmbolnăvit au mâncat toți salata de vineri, iar cei care n-au mâncat-o sunt sănătoși. Unde e salata apare boala, unde lipsește nu apare: metoda unită."
+},
+{
+"t": "Volumul din căști",
+"x": "Cu cât dai volumul mai tare, cu atât te dor mai repede urechile. Metoda variațiilor concomitente leagă volumul de durere."
+},
+{
+"t": "Factura la curent",
+"x": "Factura a crescut cu 80 de lei. Știi că 50 de lei vin de la scumpire. Pentru restul de 30 de lei cauți altă cauză, de exemplu aerul condiționat pornit mai des. Metoda rămășițelor."
+},
+{
+"t": "Concluzia rămâne probabilă",
+"x": "Metodele lui Mill îți arată cauza cea mai probabilă, nu una sigură. Poate exista o cauză pe care n-ai observat-o. De aceea concluzia trebuie verificată, de exemplu scoțând cauza bănuită și urmărind ce se întâmplă."
+}
+],
+"c5l3": [
+{
+"t": "Telefonul nou",
+"x": "Telefonul vechi de la o marcă a ținut cinci ani. Noul model e de la aceeași firmă, cu aceleași piese principale. Presupui că va ține și el mult. E o analogie: probabilă, dar cu asemănări care chiar au legătură cu concluzia."
+},
+{
+"t": "Profesorul nou",
+"x": "Un profesor nou predă la fel ca cel de anul trecut, cu aceleași teste și același manual. Te aștepți ca notele să fie la fel. Analogia e bună dacă asemănările sunt cele care contează pentru note."
+},
+{
+"t": "Ambalajul la fel",
+"x": "Două sucuri au ambalaj la fel de colorat, deci presupui că au același gust. Asemănarea e de suprafață și nu are legătură cu gustul: analogie falsă."
+},
+{
+"t": "Medicamentul testat pe șoareci",
+"x": "Un medicament merge la șoareci. Cercetătorii presupun că ar putea merge și la oameni, pentru că unele procese din corp seamănă. E o analogie, de aceea după teste pe animale urmează teste pe oameni."
+},
+{
+"t": "Orașul vecin",
+"x": "Orașul vecin are aceeași mărime și aceleași probleme de trafic ca al tău și a rezolvat traficul cu o linie nouă de autobuz. Primăria ta trage concluzia că și la voi ar merge. Analogie: probabilă."
+},
+{
+"t": "Fratele mai mare",
+"x": "„Fratele meu a luat 10 la bac la logică, deci și eu voi lua 10.” Ce aveți în comun (părinții, casa) nu are legătură cu cât învață fiecare. Analogia e slabă."
+},
+{
+"t": "Rețeta bunicii",
+"x": "Prăjitura a ieșit bine cu făina de la un magazin. Cumperi aceeași făină de la alt magazin, aceeași marcă. Presupui că va ieși la fel. Asemănarea e chiar în ce contează pentru prăjitură."
+},
+{
+"t": "Deosebirea care strică",
+"x": "Două echipe seamănă în multe: vârstă, antrenor, program. Dar una are jumătate din jucători accidentați. Deosebirea e tocmai în ce contează pentru rezultat, deci analogia dintre ele e slabă."
+},
+{
+"t": "Marte și Pământul",
+"x": "Marte are atmosferă, anotimpuri și gheață, ca Pământul. De aici nu rezultă sigur că are viață: atmosfera lui e foarte subțire, iar asta e o deosebire importantă tocmai pentru viață."
+}
+],
+"c6l1": [
+{
+"t": "Mesajul către părinți",
+"x": "„Pot să merg în excursie, pentru că am terminat toate temele și profesorul ne însoțește.” Concluzia e „Pot să merg în excursie”, iar „pentru că” anunță cele două premise."
+},
+{
+"t": "Postarea despre ciclism",
+"x": "„Mersul cu bicicleta e sănătos și nu poluează. Prin urmare, orașul ar trebui să facă mai multe piste.” „Prin urmare” anunță concluzia."
+},
+{
+"t": "Povestea, nu argumentul",
+"x": "„Ieri am fost la film, apoi am mâncat pizza și am venit acasă.” Doar povestește, nu dă motive pentru nimic. Nu e argument."
+},
+{
+"t": "Concluzia de la început",
+"x": "„Trebuie să-ți iei umbrela. Plouă de dimineață și prognoza zice că nu se oprește.” Concluzia e prima propoziție, iar premisele vin după ea, chiar fără indicator."
+},
+{
+"t": "Valid, dar nu corect",
+"x": "„Toate pisicile zboară. Tom e pisică. Deci Tom zboară.” Concluzia rezultă din premise, deci argumentul e valid. Dar prima premisă e falsă, așa că nu e corect (temeinic)."
+},
+{
+"t": "Recenzia unui joc",
+"x": "„Jocul are o poveste bună, grafică frumoasă și se termină în zece ore. Așadar, merită cumpărat.” „Așadar” anunță concluzia, celelalte sunt premisele."
+},
+{
+"t": "Rugămintea către diriginte",
+"x": "„Dat fiind că jumătate din clasă e la olimpiadă, testul ar trebui mutat.” „Dat fiind că” anunță premisa, iar „testul ar trebui mutat” e concluzia."
+},
+{
+"t": "Argumentul fără cuvinte-semn",
+"x": "„Nu mai e lapte în frigider. Mergi la magazin.” Nu e niciun indicator, dar se vede că prima propoziție e motivul pentru a doua. Te întrebi: ce încearcă textul să mă convingă?"
+},
+{
+"t": "Corect de la cap la coadă",
+"x": "„Toți elevii din clasă au peste 16 ani. Ana e în clasă. Deci Ana are peste 16 ani.” Dacă premisele sunt adevărate, argumentul e valid și corect."
+}
+],
+"c6l2": [
+{
+"t": "Teorema de la geometrie",
+"x": "Când demonstrezi că suma unghiurilor unui triunghi e 180°, teza e chiar această propoziție. Fundamentul sunt proprietățile deja dovedite ale paralelelor, iar procedeul e șirul de pași prin care ajungi la teză."
+},
+{
+"t": "Reducerea la absurd la mate",
+"x": "Vrei să arăți că radical din 2 nu e fracție. Presupui că este și ajungi la o contradicție. Deci presupunerea e falsă și teza e adevărată: o demonstrație indirectă."
+},
+{
+"t": "Avocatul",
+"x": "Avocatul arată că martorul nu putea vedea nimic de la geam. A respins fundamentul acuzației, nu teza: n-a dovedit că acuzatul e nevinovat, doar că vinovăția n-a fost demonstrată."
+},
+{
+"t": "Dovada circulară",
+"x": "„Profesorul are dreptate, pentru că el nu greșește niciodată.” Fundamentul folosește chiar teza. Demonstrația e circulară și încalcă regula fundamentului."
+},
+{
+"t": "Teza care se schimbă",
+"x": "Un elev începe să demonstreze că „uniforma ajută la învățat” și termină arătând că „uniforma e ieftină”. Teza nu a rămas aceeași pe parcurs, deci regula tezei e încălcată."
+},
+{
+"t": "Procedeul care nu ține",
+"x": "„Mulți elevi au luat note mari. Deci testul a fost ușor.” Poate testul a fost greu, dar elevii au învățat bine. Teza nu rezultă necesar din premise: e atacat procedeul."
+},
+{
+"t": "Respingerea tezei",
+"x": "Cineva susține „Nicio pasăre nu înoată”. Îi arăți un pinguin. Ai respins chiar teza: ai arătat că e falsă."
+},
+{
+"t": "Demonstrația directă",
+"x": "„Toate mamiferele au sânge cald. Balena e mamifer. Deci balena are sânge cald.” Pleci de la fundament și ajungi la teză pe drumul cel mai scurt: demonstrație directă."
+},
+{
+"t": "Fundament suficient",
+"x": "„Ana e bună la mate, pentru că a luat 10 la ultimul test.” Un singur test e un temei prea slab. Fundamentul trebuie să fie suficient ca să susțină teza."
+}
+],
+"c6l3": [
+{
+"t": "Tu quoque în familie",
+"x": "Tata îți spune să nu stai atât pe telefon, iar tu răspunzi „Dar și tu stai”. Poate are dreptate că stai prea mult, oricât ar sta și el. E eroarea tu quoque."
+},
+{
+"t": "Panta alunecoasă",
+"x": "„Dacă îți dau voie să ieși azi până la 10, mâine vrei până la miezul nopții, apoi nu mai vii acasă deloc.” Lanțul de urmări nu are nicio dovadă: panta alunecoasă."
+},
+{
+"t": "Tricoul norocos",
+"x": "Ai purtat aceeași șapcă la două meciuri câștigate și acum o porți la fiecare meci. „După asta, deci din cauza asta”: eroarea post hoc."
+},
+{
+"t": "Omul de paie",
+"x": "Cineva propune ca pauza mare să dureze 20 de minute. Altul răspunde: „Deci vrei să stăm toată ziua la joacă?” A deformat propunerea ca s-o poată ataca ușor."
+},
+{
+"t": "Falsa dilemă",
+"x": "„Ori ești cu noi, ori ești împotriva noastră.” Lasă pe dinafară variantele de mijloc: poți fi de acord doar cu o parte sau să nu ai încă o părere."
+},
+{
+"t": "Mila în locul motivelor",
+"x": "„Nu mă puteți lăsa corigent, am muncit toată vara.” Munca e un lucru bun, dar nu arată că lucrarea merită o notă de trecere. E ad misericordiam."
+},
+{
+"t": "Nimeni n-a dovedit contrariul",
+"x": "„Nimeni n-a dovedit că brățara asta nu aduce noroc, deci aduce.” Lipsa unei dovezi contrare nu dovedește nimic: ad ignorantiam."
+},
+{
+"t": "Autoritatea greșită",
+"x": "Un fotbalist celebru recomandă o aplicație de investiții. E foarte bun la fotbal, dar asta nu-l face expert în bani: ad verecundiam."
+},
+{
+"t": "Echivocul",
+"x": "„Problema asta e grea. Ce e greu cântărește mult. Deci problema asta cântărește mult.” „Greu” înseamnă o dată dificil și o dată cu masă mare. Cuvântul și-a schimbat sensul pe drum: e eroarea echivocului."
+}
+]
+}

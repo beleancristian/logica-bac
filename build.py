@@ -34,7 +34,7 @@ CAPS = [
 ]
 
 def chapter(n, img, gen, note):
-    s = r(f"cap{n}.html")
+    s = r(f"continut/cap{n}.html")
     a = s.index('<section class="chap-head">')
     b = s.index("</section>", a)
     head = s[a + len('<section class="chap-head">'):b]
@@ -57,11 +57,11 @@ def chapter(n, img, gen, note):
 
 def extra_js():
     import json as _j
-    e = r("extra.js")
-    gp, lp = os.path.join(here, "glosar.json"), os.path.join(here, "lectii-extra.json")
+    e = r("js/extra.js")
+    gp, lp = os.path.join(here, "date", "glosar.json"), os.path.join(here, "date", "lectii-extra.json")
     if os.path.exists(gp):
         e = e.replace("/*GLOSAR*/[]", _j.dumps(_j.load(open(gp, encoding="utf8")), ensure_ascii=False))
-    ep = os.path.join(here, "exemple.json")
+    ep = os.path.join(here, "date", "exemple.json")
     e = e.replace("/*RMORE*/{}", _j.dumps(_j.load(open(ep, encoding="utf8")) if os.path.exists(ep) else {}, ensure_ascii=False))
     if os.path.exists(lp):
         e = e.replace("/*LEXTRA*/{}", _j.dumps(_j.load(open(lp, encoding="utf8")), ensure_ascii=False))
@@ -124,12 +124,12 @@ def bacmap():
 
 def gmore():
     import json as _j
-    gp = os.path.join(here, "grile.json")
+    gp = os.path.join(here, "date", "grile.json")
     return _j.dumps(_j.load(open(gp, encoding="utf8")) if os.path.exists(gp) else {}, ensure_ascii=False)
 
 def qmore():
     import json as _j
-    qp = os.path.join(here, "intrebari.json")
+    qp = os.path.join(here, "date", "intrebari.json")
     return _j.dumps(_j.load(open(qp, encoding="utf8")) if os.path.exists(qp) else {}, ensure_ascii=False)
 
 def lvoice():
@@ -149,17 +149,17 @@ def lvoice():
 
 def extra_more():
     import json as _j
-    return r("extra2.js") + "\n" + r("viz.js") + "\n" + r("viz2.js") + "\n" + r("figs.js") + "\n" + r("extra3.js").replace("/*BACMAP*/{}", _j.dumps(bacmap(), ensure_ascii=False), 1) + "\n" + r("test2.js") + "\n" + r("test10.js") + "\n" + r("extra4.js").replace("/*LVOICE*/{}", lvoice(), 1)
+    return r("js/extra2.js") + "\n" + r("js/viz.js") + "\n" + r("js/viz2.js") + "\n" + r("js/figs.js") + "\n" + r("js/extra3.js").replace("/*BACMAP*/{}", _j.dumps(bacmap(), ensure_ascii=False), 1) + "\n" + r("js/test2.js") + "\n" + r("js/test10.js") + "\n" + r("js/extra4.js").replace("/*LVOICE*/{}", lvoice(), 1)
 
-out = r("shell.html")
-sub_view = r("subiecte.html").replace("{{VARIANTE}}", r("_variante.html")) if os.path.exists(os.path.join(here, "subiecte.html")) else ""
-sub_card = r("subiecte-card.html") if os.path.exists(os.path.join(here, "subiecte-card.html")) else ""
+out = r("continut/shell.html")
+sub_view = r("continut/subiecte.html").replace("{{VARIANTE}}", r("continut/variante.html")) if os.path.exists(os.path.join(here, "continut", "subiecte.html")) else ""
+sub_card = r("continut/subiecte-card.html") if os.path.exists(os.path.join(here, "continut", "subiecte-card.html")) else ""
 parts = {
-    "{{CSS}}": r("style.css") + r("extra.css") + r("design.css") + r("extra2.css") + r("viz.css") + r("figs.css") + r("extra4.css"),
+    "{{CSS}}": r("css/style.css") + r("css/extra.css") + r("css/design.css") + r("css/extra2.css") + r("css/viz.css") + r("css/figs.css") + r("css/extra4.css"),
     "{{CHAPTERS}}": "".join(chapter(*c) for c in CAPS),
     "{{SUBIECTE_VIEW}}": sub_view,
     "{{SUBIECTE_CARD}}": sub_card,
-    "{{JS}}": r("app.js").replace("/*QMORE*/{}", qmore(), 1).replace("/*GMORE*/{}", gmore(), 1).replace("var GENKEYS=Object.keys(GEN);", r("gen-bac.js") + "\nvar GENKEYS=Object.keys(GEN);", 1).replace("/* ================= navigare ================= */", r("sim.js") + "\n" + extra_js() + "\n" + extra_more() + "\n/*================= navigare ================= */", 1),
+    "{{JS}}": r("js/app.js").replace("/*QMORE*/{}", qmore(), 1).replace("/*GMORE*/{}", gmore(), 1).replace("var GENKEYS=Object.keys(GEN);", r("js/gen-bac.js") + "\nvar GENKEYS=Object.keys(GEN);", 1).replace("/* ================= navigare ================= */", r("js/sim.js") + "\n" + extra_js() + "\n" + extra_more() + "\n/*================= navigare ================= */", 1),
 }
 for k, v in parts.items():
     assert k in out, k
@@ -185,7 +185,7 @@ for fn in os.listdir(SUBSRC):
 import hashlib
 ver = hashlib.sha1(out.encode("utf8")).hexdigest()[:10]
 imgs = ["imagini/" + f for f in sorted(os.listdir(os.path.join(DIST, "imagini"))) if f.endswith(".webp")]
-sw = r("sw-sablon.js").replace("__VER__", ver).replace("__IMGS__", ", ".join('"' + x + '"' for x in imgs))
+sw = r("js/sw-sablon.js").replace("__VER__", ver).replace("__IMGS__", ", ".join('"' + x + '"' for x in imgs))
 with open(os.path.join(DIST, "sw.js"), "w", encoding="utf8") as f:
     f.write(sw)
 import json as _jm
