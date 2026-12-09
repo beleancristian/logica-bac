@@ -106,10 +106,16 @@ var PHASES=[
   var host=$("home-today");if(!host)return;
   function paint(){
     var p=prog(),t=todayS(),done=(p.daily||{})[t],ls=allLessons(),next=ls.filter(function(l){return !p.read[l.id];})[0];
-    var weeks=Math.max(0,Math.round((new Date(2028,5,10)-new Date())/(7*864e5)));
+    /* 9 dec 2026: numărătoarea până la bac a ieșit (la 78 de săptămâni spunea „ai timp”); în locul ei, ce ai făcut săptămâna asta */
+    var mon=new Date();mon.setHours(0,0,0,0);mon.setDate(mon.getDate()-(mon.getDay()+6)%7);var monS=todayS(mon);
+    var wkRead=Object.keys(p.read).filter(function(k){return p.read[k]>=mon.getTime();}).length,wkDays=Object.keys(p.daily||{}).filter(function(k){return k>=monS;}).length;
+    function nr(n,o,m){return n===1?"o "+o:n+(n%100>=20||n%100===0&&n?" de ":" ")+m;}
+    var wkTxt=(wkRead||wkDays)?"Săptămâna asta: "+[wkRead?nr(wkRead,"lecție citită","lecții citite"):"",wkDays?nr(wkDays,"zi cu întrebările făcute","zile cu întrebările făcute"):""].filter(Boolean).join(", "):(Object.keys(p.read).length?"Săptămâna asta n-ai făcut încă nimic.":"");
+    /* 9 dec 2026: cine are deja ceva făcut vede cardul „Azi” primul, deasupra prezentării */
+    if(Object.keys(p.read).length||Object.keys(p.daily||{}).length){var cov=document.querySelector("#v-acasa > .cover");if(cov&&!host.parentNode.classList.contains("td-top")){var wr=document.createElement("div");wr.className="in td-top";cov.parentNode.insertBefore(wr,cov);wr.appendChild(host);}}
     var ph=0;while(ph<PHASES.length-1&&t>=PHASES[ph].to)ph++;
     var keys=dailyKeys(),srs=p.srs||{},dueN=Object.keys(srs).filter(function(k){return srs[k].d<=t;}).length,st=streak(p);
-    var h='<div class="td-h"><h2>Azi</h2><span class="td-c">Până la bacul din iunie 2028 mai sunt cam '+weeks+' de săptămâni</span></div><div class="td-g">';
+    var h='<div class="td-h"><h2>Azi</h2>'+(wkTxt?'<span class="td-c">'+wkTxt+'</span>':'')+'</div><div class="td-g">';
     h+='<div class="td-b"><div class="td-k">Lecția următoare</div>'+(next?'<a class="td-l" href="#'+next.id+'" style="--cc:var(--c'+capOfLes(next.id)+')"><b>'+lesNum(next.id)+'</b> '+escH(lesTitle(next.id))+' →</a>':'<p>Ai citit toate cele '+ls.length+' de lecții. Acum contează repetarea și simulările.</p>')+'<p class="td-m">'+Object.keys(p.read).length+' din '+ls.length+' lecții citite</p></div>';
     h+='<div class="td-b"><div class="td-k">5 întrebări de repetat</div>';
     if(done)h+='<p><b>Gata pe azi:</b> '+done.ok+' din '+done.tot+' corecte.'+(st>1?' '+st+' zile la rând.':'')+'</p><p class="td-m">Mâine revin întrebările greșite și cele de acum câteva zile.</p><button type="button" class="chip" id="td-again">Încă 5</button>';

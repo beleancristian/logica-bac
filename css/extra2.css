@@ -91,3 +91,4 @@
 .relect{margin-top:10px}
 .bm-leg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.8rem;color:var(--muted);margin:-6px 0 14px}
 .bm-leg span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--cc);margin-right:5px}
+.td-top{padding-top:18px}
