@@ -1,6 +1,6 @@
 # Asambleaza cartea de logica.
 # Rulare (din acest folder): python -X utf8 build.py
-# Iese: dist/index.html + dist/imagini/ (pentru startcurs.ro/logica/) si ../logica-9.html (aceeasi pagina, pentru artifact)
+# Iese: dist/index.html + dist/imagini/ si dist/logica-9.html (aceeasi pagina, pentru artifact)
 import os, re, shutil
 here = os.path.dirname(os.path.abspath(__file__))
 def r(n):
@@ -109,7 +109,7 @@ NICIODATA = [("contrapoziția", "c3l4"), ("metodele lui Mill", "c5l2"), ("analog
 
 def bacmap():
     import json as _j
-    inv = _j.load(open(os.path.join(here, "..", "subiecte-bac", "inventar.json"), encoding="utf8"))
+    inv = _j.load(open(os.path.join(here, "date", "subiecte-inventar.json"), encoding="utf8"))
     years = sorted({x["an"] for x in inv})
     nv = {y: len({(x["sesiune"], x["varianta"]) for x in inv if x["an"] == y}) for y in years}
     th = {}
@@ -175,9 +175,9 @@ if os.path.isdir(IMGDIR):
     for fn in os.listdir(IMGDIR):
         if fn.lower().endswith((".webp", ".jpg", ".png", ".mp3")):
             shutil.copy(os.path.join(IMGDIR, fn), os.path.join(DIST, "imagini", fn))
-SUBSRC = os.path.join(here, "..", "subiecte-bac")
+SUBSRC = os.path.join(here, "subiecte-bac")  # optional: the past papers as PDF
 os.makedirs(os.path.join(DIST, "subiecte"), exist_ok=True)
-for fn in os.listdir(SUBSRC):
+for fn in (os.listdir(SUBSRC) if os.path.isdir(SUBSRC) else []):
     if fn.lower().endswith(".pdf"):
         shutil.copy(os.path.join(SUBSRC, fn), os.path.join(DIST, "subiecte", fn))
 
@@ -195,6 +195,6 @@ _jm.dump({"name": "Logică, clasa a IX-a", "short_name": "Logică", "start_url":
                     {"src": "imagini/icon-512.png", "sizes": "512x512", "type": "image/png"},
                     {"src": "imagini/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
          open(os.path.join(DIST, "manifest.webmanifest"), "w", encoding="utf8"), ensure_ascii=False)
-with open(os.path.join(here, "..", "logica-9.html"), "w", encoding="utf8") as f:
+with open(os.path.join(DIST, "logica-9.html"), "w", encoding="utf8") as f:
     f.write(out)
 print("scris dist/index.html", len(out.encode("utf8")), "octeti; imagini:", sorted(os.listdir(os.path.join(DIST, "imagini"))))

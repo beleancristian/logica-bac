@@ -1,0 +1,4300 @@
+[
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 3,
+"tip": "grilă: sofism/eroare de argumentare"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 2,
+"tip": "formula propoziției categorice date"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 6,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 10,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 4,
+"tip": "reprezintă o propoziție categorică prin diagrame Euler"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 4,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 3,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "formula propoziției categorice date"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 6,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 10,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "reprezintă o propoziție categorică prin diagrame Euler"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: sofism/eroare de argumentare"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 3,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 2,
+"tip": "formula propoziției categorice date"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 6,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 10,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 4,
+"tip": "reprezintă o propoziție categorică prin diagrame Euler"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 4,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 6,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "formula propoziției categorice date"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: sofism/eroare de argumentare"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 4,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 6,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "formula propoziției categorice date"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 4,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 6,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "formula propoziției categorice date"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: serie de termeni ordonați după intensiune/extensiune"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: cuantorul/structura propoziției categorice"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: cuantorul/structura propoziției categorice"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: serie de termeni ordonați după intensiune/extensiune"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: cuantorul/structura propoziției categorice"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: cuantorul/structura propoziției categorice"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: serie de termeni ordonați după intensiune/extensiune"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: cuantorul/structura propoziției categorice"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: subiectul logic al propoziției"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: identifică concluzia unui raționament dat"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: noțiuni generale despre raționament (imediat/mediat, valid/nevalid, deductiv/inductiv)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: demonstrația (structură, teză, fundament, proces, reguli)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre doi termeni"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: inducția completă/incompletă (definiție, trăsătură, exemplu)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: definiția intensiunii/extensiunii"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: variația intensiunii și extensiunii"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: clasifică un raționament dat (deductiv/inductiv, imediat/mediat, valid/nevalid)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: predicatul logic al propoziției"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: regula/structura/corectitudinea clasificării"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul termenului (intensional/extensional)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: conversiunea/obversiunea (recunoaștere, tip, validitate)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: tipul propoziției categorice (cantitate și calitate)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: raportul logic dintre propoziții (pătratul logic)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "grilă: formula propoziției categorice (SaP/SeP/SiP/SoP)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "Euler cu 4-5 termeni: reprezentare grafică"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "Euler cu 4-5 termeni: propoziții A/F"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "construiește propoziții pe pătrat logic (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "conversiunea/obversiunea unor propoziții date (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 6,
+"tip": "operații compuse asupra unei propoziții (obversa conversei etc., formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "formalizează raționamentele a doi elevi (ex. SaP→PaS)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "precizează corectitudinea/incorectitudinea raționamentelor formalizate"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "explică (in)corectitudinea unui raționament (legea distribuirii termenilor)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 4,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 8,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2015,
+"sesiune": "iulie",
+"varianta": "09",
+"puncte": 8,
+"tip": "definiție: două reguli + câte o definiție care le încalcă"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 8,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2015,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 8,
+"tip": "definiție: două reguli + câte o definiție care le încalcă"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 4,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 8,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2016,
+"sesiune": "iulie",
+"varianta": "10",
+"puncte": 8,
+"tip": "definiție: două reguli + câte o definiție care le încalcă"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "silogism dat: identifică termenul mediu"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "silogism dat: menționează premisa minoră"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2018,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2019,
+"sesiune": "iulie",
+"varianta": "04",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2019,
+"sesiune": "august",
+"varianta": "02",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "02",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2020,
+"sesiune": "necunoscută",
+"varianta": "06",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "01",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2021,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "04",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2022,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "05",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 8,
+"tip": "schemele de inferență ale modurilor silogistice date + construiește un silogism"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 6,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2023,
+"sesiune": "necunoscută",
+"varianta": "07",
+"puncte": 4,
+"tip": "definiție: altă regulă + construiește o definiție care o încalcă"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2024,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2024,
+"sesiune": "iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2024,
+"sesiune": "august",
+"varianta": "08",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2025,
+"sesiune": "sesiunea specială",
+"varianta": "06",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2025,
+"sesiune": "iunie",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2025,
+"sesiune": "august",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2026,
+"sesiune": "sesiunea specială",
+"varianta": "04",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2026,
+"sesiune": "iunie-iulie",
+"varianta": "03",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2026,
+"sesiune": "rezervă iunie",
+"varianta": "05",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "scrie schemele de inferență ale modurilor silogistice date"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "construiește un silogism în limbaj natural pe o schemă dată"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 8,
+"tip": "verifică validitatea modurilor silogistice prin diagrame Venn"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 6,
+"tip": "construiește silogism valid care justifică o propoziție dată (formal + natural)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 4,
+"tip": "silogism dat: propoziții A/F (termeni, distribuire, tip propoziții)"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: identifică regula încălcată"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: precizează altă regulă de corectitudine"
+},
+{
+"an": 2026,
+"sesiune": "august",
+"varianta": "01",
+"puncte": 2,
+"tip": "definiție: construiește o definiție care încalcă regula precizată"
+}
+]
